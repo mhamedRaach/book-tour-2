@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Tahoma, Arial, sans-serif">
+  <title>الربط المُهيكل: تفكيك Score وأزواج map — رسم تعليمي إضافي</title>
+  <rect width="800" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/>
+    </marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b85c00"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">الربط المُهيكل (structured binding)</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- part 1 -->
+  <text direction="rtl" x="400" y="86" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">1. تفكيك كائن واحد: الربط بالترتيب</text>
+  <text x="400" y="110" text-anchor="middle" font-size="15" fill="#222" font-family="Consolas, monospace" direction="ltr">auto [who, pts] = read_score(is);   // input: Lina 87</text>
+
+  <rect x="80" y="130" width="280" height="100" rx="8" fill="#f4f8fc" stroke="#1f4e79" stroke-width="2"/>
+  <text direction="rtl" x="220" y="152" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f4e79">كائن Score المُعاد</text>
+  <g font-family="Consolas, monospace" font-size="14" direction="ltr">
+    <rect x="100" y="165" width="240" height="26" fill="#fff" stroke="#1f4e79"/>
+    <text x="110" y="183" fill="#555">player : string = "Lina"</text>
+    <rect x="100" y="195" width="240" height="26" fill="#fff" stroke="#1f4e79"/>
+    <text x="110" y="213" fill="#555">points : int    = 87</text>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="15" direction="ltr">
+    <rect x="520" y="160" width="160" height="32" rx="4" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="532" y="182" fill="#222">who : string</text>
+    <rect x="520" y="200" width="160" height="32" rx="4" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="532" y="222" fill="#222">pts : int</text>
+  </g>
+  <line x1="340" y1="178" x2="516" y2="176" stroke="#1f4e79" stroke-width="2" marker-end="url(#b)"/>
+  <line x1="340" y1="208" x2="516" y2="216" stroke="#1f4e79" stroke-width="2" marker-end="url(#b)"/>
+  <text direction="rtl" x="430" y="166" text-anchor="middle" font-size="12" fill="#1f4e79">العضو الأول</text>
+  <text direction="rtl" x="430" y="236" text-anchor="middle" font-size="12" fill="#1f4e79">العضو الثاني</text>
+  <text direction="rtl" x="400" y="262" text-anchor="middle" font-size="13" fill="#555">عدد الأسماء = عدد الأعضاء البيانية، والأنواع تُستنتج من نوع الإرجاع</text>
+
+  <line x1="40" y1="282" x2="760" y2="282" stroke="#ccc" stroke-width="1.5"/>
+
+  <!-- part 2 -->
+  <text direction="rtl" x="400" y="312" text-anchor="middle" font-size="16" font-weight="bold" fill="#b85c00">2. حلقة على map بالمرجع: التعديل يصل إلى العنصر نفسه</text>
+  <text x="400" y="336" text-anchor="middle" font-size="15" fill="#222" font-family="Consolas, monospace" direction="ltr">for (auto&amp; [name, count] : votes) ++count;</text>
+
+  <rect x="80" y="355" width="300" height="130" rx="8" fill="#fdf6ee" stroke="#b85c00" stroke-width="2"/>
+  <text x="230" y="377" text-anchor="middle" font-size="14" font-weight="bold" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">map&lt;string,int&gt; votes</text>
+  <g font-family="Consolas, monospace" font-size="14" direction="ltr">
+    <rect x="100" y="390" width="130" height="26" fill="#fff" stroke="#b85c00"/><text x="110" y="408" fill="#555">"Ali" (const)</text>
+    <rect x="230" y="390" width="130" height="26" fill="#fff" stroke="#b85c00"/><text x="240" y="408">3 → 4</text>
+    <rect x="100" y="422" width="130" height="26" fill="#fff" stroke="#b85c00"/><text x="110" y="440" fill="#555">"Sara" (const)</text>
+    <rect x="230" y="422" width="130" height="26" fill="#fff" stroke="#b85c00"/><text x="240" y="440">5 → 6</text>
+  </g>
+  <text direction="rtl" x="230" y="474" text-anchor="middle" font-size="12" fill="#555">كل عنصر زوج: مفتاح ثابت وقيمة</text>
+
+  <g font-family="Consolas, monospace" font-size="15" direction="ltr">
+    <rect x="520" y="380" width="160" height="32" rx="4" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <text x="532" y="402" fill="#222">name : const&amp;</text>
+    <rect x="520" y="420" width="160" height="32" rx="4" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <text x="532" y="442" fill="#222">count : int&amp;</text>
+  </g>
+  <line x1="516" y1="396" x2="364" y2="398" stroke="#b85c00" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+  <line x1="516" y1="436" x2="364" y2="410" stroke="#b85c00" stroke-width="2.4" marker-end="url(#o)"/>
+  <text direction="rtl" x="600" y="476" text-anchor="middle" font-size="13" fill="#b85c00">أسماء للعنصر الحالي، لا نسخ</text>
+  <text direction="rtl" x="400" y="506" text-anchor="middle" font-size="13" fill="#555">بدون &amp; يُعدَّل نسخة من الزوج، فلا تتغيّر votes</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Tahoma, Arial, sans-serif">
+  <title>اختيار طريقة الإبلاغ عن الخطأ (§3.5.3) — رسم تعليمي إضافي</title>
+  <rect width="800" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">كيف تبلغ الدالة أنها لا تستطيع أداء مهمتها؟</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب · تلخيص القسم 3.5.3</text>
+
+  <!-- start -->
+  <rect x="270" y="70" width="260" height="44" rx="22" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+  <text direction="rtl" x="400" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">اكتُشف خطأ لا يُعالج محليًا</text>
+  <line x1="400" y1="114" x2="400" y2="140" stroke="#444" stroke-width="2" marker-end="url(#g)"/>
+
+  <!-- Q1 -->
+  <rect x="230" y="142" width="340" height="62" rx="6" fill="#fff" stroke="#444" stroke-width="2"/>
+  <text direction="rtl" x="400" y="168" text-anchor="middle" font-size="14" fill="#222">هل يمكن التعافي منه أصلًا؟</text>
+  <text direction="rtl" x="400" y="190" text-anchor="middle" font-size="12" fill="#555">ولا يقوم النظام على إعادة التشغيل؟</text>
+
+  <line x1="230" y1="173" x2="140" y2="173" stroke="#444" stroke-width="2" marker-end="url(#g)"/>
+  <text direction="rtl" x="185" y="164" text-anchor="middle" font-size="13" fill="#c62828">لا</text>
+  <rect x="20" y="140" width="118" height="80" rx="6" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+  <text direction="rtl" x="79" y="168" text-anchor="middle" font-size="15" font-weight="bold" fill="#c62828">إنهاء</text>
+  <text x="79" y="190" text-anchor="middle" font-size="12" fill="#222" font-family="Consolas, monospace" direction="ltr">terminate()</text>
+  <text x="79" y="208" text-anchor="middle" font-size="12" fill="#222" font-family="Consolas, monospace" direction="ltr">noexcept</text>
+
+  <line x1="400" y1="204" x2="400" y2="240" stroke="#444" stroke-width="2" marker-end="url(#g)"/>
+  <text direction="rtl" text-anchor="end" x="414" y="228" font-size="13" fill="#2e7d32">نعم</text>
+
+  <!-- Q2 -->
+  <rect x="230" y="242" width="340" height="62" rx="6" fill="#fff" stroke="#444" stroke-width="2"/>
+  <text direction="rtl" x="400" y="268" text-anchor="middle" font-size="14" fill="#222">هل الفشل طبيعي ومتوقّع،</text>
+  <text direction="rtl" x="400" y="290" text-anchor="middle" font-size="14" fill="#222">ويعالجه المستدعي المباشر؟</text>
+
+  <line x1="570" y1="273" x2="660" y2="273" stroke="#444" stroke-width="2" marker-end="url(#g)"/>
+  <text direction="rtl" x="615" y="264" text-anchor="middle" font-size="13" fill="#2e7d32">نعم</text>
+  <rect x="662" y="232" width="122" height="84" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text direction="rtl" x="723" y="262" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32">رمز خطأ</text>
+  <text direction="rtl" x="723" y="284" text-anchor="middle" font-size="12" fill="#222">مثل فشل فتح ملف</text>
+  <text x="723" y="302" text-anchor="middle" font-size="12" fill="#222" font-family="Consolas, monospace" direction="ltr">return false;</text>
+
+  <line x1="400" y1="304" x2="400" y2="340" stroke="#444" stroke-width="2" marker-end="url(#g)"/>
+  <text direction="rtl" text-anchor="end" x="414" y="328" font-size="13" fill="#c62828">لا، أو لست متأكدًا</text>
+
+  <!-- exception -->
+  <rect x="200" y="342" width="400" height="150" rx="6" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text direction="rtl" x="400" y="370" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">ارمِ استثناءً (throw)</text>
+  <g font-size="13" fill="#222" text-anchor="middle">
+    <text direction="rtl" x="400" y="396">خطأ نادر يُنسى فحصه · يجب أن يصعد عبر استدعاءات كثيرة</text>
+    <text direction="rtl" x="400" y="418">مُنشئ بلا قيمة إرجاع · قيمة ومؤشر خطأ معًا يعقّدان الإرجاع</text>
+    <text direction="rtl" x="400" y="440">دالة رد نداء · يلزم إجراء تراجع · أنواع أخطاء جديدة من الوحدات الدنيا</text>
+    <text direction="rtl" x="400" y="470" fill="#1f4e79" font-weight="bold">عند الشك: فضّل الاستثناءات، واعتمد على RAII</text>
+  </g>
+</svg>

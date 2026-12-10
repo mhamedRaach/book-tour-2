@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Tahoma, Arial, sans-serif">
+  <title>مسار الترجمة المنفصلة: من Vector.h إلى البرنامج — رسم تعليمي إضافي</title>
+  <rect width="800" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/>
+    </marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b85c00"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">الترجمة المنفصلة (separate compilation)</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- header -->
+  <rect x="300" y="70" width="200" height="60" rx="6" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text x="400" y="94" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">Vector.h</text>
+  <text direction="rtl" x="400" y="116" text-anchor="middle" font-size="14" fill="#222">الواجهة: تصريحات فقط</text>
+
+  <!-- copy arrows -->
+  <line x1="330" y1="130" x2="200" y2="178" stroke="#1f4e79" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <line x1="470" y1="130" x2="600" y2="178" stroke="#1f4e79" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <text direction="rtl" x="230" y="148" text-anchor="middle" font-size="12" fill="#1f4e79">نسخ نصي</text>
+  <text direction="rtl" x="570" y="148" text-anchor="middle" font-size="12" fill="#1f4e79">نسخ نصي</text>
+
+  <!-- translation units -->
+  <rect x="60" y="180" width="280" height="110" rx="8" fill="#f4f8fc" stroke="#1f4e79" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="200" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f4e79">وحدة ترجمة 1 (translation unit)</text>
+  <g font-family="Consolas, monospace" font-size="13" fill="#222" direction="ltr">
+    <text x="80" y="226">user.cpp</text>
+    <text x="80" y="246" fill="#555">+ text of Vector.h, &lt;cmath&gt;</text>
+    <text x="80" y="272">abs_sum() calls v.size()</text>
+  </g>
+
+  <rect x="460" y="180" width="280" height="110" rx="8" fill="#f4f8fc" stroke="#1f4e79" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="600" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f4e79">وحدة ترجمة 2 (translation unit)</text>
+  <g font-family="Consolas, monospace" font-size="13" fill="#222" direction="ltr">
+    <text x="480" y="226">Vector.cpp</text>
+    <text x="480" y="246" fill="#555">+ text of Vector.h</text>
+    <text x="480" y="272">defines Vector::size()</text>
+  </g>
+
+  <!-- compile arrows -->
+  <line x1="200" y1="290" x2="200" y2="335" stroke="#1f4e79" stroke-width="2.2" marker-end="url(#a)"/>
+  <line x1="600" y1="290" x2="600" y2="335" stroke="#1f4e79" stroke-width="2.2" marker-end="url(#a)"/>
+  <text direction="rtl" text-anchor="end" x="212" y="318" font-size="13" fill="#1f4e79">المترجم</text>
+  <text direction="rtl" text-anchor="end" x="612" y="318" font-size="13" fill="#1f4e79">المترجم</text>
+
+  <!-- object files -->
+  <rect x="90" y="338" width="220" height="62" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+  <text x="200" y="362" text-anchor="middle" font-size="14" font-weight="bold" fill="#222" font-family="Consolas, monospace" direction="ltr">user.o</text>
+  <text direction="rtl" x="200" y="386" text-anchor="middle" font-size="13" fill="#b85c00">استدعاء Vector::size بلا تعريف</text>
+
+  <rect x="490" y="338" width="220" height="62" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>
+  <text x="600" y="362" text-anchor="middle" font-size="14" font-weight="bold" fill="#222" font-family="Consolas, monospace" direction="ltr">Vector.o</text>
+  <text direction="rtl" x="600" y="386" text-anchor="middle" font-size="13" fill="#2e7d32">تعريف Vector::size</text>
+
+  <!-- linker -->
+  <line x1="200" y1="400" x2="345" y2="448" stroke="#b85c00" stroke-width="2.2" marker-end="url(#o)"/>
+  <line x1="600" y1="400" x2="455" y2="448" stroke="#b85c00" stroke-width="2.2" marker-end="url(#o)"/>
+  <rect x="300" y="450" width="200" height="40" rx="6" fill="#fdf6ee" stroke="#b85c00" stroke-width="2"/>
+  <text direction="rtl" x="400" y="476" text-anchor="middle" font-size="15" font-weight="bold" fill="#b85c00">الرابط (linker)</text>
+  <line x1="400" y1="490" x2="400" y2="512" stroke="#b85c00" stroke-width="2.2" marker-end="url(#o)"/>
+  <text direction="rtl" x="400" y="534" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">برنامج قابل للتنفيذ: الاستدعاء موصول بالتعريف</text>
+
+  <!-- legend -->
+  <text direction="rtl" text-anchor="end" x="30" y="440" font-size="12" fill="#555">تعديل user.cpp وحده:</text>
+  <text direction="rtl" text-anchor="end" x="30" y="458" font-size="12" fill="#555">تُعاد ترجمة الوحدة 1 فقط</text>
+  <text direction="rtl" text-anchor="end" x="30" y="476" font-size="12" fill="#555">ثم يُعاد الربط</text>
+</svg>

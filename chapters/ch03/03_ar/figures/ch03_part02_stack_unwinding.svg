@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="Tahoma, Arial, sans-serif">
+  <title>فك المكدّس عند رمي out_of_range — رسم تعليمي إضافي</title>
+  <rect width="800" height="540" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c62828"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">فك مكدّس الاستدعاء (stack unwinding)</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- column titles -->
+  <text direction="rtl" x="250" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">إطارات المكدّس (الأحدث في الأعلى)</text>
+  <text direction="rtl" x="640" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#c62828">مسار الاستثناء</text>
+
+  <!-- frames: top = newest -->
+  <g font-family="Consolas, monospace" font-size="14" direction="ltr">
+    <rect x="90" y="100" width="320" height="70" rx="6" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+    <text x="105" y="125" font-weight="bold" fill="#222">Vector::operator[](-1)</text>
+    <text x="105" y="152" fill="#c62828">throw out_of_range{...}</text>
+
+    <rect x="90" y="190" width="320" height="80" rx="6" fill="#f4f4f4" stroke="#777" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="105" y="215" font-weight="bold" fill="#222">fill(Vector&amp; v)</text>
+    <text x="105" y="238" fill="#555">string tmp {"x"};   v[-1] = 3.5;</text>
+    <text x="105" y="258" fill="#555">no catch here</text>
+
+    <rect x="90" y="290" width="320" height="70" rx="6" fill="#f4f4f4" stroke="#777" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="105" y="315" font-weight="bold" fill="#222">g(Vector&amp; v)</text>
+    <text x="105" y="340" fill="#555">calls fill(v);   no catch here</text>
+
+    <rect x="90" y="380" width="320" height="90" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+    <text x="105" y="405" font-weight="bold" fill="#222">main()</text>
+    <text x="105" y="428" fill="#555">try { g(v); }</text>
+    <text x="105" y="451" fill="#2e7d32">catch (out_of_range&amp; err) { ... }</text>
+  </g>
+
+  <!-- call arrows (left side, upward = calls) -->
+  <line x1="70" y1="420" x2="70" y2="115" stroke="#1f4e79" stroke-width="2" marker-end="url(#b)"/>
+  <text direction="rtl" x="58" y="270" font-size="13" fill="#1f4e79" text-anchor="middle" transform="rotate(-90 58 270)">الاستدعاءات</text>
+
+  <!-- unwinding path on right -->
+  <path d="M410,135 C520,135 520,230 430,230" fill="none" stroke="#c62828" stroke-width="2.4" marker-end="url(#r)"/>
+  <path d="M410,230 C520,230 520,325 430,325" fill="none" stroke="#c62828" stroke-width="2.4" marker-end="url(#r)"/>
+  <path d="M410,325 C520,325 520,440 430,440" fill="none" stroke="#c62828" stroke-width="2.4" marker-end="url(#r)"/>
+
+  <g font-size="13" fill="#222">
+    <text direction="rtl" x="640" y="140" text-anchor="middle">1. يُرمى الاستثناء</text>
+    <text direction="rtl" x="640" y="160" text-anchor="middle" fill="#555">ولا يُنفَّذ سطر الإرجاع</text>
+    <text direction="rtl" x="640" y="225" text-anchor="middle">2. تُغادَر fill</text>
+    <text direction="rtl" x="640" y="245" text-anchor="middle" fill="#555">ويُستدعى مُهدِّم tmp</text>
+    <text direction="rtl" x="640" y="320" text-anchor="middle">3. تُغادَر g</text>
+    <text direction="rtl" x="640" y="340" text-anchor="middle" fill="#555">لا catch مطابق فيها</text>
+    <text direction="rtl" x="640" y="430" text-anchor="middle" fill="#2e7d32" font-weight="bold">4. أول catch مطابق</text>
+    <text direction="rtl" x="640" y="450" text-anchor="middle" fill="#555">تُطبع رسالة الخطأ ويستمر التنفيذ</text>
+  </g>
+
+  <text direction="rtl" x="400" y="510" text-anchor="middle" font-size="14" fill="#222">الإطارات المتقطعة تُزال أثناء الفك، والمُهدِّمات تحرّر مواردها (RAII)</text>
+</svg>

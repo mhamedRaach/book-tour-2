@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" font-family="Tahoma, Arial, sans-serif">
+  <title>التمرير بالقيمة والتمرير بالمرجع في tweak(primes,primes) — رسم تعليمي إضافي</title>
+  <rect width="800" height="490" fill="#ffffff"/>
+  <defs>
+    <marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b85c00"/>
+    </marker>
+    <marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">بالقيمة أم بالمرجع؟</text>
+  <text x="400" y="54" text-anchor="middle" font-size="14" fill="#555" font-family="Consolas, monospace">void tweak(vector&lt;int&gt; copy, vector&lt;int&gt;&amp; ref);   tweak(primes, primes);</text>
+  <text direction="rtl" x="400" y="74" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- main frame -->
+  <rect x="30" y="95" width="740" height="120" rx="8" fill="#f4f8fc" stroke="#1f4e79" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="755" y="118" text-anchor="start" font-size="15" font-weight="bold" fill="#1f4e79">إطار main</text>
+  <text x="60" y="164" font-size="16" font-weight="bold" fill="#222" font-family="Consolas, monospace">primes</text>
+  <g font-family="Consolas, monospace" font-size="15" text-anchor="middle">
+    <rect x="150" y="140" width="60" height="36" fill="#fff" stroke="#1f4e79" stroke-width="2"/><text x="180" y="164">2</text>
+    <rect x="210" y="140" width="60" height="36" fill="#fff" stroke="#1f4e79" stroke-width="2"/><text x="240" y="164">3</text>
+    <rect x="270" y="140" width="60" height="36" fill="#fff" stroke="#1f4e79" stroke-width="2"/><text x="300" y="164">5</text>
+    <rect x="330" y="140" width="60" height="36" fill="#fdf6ee" stroke="#b85c00" stroke-width="3"/><text x="360" y="164" fill="#b85c00" font-weight="bold">40</text>
+    <rect x="390" y="140" width="60" height="36" fill="#fff" stroke="#1f4e79" stroke-width="2"/><text x="420" y="164">11</text>
+    <rect x="450" y="140" width="60" height="36" fill="#fff" stroke="#1f4e79" stroke-width="2"/><text x="480" y="164">13</text>
+    <rect x="510" y="140" width="60" height="36" fill="#fff" stroke="#1f4e79" stroke-width="2"/><text x="540" y="164">17</text>
+    <text x="180" y="132" font-size="12" fill="#777">[0]</text>
+    <text x="360" y="132" font-size="12" fill="#777">[3]</text>
+  </g>
+  <text direction="rtl" x="670" y="164" text-anchor="middle" font-size="13" fill="#b85c00">الخانة 3 كانت 7</text>
+
+  <!-- copy arrow -->
+  <line x1="110" y1="176" x2="110" y2="300" stroke="#1f4e79" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#c)"/>
+  <text direction="rtl" x="122" y="240" text-anchor="end" font-size="13" fill="#1f4e79">نسخ عند الاستدعاء</text>
+
+  <!-- tweak frame -->
+  <rect x="30" y="260" width="740" height="160" rx="8" fill="#fdf6ee" stroke="#b85c00" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="755" y="410" text-anchor="start" font-size="15" font-weight="bold" fill="#b85c00">إطار tweak</text>
+
+  <text x="60" y="329" font-size="16" font-weight="bold" fill="#222" font-family="Consolas, monospace">copy</text>
+  <g font-family="Consolas, monospace" font-size="15" text-anchor="middle">
+    <rect x="150" y="305" width="60" height="36" fill="#e8f1fb" stroke="#1f4e79" stroke-width="3"/><text x="180" y="329" fill="#1f4e79" font-weight="bold">-1</text>
+    <rect x="210" y="305" width="60" height="36" fill="#fff" stroke="#777" stroke-width="1.5"/><text x="240" y="329">3</text>
+    <rect x="270" y="305" width="60" height="36" fill="#fff" stroke="#777" stroke-width="1.5"/><text x="300" y="329">5</text>
+    <rect x="330" y="305" width="60" height="36" fill="#fff" stroke="#777" stroke-width="1.5"/><text x="360" y="329">7</text>
+    <rect x="390" y="305" width="60" height="36" fill="#fff" stroke="#777" stroke-width="1.5"/><text x="420" y="329">11</text>
+    <rect x="450" y="305" width="60" height="36" fill="#fff" stroke="#777" stroke-width="1.5"/><text x="480" y="329">13</text>
+    <rect x="510" y="305" width="60" height="36" fill="#fff" stroke="#777" stroke-width="1.5"/><text x="540" y="329">17</text>
+  </g>
+  <text x="330" y="366" text-anchor="middle" font-size="14" fill="#1f4e79" font-family="Consolas, monospace">copy[0] = -1;</text>
+  <text direction="rtl" x="330" y="388" text-anchor="middle" font-size="13" fill="#1f4e79">نسخة مستقلة: لا يصل التعديل إلى primes، وتُهدَّم عند الخروج</text>
+
+  <!-- ref -->
+  <text x="625" y="329" font-size="16" font-weight="bold" fill="#222" font-family="Consolas, monospace">ref</text>
+  <rect x="680" y="305" width="60" height="36" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+  <path d="M710,305 C710,240 420,240 365,180" fill="none" stroke="#b85c00" stroke-width="2.4" marker-end="url(#h)"/>
+  <text x="680" y="366" text-anchor="middle" font-size="14" fill="#b85c00" font-family="Consolas, monospace">ref[3] = 40;</text>
+  <text direction="rtl" x="680" y="388" text-anchor="middle" font-size="13" fill="#b85c00">اسم آخر لـ primes يغيّر الأصل</text>
+
+  <text direction="rtl" x="410" y="462" text-anchor="end" font-size="16" font-weight="bold" fill="#222">الناتج المطبوع:</text>
+  <text x="400" y="462" text-anchor="end" font-size="16" font-weight="bold" fill="#222" font-family="Consolas, monospace">2 40</text>
+</svg>
