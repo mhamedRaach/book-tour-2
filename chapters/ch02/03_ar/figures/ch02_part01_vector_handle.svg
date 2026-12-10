@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 460" font-family="Tahoma, Arial, sans-serif">
+  <title>مقبض Vector ثابت الحجم وعناصره على المخزن الحر — رسم تعليمي إضافي</title>
+  <rect width="780" height="460" fill="#ffffff"/>
+  <defs>
+    <marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b85c00"/>
+    </marker>
+  </defs>
+  <text x="390" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">مقبض ثابت الحجم وبيانات متغيرة الحجم (fixed-size handle)</text>
+  <text x="390" y="56" text-anchor="middle" font-size="15" fill="#555" font-family="Consolas, monospace" direction="ltr">Vector a(3);   Vector b(6);</text>
+
+  <!-- regions -->
+  <rect x="30" y="80" width="220" height="300" rx="8" fill="#f4f8fc" stroke="#1f4e79" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="140" y="104" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79">إطار الدالة (stack)</text>
+  <text x="140" y="124" text-anchor="middle" font-size="12" fill="#555">ينتهي عند الخروج من النطاق</text>
+
+  <rect x="300" y="80" width="450" height="300" rx="8" fill="#fdf6ee" stroke="#b85c00" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="525" y="104" text-anchor="middle" font-size="16" font-weight="bold" fill="#b85c00">المخزن الحر (free store)</text>
+  <text x="525" y="124" text-anchor="middle" font-size="12" fill="#555">يعيش حتى استدعاء delete</text>
+
+  <!-- handle a -->
+  <g font-family="Consolas, monospace" font-size="15">
+    <text x="60" y="160" font-size="16" font-weight="bold" fill="#222">a</text>
+    <rect x="80" y="145" width="80" height="30" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="88" y="166" fill="#555">elem</text>
+    <rect x="80" y="175" width="80" height="30" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="88" y="196" fill="#555">sz</text>
+    <text x="150" y="196" text-anchor="end" fill="#222">3</text>
+  </g>
+  <line x1="150" y1="160" x2="338" y2="175" stroke="#b85c00" stroke-width="2.2" marker-end="url(#h)"/>
+
+  <!-- elements a -->
+  <g font-family="Consolas, monospace" font-size="14" text-anchor="middle">
+    <rect x="340" y="160" width="50" height="34" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <rect x="390" y="160" width="50" height="34" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <rect x="440" y="160" width="50" height="34" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <text x="365" y="154" fill="#777">0:</text>
+    <text x="415" y="154" fill="#777">1:</text>
+    <text x="465" y="154" fill="#777">2:</text>
+  </g>
+
+  <!-- handle b -->
+  <g font-family="Consolas, monospace" font-size="15">
+    <text x="60" y="275" font-size="16" font-weight="bold" fill="#222">b</text>
+    <rect x="80" y="260" width="80" height="30" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="88" y="281" fill="#555">elem</text>
+    <rect x="80" y="290" width="80" height="30" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="88" y="311" fill="#555">sz</text>
+    <text x="150" y="311" text-anchor="end" fill="#222">6</text>
+  </g>
+  <line x1="150" y1="275" x2="338" y2="290" stroke="#b85c00" stroke-width="2.2" marker-end="url(#h)"/>
+
+  <!-- elements b -->
+  <g font-family="Consolas, monospace" font-size="14" text-anchor="middle">
+    <rect x="340" y="275" width="50" height="34" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <rect x="390" y="275" width="50" height="34" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <rect x="440" y="275" width="50" height="34" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <rect x="490" y="275" width="50" height="34" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <rect x="540" y="275" width="50" height="34" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <rect x="590" y="275" width="50" height="34" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <text x="365" y="269" fill="#777">0:</text>
+    <text x="415" y="269" fill="#777">1:</text>
+    <text x="465" y="269" fill="#777">2:</text>
+    <text x="515" y="269" fill="#777">3:</text>
+    <text x="565" y="269" fill="#777">4:</text>
+    <text x="615" y="269" fill="#777">5:</text>
+  </g>
+
+  <!-- size annotations -->
+  <text x="140" y="350" text-anchor="middle" font-size="13" fill="#222">المقبضان بالحجم نفسه</text>
+  <text x="140" y="368" text-anchor="middle" font-size="13" fill="#222" direction="ltr">sizeof(a) == sizeof(b)</text>
+  <text x="525" y="350" text-anchor="middle" font-size="13" fill="#222">عدد العناصر يختلف: 3 مقابل 6</text>
+  <text x="525" y="368" text-anchor="middle" font-size="13" fill="#222">ويُحجز بـ new داخل المُنشئ</text>
+
+  <rect x="40" y="396" width="700" height="34" rx="6" fill="#f7f7f7" stroke="#aaa"/>
+  <text x="390" y="419" text-anchor="middle" font-size="14" fill="#222">كائن Vector نفسه = مؤشر + عدد فقط؛ العناصر تعيش «في مكان آخر»</text>
+  <text x="20" y="452" font-size="12" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+</svg>

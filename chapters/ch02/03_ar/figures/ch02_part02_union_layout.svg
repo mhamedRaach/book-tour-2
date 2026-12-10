@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 480" font-family="Tahoma, Arial, sans-serif">
+  <title>تخطيط الذاكرة: struct وunion وvariant — رسم تعليمي إضافي</title>
+  <rect width="780" height="480" fill="#ffffff"/>
+  <text x="390" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">أين تُحفظ القيمة؟ struct · union · variant</text>
+  <text x="390" y="56" text-anchor="middle" font-size="14" fill="#555">مثال Setting: القيمة نص أو عدد، والحقل key محذوف من الرسم</text>
+
+  <!-- column headers -->
+  <g font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">
+    <text x="130" y="96">1) struct</text>
+    <text x="390" y="96">2) union + k</text>
+    <text x="650" y="96">3) variant</text>
+  </g>
+  <line x1="260" y1="80" x2="260" y2="400" stroke="#ddd" stroke-width="2"/>
+  <line x1="520" y1="80" x2="520" y2="400" stroke="#ddd" stroke-width="2"/>
+
+  <!-- col 1: struct -->
+  <g font-family="Consolas, monospace" font-size="15">
+    <rect x="60" y="120" width="140" height="40" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="70" y="146">k = dbl</text>
+    <rect x="60" y="160" width="140" height="40" fill="#eeeeee" stroke="#888" stroke-width="2" stroke-dasharray="5 3"/>
+    <text x="70" y="186" fill="#888">s (غير مستعمل)</text>
+    <rect x="60" y="200" width="140" height="40" fill="#fde9d4" stroke="#b85c00" stroke-width="2"/>
+    <text x="70" y="226">d = 2.5</text>
+  </g>
+  <text x="130" y="275" text-anchor="middle" font-size="14" fill="#222">لكل عضو خانته الخاصة</text>
+  <text x="130" y="297" text-anchor="middle" font-size="14" fill="#222">خانة واحدة مهدرة دائمًا</text>
+  <text x="130" y="319" text-anchor="middle" font-size="14" fill="#222">والمبرمج يتتبّع k</text>
+
+  <!-- col 2: union -->
+  <g font-family="Consolas, monospace" font-size="15">
+    <rect x="320" y="120" width="140" height="40" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="330" y="146">k = dbl</text>
+    <rect x="320" y="160" width="140" height="56" fill="#fde9d4" stroke="#b85c00" stroke-width="2"/>
+    <text x="330" y="183">v.s | v.d</text>
+    <text x="390" y="207" text-anchor="middle" font-size="13" font-family="Tahoma, Arial, sans-serif">عنوان واحد</text>
+  </g>
+  <text x="390" y="240" text-anchor="middle" font-size="14" fill="#b85c00" font-family="Consolas, monospace">v.d = 2.5</text>
+  <text x="390" y="275" text-anchor="middle" font-size="14" fill="#222">العضوان يتشاركان الخانة</text>
+  <text x="390" y="297" text-anchor="middle" font-size="14" fill="#222">الحجم = حجم أكبر عضو</text>
+  <text x="390" y="319" text-anchor="middle" font-size="14" fill="#c00000">إن كذب k فالقراءة غير معرَّفة</text>
+
+  <!-- col 3: variant -->
+  <g font-family="Consolas, monospace" font-size="15">
+    <rect x="580" y="120" width="140" height="96" rx="6" fill="#f4f8fc" stroke="#1f4e79" stroke-width="2"/>
+    <rect x="590" y="130" width="120" height="30" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
+    <text x="598" y="151" font-size="13">index: double</text>
+    <rect x="590" y="166" width="120" height="40" fill="#fde9d4" stroke="#b85c00" stroke-width="2"/>
+    <text x="598" y="192">2.5</text>
+  </g>
+  <text x="650" y="240" text-anchor="middle" font-size="12" fill="#555" font-family="Consolas, monospace" direction="ltr">variant&lt;const char*, double&gt;</text>
+  <text x="650" y="275" text-anchor="middle" font-size="14" fill="#222">الخانة مشتركة كالاتحاد</text>
+  <text x="650" y="297" text-anchor="middle" font-size="14" fill="#222">والوسم داخل variant نفسه</text>
+  <text x="650" y="319" text-anchor="middle" font-size="14" fill="#222" direction="rtl">holds_alternative يسأله</text>
+
+  <!-- read path row -->
+  <g font-size="13" text-anchor="middle" fill="#333" font-family="Consolas, monospace" direction="ltr">
+    <text x="130" y="360">if (ps-&gt;k == dbl)</text>
+    <text x="130" y="378">ps-&gt;d</text>
+    <text x="390" y="360">if (ps-&gt;k == dbl)</text>
+    <text x="390" y="378">ps-&gt;v.d</text>
+    <text x="650" y="360">holds_alternative&lt;double&gt;</text>
+    <text x="650" y="378">get&lt;double&gt;(ps-&gt;v)</text>
+  </g>
+
+  <rect x="40" y="410" width="700" height="34" rx="6" fill="#f7f7f7" stroke="#aaa"/>
+  <text x="390" y="433" text-anchor="middle" font-size="14" fill="#222">union يوفّر المساحة ويترك الأمان للمبرمج؛ variant يوفّرها ويحفظ الوسم بنفسه</text>
+  <text x="20" y="470" font-size="12" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+</svg>
