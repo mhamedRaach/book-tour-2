@@ -1,0 +1,159 @@
+{
+  "book": "A Tour of C++ (2nd ed.), Bjarne Stroustrup",
+  "file": "2_book.pdf",
+  "pdf_page_count": 255,
+  "page_offset_note": "Arabic-numbered book page N = PDF page N+13. PDF pages are one-based and ranges are inclusive.",
+  "preface": {
+    "title": "Preface",
+    "pdf_start": 12,
+    "pdf_end": 13,
+    "book_start": "xi",
+    "book_end": "xii"
+  },
+  "chapters": [
+    {
+      "id": "1",
+      "title": "The Basics",
+      "pdf_start": 14,
+      "pdf_end": 32,
+      "book_start": 1,
+      "book_end": 19
+    },
+    {
+      "id": "2",
+      "title": "User-Defined Types",
+      "pdf_start": 34,
+      "pdf_end": 41,
+      "book_start": 21,
+      "book_end": 28
+    },
+    {
+      "id": "3",
+      "title": "Modularity",
+      "pdf_start": 42,
+      "pdf_end": 59,
+      "book_start": 29,
+      "book_end": 46
+    },
+    {
+      "id": "4",
+      "title": "Classes",
+      "pdf_start": 60,
+      "pdf_end": 77,
+      "book_start": 47,
+      "book_end": 64
+    },
+    {
+      "id": "5",
+      "title": "Essential Operations",
+      "pdf_start": 78,
+      "pdf_end": 90,
+      "book_start": 65,
+      "book_end": 77
+    },
+    {
+      "id": "6",
+      "title": "Templates",
+      "pdf_start": 92,
+      "pdf_end": 105,
+      "book_start": 79,
+      "book_end": 92
+    },
+    {
+      "id": "7",
+      "title": "Concepts and Generic Programming",
+      "pdf_start": 106,
+      "pdf_end": 118,
+      "book_start": 93,
+      "book_end": 105
+    },
+    {
+      "id": "8",
+      "title": "Library Overview",
+      "pdf_start": 120,
+      "pdf_end": 123,
+      "book_start": 107,
+      "book_end": 110
+    },
+    {
+      "id": "9",
+      "title": "Strings and Regular Expressions",
+      "pdf_start": 124,
+      "pdf_end": 135,
+      "book_start": 111,
+      "book_end": 122
+    },
+    {
+      "id": "10",
+      "title": "Input and Output",
+      "pdf_start": 136,
+      "pdf_end": 149,
+      "book_start": 123,
+      "book_end": 136
+    },
+    {
+      "id": "11",
+      "title": "Containers",
+      "pdf_start": 150,
+      "pdf_end": 161,
+      "book_start": 137,
+      "book_end": 148
+    },
+    {
+      "id": "12",
+      "title": "Algorithms",
+      "pdf_start": 162,
+      "pdf_end": 175,
+      "book_start": 149,
+      "book_end": 162
+    },
+    {
+      "id": "13",
+      "title": "Utilities",
+      "pdf_start": 176,
+      "pdf_end": 198,
+      "book_start": 163,
+      "book_end": 185
+    },
+    {
+      "id": "14",
+      "title": "Numerics",
+      "pdf_start": 200,
+      "pdf_end": 206,
+      "book_start": 187,
+      "book_end": 193
+    },
+    {
+      "id": "15",
+      "title": "Concurrency",
+      "pdf_start": 208,
+      "pdf_end": 219,
+      "book_start": 195,
+      "book_end": 206
+    },
+    {
+      "id": "16",
+      "title": "History and Compatibility",
+      "pdf_start": 220,
+      "pdf_end": 239,
+      "book_start": 207,
+      "book_end": 226
+    }
+  ],
+  "index": {
+    "title": "Index",
+    "pdf_start": 240,
+    "pdf_end": 253,
+    "book_start": 227,
+    "book_end": 240
+  },
+  "intentionally_blank_pdf_pages": [
+    11,
+    33,
+    91,
+    119,
+    199,
+    207,
+    254
+  ]
+}
