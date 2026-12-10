@@ -1,6 +1,6 @@
 # Chapter 5 — Essential Operations
 
-STATE: source-ready
+STATE: translating
 
 | Batch | Printed pages | PDF pages | Source | Translation |
 | --- | --- | --- | --- | --- |
