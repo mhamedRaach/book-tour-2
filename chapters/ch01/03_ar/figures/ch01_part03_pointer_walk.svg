@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Tahoma, Arial, sans-serif">
+  <title>تقدّم المؤشر p في الدالة count_char — رسم تعليمي إضافي</title>
+  <rect width="760" height="400" fill="#ffffff"/>
+  <text x="380" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">المؤشر يمشي على سلسلة C حتى المحرف 0</text>
+  <text x="380" y="56" text-anchor="middle" font-size="15" fill="#555" direction="ltr">count_char("banana", 'a')</text>
+
+  <!-- cells -->
+  <g font-family="Consolas, monospace" font-size="22" text-anchor="middle">
+    <rect x="110" y="150" width="80" height="60" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="150" y="189">'b'</text>
+    <rect x="190" y="150" width="80" height="60" fill="#fde9d4" stroke="#b85c00" stroke-width="2"/>
+    <text x="230" y="189">'a'</text>
+    <rect x="270" y="150" width="80" height="60" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="310" y="189">'n'</text>
+    <rect x="350" y="150" width="80" height="60" fill="#fde9d4" stroke="#b85c00" stroke-width="2"/>
+    <text x="390" y="189">'a'</text>
+    <rect x="430" y="150" width="80" height="60" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="470" y="189">'n'</text>
+    <rect x="510" y="150" width="80" height="60" fill="#fde9d4" stroke="#b85c00" stroke-width="2"/>
+    <text x="550" y="189">'a'</text>
+    <rect x="590" y="150" width="80" height="60" fill="#dddddd" stroke="#444" stroke-width="2"/>
+    <text x="630" y="189">0</text>
+  </g>
+  <g font-size="13" fill="#666" text-anchor="middle" font-family="Consolas, monospace">
+    <text x="150" y="232">[0]</text><text x="230" y="232">[1]</text><text x="310" y="232">[2]</text>
+    <text x="390" y="232">[3]</text><text x="470" y="232">[4]</text><text x="550" y="232">[5]</text><text x="630" y="232">[6]</text>
+  </g>
+  <text x="630" y="140" text-anchor="middle" font-size="13" fill="#444">نهاية السلسلة</text>
+
+  <!-- p arrow at start -->
+  <text x="150" y="98" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace">p</text>
+  <line x1="150" y1="104" x2="150" y2="146" stroke="#1f4e79" stroke-width="2.5"/>
+  <polygon points="144,140 150,150 156,140" fill="#1f4e79"/>
+  <!-- ++p hops -->
+  <g fill="none" stroke="#1f4e79" stroke-width="1.8" stroke-dasharray="5 4">
+    <path d="M160,112 Q190,90 222,112"/><path d="M240,112 Q270,90 302,112"/><path d="M320,112 Q350,90 382,112"/>
+    <path d="M400,112 Q430,90 462,112"/><path d="M480,112 Q510,90 542,112"/><path d="M560,112 Q590,90 622,112"/>
+  </g>
+  <text x="390" y="80" text-anchor="middle" font-size="14" fill="#1f4e79" direction="ltr">++p ×6</text>
+
+  <!-- counter -->
+  <g font-size="14" text-anchor="middle" fill="#b85c00">
+    <text x="230" y="262">n=1</text><text x="390" y="262">n=2</text><text x="550" y="262">n=3</text>
+  </g>
+
+  <rect x="110" y="290" width="560" height="70" rx="8" fill="#f7f7f7" stroke="#aaa"/>
+  <text x="390" y="318" text-anchor="middle" font-size="15" fill="#222">عند كل خانة: إن كان *p == 'a' تزداد n، ثم ++p</text>
+  <text x="390" y="344" text-anchor="middle" font-size="15" fill="#222">عند الخانة 0 يصبح الشرط *p خاطئًا فتتوقف الحلقة وتُرجع 3</text>
+
+  <text x="20" y="390" font-size="12" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+</svg>

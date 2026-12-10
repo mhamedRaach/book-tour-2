@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Tahoma, Arial, sans-serif">
+  <title>أعمار الكائنات في مثال النطاق — رسم تعليمي إضافي</title>
+  <rect width="760" height="440" fill="#ffffff"/>
+  <text x="380" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">متى يولد الكائن ومتى يُهدم؟ (Lifetime)</text>
+  <text x="380" y="58" text-anchor="middle" font-size="14" fill="#555">الزمن يتقدّم من اليسار إلى اليمين أثناء تشغيل البرنامج</text>
+
+  <!-- timeline axis -->
+  <line x1="190" y1="380" x2="730" y2="380" stroke="#444" stroke-width="2"/>
+  <polygon points="730,374 742,380 730,386" fill="#444"/>
+  <text x="200" y="404" font-size="13" fill="#444" text-anchor="middle">بدء البرنامج</text>
+  <text x="330" y="404" font-size="13" fill="#444" text-anchor="middle" direction="ltr">{ دخول register_user</text>
+  <text x="560" y="404" font-size="13" fill="#444" text-anchor="middle" direction="ltr">} خروج</text>
+  <text x="700" y="404" font-size="13" fill="#444" text-anchor="middle">نهاية البرنامج</text>
+  <line x1="330" y1="80" x2="330" y2="380" stroke="#bbb" stroke-dasharray="5 4"/>
+  <line x1="560" y1="80" x2="560" y2="380" stroke="#bbb" stroke-dasharray="5 4"/>
+
+  <!-- row labels (right side cells drawn left) -->
+  <text x="20" y="112" font-size="15" font-weight="bold" fill="#1f4e79" direction="ltr" text-anchor="start">users</text>
+  <text x="20" y="130" font-size="12" fill="#555">عام (global)</text>
+  <rect x="200" y="96" width="500" height="34" rx="6" fill="#1f4e79" opacity="0.85"/>
+  <text x="450" y="118" text-anchor="middle" font-size="14" fill="#fff">يعيش طوال البرنامج</text>
+
+  <text x="20" y="182" font-size="15" font-weight="bold" fill="#2e7d32" direction="ltr" text-anchor="start">id</text>
+  <text x="20" y="200" font-size="12" fill="#555">وسيط محلي (local)</text>
+  <rect x="330" y="166" width="230" height="34" rx="6" fill="#2e7d32" opacity="0.85"/>
+  <text x="445" y="188" text-anchor="middle" font-size="14" fill="#fff">داخل الكتلة فقط</text>
+
+  <text x="20" y="252" font-size="15" font-weight="bold" fill="#2e7d32" direction="ltr" text-anchor="start">greeting, p</text>
+  <text x="20" y="270" font-size="12" fill="#555">محليان (local)</text>
+  <rect x="350" y="236" width="210" height="34" rx="6" fill="#2e7d32" opacity="0.6"/>
+  <text x="455" y="258" text-anchor="middle" font-size="14" fill="#fff">يُهدمان عند }</text>
+
+  <text x="20" y="322" font-size="15" font-weight="bold" fill="#b85c00" direction="ltr" text-anchor="start">Account{...}</text>
+  <text x="20" y="340" font-size="12" fill="#555">بلا اسم، أُنشئ بـ new</text>
+  <rect x="370" y="306" width="330" height="34" rx="6" fill="#b85c00" opacity="0.85"/>
+  <text x="535" y="328" text-anchor="middle" font-size="14" fill="#fff">يبقى حتى delete (هنا: لم يُحذف قط ← تسرّب)</text>
+
+  <!-- pointer from p to Account -->
+  <path d="M380,270 L380,304" stroke="#b85c00" stroke-width="2" fill="none"/>
+  <polygon points="374,298 380,308 386,298" fill="#b85c00"/>
+  <text x="392" y="292" font-size="12" fill="#b85c00">p يشير إليه</text>
+
+  <text x="20" y="430" font-size="12" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+</svg>

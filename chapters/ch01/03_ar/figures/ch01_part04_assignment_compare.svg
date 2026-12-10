@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" font-family="Tahoma, Arial, sans-serif">
+  <title>ثلاثة أنواع من الإسناد بعد التنفيذ — رسم تعليمي إضافي</title>
+  <rect width="780" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b85c00"/>
+    </marker>
+  </defs>
+  <text x="390" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">ماذا يتغيّر بعد الإسناد؟ قيمة · مؤشر · مرجع</text>
+  <text x="390" y="56" text-anchor="middle" font-size="14" fill="#555" direction="ltr">int a = 5;  int b = 8;</text>
+
+  <!-- column headers -->
+  <g font-size="17" font-weight="bold" text-anchor="middle" fill="#1f4e79">
+    <text x="130" y="96">1) قيمة (value)</text>
+    <text x="390" y="96">2) مؤشر (pointer)</text>
+    <text x="650" y="96">3) مرجع (reference)</text>
+  </g>
+  <g font-size="14" text-anchor="middle" fill="#333" font-family="Consolas, monospace">
+    <text x="130" y="122">a = b;</text>
+    <text x="390" y="122">int* p=&amp;a; int* q=&amp;b;</text>
+    <text x="390" y="140">p = q;</text>
+    <text x="650" y="122">int&amp; r=a; int&amp; r2=b;</text>
+    <text x="650" y="140">r = r2;</text>
+  </g>
+  <line x1="260" y1="80" x2="260" y2="420" stroke="#ddd" stroke-width="2"/>
+  <line x1="520" y1="80" x2="520" y2="420" stroke="#ddd" stroke-width="2"/>
+
+  <!-- col 1 -->
+  <g font-family="Consolas, monospace" font-size="20" text-anchor="middle">
+    <text x="80" y="190" font-size="15" fill="#555">a</text>
+    <rect x="50" y="200" width="60" height="50" fill="#fde9d4" stroke="#b85c00" stroke-width="2"/>
+    <text x="80" y="233">8</text>
+    <text x="180" y="190" font-size="15" fill="#555">b</text>
+    <rect x="150" y="200" width="60" height="50" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="180" y="233">8</text>
+  </g>
+  <text x="130" y="290" text-anchor="middle" font-size="14" fill="#222">نُسخت القيمة إلى a</text>
+  <text x="130" y="312" text-anchor="middle" font-size="14" fill="#222">كائنان مستقلان</text>
+  <text x="130" y="334" text-anchor="middle" font-size="14" fill="#222">تغيير a لاحقًا لا يمسّ b</text>
+
+  <!-- col 2 -->
+  <g font-family="Consolas, monospace" font-size="18" text-anchor="middle">
+    <text x="320" y="180" font-size="15" fill="#555">p</text>
+    <rect x="295" y="186" width="50" height="40" fill="#fde9d4" stroke="#b85c00" stroke-width="2"/>
+    <text x="320" y="212" font-size="13">&amp;b</text>
+    <text x="460" y="180" font-size="15" fill="#555">q</text>
+    <rect x="435" y="186" width="50" height="40" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="460" y="212" font-size="13">&amp;b</text>
+    <text x="320" y="262" font-size="15" fill="#555">a</text>
+    <rect x="295" y="268" width="50" height="40" fill="#f4f4f4" stroke="#888" stroke-width="2"/>
+    <text x="320" y="295">5</text>
+    <text x="460" y="262" font-size="15" fill="#555">b</text>
+    <rect x="435" y="268" width="50" height="40" fill="#f4f4f4" stroke="#888" stroke-width="2"/>
+    <text x="460" y="295">8</text>
+  </g>
+  <path d="M330,226 Q400,250 440,268" fill="none" stroke="#b85c00" stroke-width="2.2" marker-end="url(#h)"/>
+  <line x1="460" y1="226" x2="460" y2="266" stroke="#1f4e79" stroke-width="2.2" marker-end="url(#h)"/>
+  <text x="390" y="340" text-anchor="middle" font-size="14" fill="#222">تغيّر المؤشر p نفسه</text>
+  <text x="390" y="362" text-anchor="middle" font-size="14" fill="#222">صار الاثنان يشيران إلى b</text>
+  <text x="390" y="384" text-anchor="middle" font-size="14" fill="#222">a لم تتغير: ما زالت 5</text>
+
+  <!-- col 3 -->
+  <g font-family="Consolas, monospace" font-size="20" text-anchor="middle">
+    <text x="600" y="190" font-size="15" fill="#555">a ← r</text>
+    <rect x="570" y="200" width="60" height="50" fill="#fde9d4" stroke="#b85c00" stroke-width="2"/>
+    <text x="600" y="233">8</text>
+    <text x="700" y="190" font-size="15" fill="#555">b ← r2</text>
+    <rect x="670" y="200" width="60" height="50" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="700" y="233">8</text>
+  </g>
+  <text x="650" y="290" text-anchor="middle" font-size="14" fill="#222">r ما زال مرتبطًا بـ a</text>
+  <text x="650" y="312" text-anchor="middle" font-size="14" fill="#222">قُرئت b عبر r2 وكُتبت في a</text>
+  <text x="650" y="334" text-anchor="middle" font-size="14" fill="#222">النتيجة كالحالة 1: a = 8</text>
+
+  <rect x="40" y="400" width="700" height="34" rx="6" fill="#f7f7f7" stroke="#aaa"/>
+  <text x="390" y="423" text-anchor="middle" font-size="14" fill="#222">إسناد المؤشر يغيّر «إلى أين يشير»، وإسناد المرجع يغيّر «الكائن المشار إليه»</text>
+  <text x="20" y="460" font-size="12" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+</svg>
