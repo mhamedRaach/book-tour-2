@@ -1,6 +1,6 @@
 # Chapter 4 — Classes
 
-STATE: source-ready
+STATE: translating
 
 | Batch | Printed pages | PDF pages | Source | Translation |
 | --- | --- | --- | --- | --- |
