@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="Tahoma, Arial, sans-serif">
+  <title>أعمار كائنات Vector في الدالة process — رسم تعليمي إضافي</title>
+  <rect width="800" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">المُنشئ يحجز والمُهدِّم يحرّر: أعمار الكائنات</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+  <text x="400" y="76" text-anchor="middle" font-size="14" fill="#555" font-family="Consolas, monospace" direction="ltr">process(3)</text>
+
+  <!-- time axis (left to right = time) -->
+  <line x1="60" y1="330" x2="750" y2="330" stroke="#555" stroke-width="1.5" marker-end="url(#t)"/>
+  <text direction="rtl" x="750" y="352" text-anchor="start" font-size="13" fill="#555">الزمن →</text>
+
+  <!-- step ticks -->
+  <g font-family="Consolas, monospace" font-size="12" fill="#222" direction="ltr" text-anchor="middle">
+    <line x1="100" y1="95" x2="100" y2="330" stroke="#ccc" stroke-dasharray="4 4"/>
+    <line x1="260" y1="95" x2="260" y2="330" stroke="#ccc" stroke-dasharray="4 4"/>
+    <line x1="520" y1="95" x2="520" y2="330" stroke="#ccc" stroke-dasharray="4 4"/>
+    <line x1="700" y1="95" x2="700" y2="330" stroke="#ccc" stroke-dasharray="4 4"/>
+    <text x="100" y="375">Vector a(3);</text>
+    <text x="260" y="375">Vector b(13);</text>
+    <text x="520" y="375">}  // inner</text>
+    <text x="700" y="375">}  // function</text>
+  </g>
+
+  <!-- a lifetime -->
+  <rect x="100" y="110" width="600" height="44" rx="6" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text x="120" y="138" font-size="15" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">a</text>
+  <text direction="rtl" x="400" y="138" text-anchor="middle" font-size="14" fill="#1f4e79">عمر a: يحمل 3 أعداد في المخزن الحر</text>
+
+  <!-- b lifetime -->
+  <rect x="260" y="175" width="260" height="44" rx="6" fill="#fdf6ee" stroke="#b85c00" stroke-width="2"/>
+  <text x="280" y="203" font-size="15" font-weight="bold" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">b</text>
+  <text direction="rtl" x="400" y="203" text-anchor="middle" font-size="14" fill="#b85c00">عمر b: 13 عددًا</text>
+
+  <!-- heap events -->
+  <g font-family="Consolas, monospace" font-size="12" direction="ltr" text-anchor="middle">
+    <text x="100" y="250" fill="#2e7d32">new double[3]</text>
+    <text x="260" y="250" fill="#2e7d32">new double[13]</text>
+    <text x="520" y="250" fill="#c62828">delete[] (13)</text>
+    <text x="700" y="250" fill="#c62828">delete[] (3)</text>
+  </g>
+  <g font-size="12" text-anchor="middle">
+    <text direction="rtl" x="100" y="268" fill="#2e7d32">المُنشئ</text>
+    <text direction="rtl" x="260" y="268" fill="#2e7d32">المُنشئ</text>
+    <text direction="rtl" x="520" y="268" fill="#c62828">المُهدِّم تلقائيًا</text>
+    <text direction="rtl" x="700" y="268" fill="#c62828">المُهدِّم تلقائيًا</text>
+  </g>
+
+  <!-- heap total -->
+  <text direction="rtl" x="770" y="300" text-anchor="start" font-size="13" fill="#222">مجموع المحجوز:</text>
+  <g font-family="Consolas, monospace" font-size="14" font-weight="bold" fill="#222" direction="ltr" text-anchor="middle">
+    <text x="180" y="300">3</text>
+    <text x="390" y="300">16</text>
+    <text x="610" y="300">3</text>
+    <text x="725" y="320">0</text>
+  </g>
+
+  <text direction="rtl" x="400" y="408" text-anchor="middle" font-size="14" fill="#222">لم يكتب المستخدم delete في أي مكان، والذاكرة تعود إلى الصفر.</text>
+</svg>

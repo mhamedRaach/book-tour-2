@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Tahoma, Arial, sans-serif">
+  <title>مسار استدعاء c[i] عبر vtbl — رسم تعليمي إضافي</title>
+  <rect width="800" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e79"/>
+    </marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b85c00"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">استدعاء افتراضي واحد، ودالتان مختلفتان</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- the call -->
+  <rect x="250" y="70" width="300" height="56" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="2"/>
+  <text x="400" y="94" text-anchor="middle" font-size="15" font-weight="bold" fill="#222" font-family="Consolas, monospace" direction="ltr">cout &lt;&lt; c[i];</text>
+  <text direction="rtl" x="400" y="116" text-anchor="middle" font-size="12" fill="#555">داخل الدالة use: يُترجَم مرة واحدة</text>
+
+  <!-- column headers -->
+  <text x="600" y="160" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">use(vc)</text>
+  <text x="200" y="160" text-anchor="middle" font-size="15" font-weight="bold" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">use(lc)</text>
+  <line x1="400" y1="140" x2="400" y2="500" stroke="#ddd" stroke-width="1.5"/>
+
+  <!-- step labels (middle) -->
+  <g font-size="12" fill="#555" text-anchor="middle">
+    <text direction="rtl" x="400" y="215">1 اقرأ المؤشر</text>
+    <text direction="rtl" x="400" y="320">2 الخانة 0</text>
+    <text direction="rtl" x="400" y="440">3 استدعِ</text>
+  </g>
+
+  <!-- RIGHT: Vector_container -->
+  <rect x="520" y="180" width="160" height="70" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <line x1="520" y1="215" x2="680" y2="215" stroke="#1f4e79" stroke-dasharray="5 4"/>
+  <text x="600" y="203" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">vptr ●</text>
+  <text x="600" y="238" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">v</text>
+  <text x="700" y="203" font-size="12" fill="#555" font-family="Consolas, monospace" direction="ltr">vc</text>
+  <line x1="600" y1="250" x2="600" y2="280" stroke="#1f4e79" stroke-width="2" marker-end="url(#b)"/>
+  <g font-family="Consolas, monospace" font-size="12" direction="ltr">
+    <rect x="490" y="282" width="220" height="28" fill="#cfe2f6" stroke="#1f4e79" stroke-width="2"/>
+    <rect x="490" y="310" width="220" height="28" fill="#fff" stroke="#1f4e79"/>
+    <rect x="490" y="338" width="220" height="28" fill="#fff" stroke="#1f4e79"/>
+    <text x="500" y="301" fill="#1f4e79">[0] operator[]</text>
+    <text x="500" y="329" fill="#555">[1] size</text>
+    <text x="500" y="357" fill="#555">[2] ~Vector_container</text>
+  </g>
+  <line x1="600" y1="366" x2="600" y2="410" stroke="#1f4e79" stroke-width="2" marker-end="url(#b)"/>
+  <rect x="470" y="412" width="260" height="44" rx="6" fill="#fff" stroke="#1f4e79" stroke-width="2"/>
+  <text x="600" y="439" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">Vector_container::operator[]</text>
+  <text direction="rtl" x="630" y="480" text-anchor="middle" font-size="13" fill="#1f4e79">قفزة مباشرة:</text>
+  <text x="560" y="480" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">v[i]</text>
+
+  <!-- LEFT: List_container -->
+  <rect x="120" y="180" width="160" height="70" fill="#fdf6ee" stroke="#b85c00" stroke-width="2"/>
+  <line x1="120" y1="215" x2="280" y2="215" stroke="#b85c00" stroke-dasharray="5 4"/>
+  <text x="200" y="203" text-anchor="middle" font-size="13" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">vptr ●</text>
+  <text x="200" y="238" text-anchor="middle" font-size="13" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">ld</text>
+  <text x="90" y="203" font-size="12" fill="#555" font-family="Consolas, monospace" direction="ltr">lc</text>
+  <line x1="200" y1="250" x2="200" y2="280" stroke="#b85c00" stroke-width="2" marker-end="url(#o)"/>
+  <g font-family="Consolas, monospace" font-size="12" direction="ltr">
+    <rect x="90" y="282" width="220" height="28" fill="#f8dfc4" stroke="#b85c00" stroke-width="2"/>
+    <rect x="90" y="310" width="220" height="28" fill="#fff" stroke="#b85c00"/>
+    <rect x="90" y="338" width="220" height="28" fill="#fff" stroke="#b85c00"/>
+    <text x="100" y="301" fill="#b85c00">[0] operator[]</text>
+    <text x="100" y="329" fill="#555">[1] size</text>
+    <text x="100" y="357" fill="#555">[2] ~List_container</text>
+  </g>
+  <line x1="200" y1="366" x2="200" y2="410" stroke="#b85c00" stroke-width="2" marker-end="url(#o)"/>
+  <rect x="70" y="412" width="260" height="44" rx="6" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+  <text x="200" y="439" text-anchor="middle" font-size="12" font-weight="bold" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">List_container::operator[]</text>
+  <text direction="rtl" x="200" y="480" text-anchor="middle" font-size="13" fill="#b85c00">مشي على عُقد القائمة</text>
+
+  <!-- arrows from call -->
+  <line x1="470" y1="126" x2="560" y2="176" stroke="#1f4e79" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#b)"/>
+  <line x1="330" y1="126" x2="240" y2="176" stroke="#b85c00" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
+
+  <text direction="rtl" x="400" y="510" text-anchor="middle" font-size="12" fill="#555">الخطوات واحدة والكود واحد؛ الجدول وحده يختلف.</text>
+</svg>

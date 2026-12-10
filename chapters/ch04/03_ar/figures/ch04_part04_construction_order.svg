@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Tahoma, Arial, sans-serif">
+  <title>ترتيب البناء والهدم في Smiley — رسم تعليمي إضافي</title>
+  <rect width="800" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c62828"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">البناء من الأساس، والهدم من المشتق</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- nested layers -->
+  <rect x="200" y="80" width="400" height="330" rx="10" fill="#fdf6ee" stroke="#b85c00" stroke-width="2"/>
+  <text x="400" y="104" text-anchor="middle" font-size="15" font-weight="bold" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">Smiley</text>
+  <text x="400" y="126" text-anchor="middle" font-size="13" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">eyes, mouth</text>
+
+  <rect x="240" y="140" width="320" height="240" rx="10" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text x="400" y="164" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">Circle</text>
+  <text x="400" y="186" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">x, r</text>
+
+  <rect x="280" y="205" width="240" height="145" rx="10" fill="#f4f4f4" stroke="#555" stroke-width="2"/>
+  <text x="400" y="232" text-anchor="middle" font-size="15" font-weight="bold" fill="#333" font-family="Consolas, monospace" direction="ltr">Shape</text>
+  <text x="400" y="256" text-anchor="middle" font-size="13" fill="#555" font-family="Consolas, monospace" direction="ltr">vptr</text>
+  <text direction="rtl" x="400" y="290" text-anchor="middle" font-size="13" fill="#555">الأساس: القاعدة</text>
+  <text direction="rtl" x="400" y="310" text-anchor="middle" font-size="13" fill="#555">يوجد أولًا ويبقى أخيرًا</text>
+
+  <!-- construction (right) -->
+  <text direction="rtl" x="700" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32">البناء</text>
+  <text x="700" y="120" text-anchor="middle" font-size="12" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">new Smiley{p,r}</text>
+  <line x1="700" y1="390" x2="700" y2="140" stroke="#2e7d32" stroke-width="3" marker-end="url(#g)"/>
+  <g font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">
+    <text x="715" y="340">1 Shape</text>
+    <text x="715" y="270">2 Circle</text>
+    <text x="715" y="200">3 members</text>
+    <text x="715" y="160">4 body</text>
+  </g>
+
+  <!-- destruction (left) -->
+  <text direction="rtl" x="100" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#c62828">الهدم</text>
+  <text x="100" y="120" text-anchor="middle" font-size="12" fill="#c62828" font-family="Consolas, monospace" direction="ltr">delete ps</text>
+  <line x1="100" y1="140" x2="100" y2="390" stroke="#c62828" stroke-width="3" marker-end="url(#r)"/>
+  <g font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr" text-anchor="end">
+    <text x="88" y="160">~Smiley 1</text>
+    <text x="88" y="200">members 2</text>
+    <text x="88" y="270">~Circle 3</text>
+    <text x="88" y="340">~Shape 4</text>
+  </g>
+
+  <text direction="rtl" x="400" y="436" text-anchor="middle" font-size="14" fill="#222">الهدم عكس البناء تمامًا. والمُهدِّم الافتراضي في الأساس يجعل الحذف يبدأ من المشتق:</text>
+  <text x="400" y="458" text-anchor="middle" font-size="13" fill="#555" font-family="Consolas, monospace" direction="ltr">virtual ~Shape()  +  Shape* ps  →  delete ps  →  ~Smiley() first</text>
+</svg>

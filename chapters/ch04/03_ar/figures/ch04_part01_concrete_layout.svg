@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Tahoma, Arial, sans-serif">
+  <title>النوع الملموس في الذاكرة: complex وVector — رسم تعليمي إضافي</title>
+  <rect width="800" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b85c00"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">النوع الملموس: التمثيل جزء من الكائن</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- region labels -->
+  <rect x="30" y="75" width="300" height="370" rx="8" fill="#f4f8fc" stroke="#1f4e79" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="180" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">المكدّس (stack)</text>
+  <rect x="430" y="75" width="340" height="370" rx="8" fill="#fdf6ee" stroke="#b85c00" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="600" y="98" text-anchor="middle" font-size="15" font-weight="bold" fill="#b85c00">المخزن الحر (free store / heap)</text>
+
+  <!-- complex z -->
+  <text x="60" y="135" font-size="15" font-weight="bold" fill="#222" font-family="Consolas, monospace" direction="ltr">complex z {1,2};</text>
+  <rect x="60" y="148" width="200" height="70" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2.5"/>
+  <line x1="60" y1="183" x2="260" y2="183" stroke="#1f4e79" stroke-width="1"/>
+  <text x="75" y="171" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">re: 1</text>
+  <text x="75" y="206" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">im: 2</text>
+  <text direction="rtl" x="180" y="240" text-anchor="middle" font-size="13" fill="#222">كل التمثيل داخل الكائن، ولا شيء خارجه</text>
+  <text x="180" y="260" text-anchor="middle" font-size="13" fill="#555" font-family="Consolas, monospace" direction="ltr">sizeof(complex) == 2*sizeof(double)</text>
+
+  <!-- Vector v -->
+  <text x="60" y="305" font-size="15" font-weight="bold" fill="#222" font-family="Consolas, monospace" direction="ltr">Vector v(4);</text>
+  <rect x="60" y="318" width="200" height="70" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2.5"/>
+  <line x1="60" y1="353" x2="260" y2="353" stroke="#1f4e79" stroke-width="1"/>
+  <text x="75" y="341" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">elem: ●</text>
+  <text x="75" y="376" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">sz: 4</text>
+  <text direction="rtl" x="180" y="410" text-anchor="middle" font-size="13" fill="#222">مقبض ثابت الحجم: مؤشر وعدد</text>
+  <text direction="rtl" x="180" y="430" text-anchor="middle" font-size="13" fill="#555">حجمه معروف مهما كان عدد العناصر</text>
+
+  <!-- heap array -->
+  <line x1="140" y1="335" x2="470" y2="335" stroke="#b85c00" stroke-width="2.2" marker-end="url(#a)"/>
+  <g font-family="Consolas, monospace" font-size="14" fill="#222" direction="ltr">
+    <rect x="475" y="315" width="65" height="40" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <rect x="540" y="315" width="65" height="40" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <rect x="605" y="315" width="65" height="40" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <rect x="670" y="315" width="65" height="40" fill="#fff" stroke="#b85c00" stroke-width="2"/>
+    <text x="507" y="341" text-anchor="middle">0</text>
+    <text x="572" y="341" text-anchor="middle">0</text>
+    <text x="637" y="341" text-anchor="middle">0</text>
+    <text x="702" y="341" text-anchor="middle">0</text>
+    <text x="507" y="308" text-anchor="middle" fill="#777" font-size="12">[0]</text>
+    <text x="572" y="308" text-anchor="middle" fill="#777" font-size="12">[1]</text>
+    <text x="637" y="308" text-anchor="middle" fill="#777" font-size="12">[2]</text>
+    <text x="702" y="308" text-anchor="middle" fill="#777" font-size="12">[3]</text>
+  </g>
+  <text direction="rtl" x="605" y="385" text-anchor="middle" font-size="13" fill="#b85c00">العناصر: حجزها المُنشئ بـ new</text>
+  <text direction="rtl" x="640" y="405" text-anchor="middle" font-size="13" fill="#b85c00">ويحرّرها المُهدِّم بـ</text>
+  <text x="550" y="405" text-anchor="middle" font-size="13" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">delete[]</text>
+
+  <!-- legend -->
+  <rect x="470" y="150" width="22" height="16" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2.5"/>
+  <text direction="rtl" text-anchor="start" x="750" y="164" font-size="13" fill="#222">الإطار الأزرق = التمثيل الظاهر للمترجم</text>
+  <text direction="rtl" text-anchor="start" x="750" y="194" font-size="13" fill="#222">لأنه ظاهر يعرف المترجم الحجم،</text>
+  <text direction="rtl" text-anchor="start" x="750" y="214" font-size="13" fill="#222">فيحجز الكائن محليًا وينسخه مباشرة.</text>
+  <text direction="rtl" text-anchor="start" x="750" y="244" font-size="13" fill="#555">الثمن: تغيير التمثيل يفرض إعادة الترجمة.</text>
+</svg>
