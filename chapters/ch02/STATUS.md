@@ -1,6 +1,6 @@
 # Chapter 2 — User-Defined Types
 
-STATE: translated
+STATE: pdf-in-progress
 
 | Batch | Printed pages | PDF pages | Source | Translation |
 | --- | --- | --- | --- | --- |
