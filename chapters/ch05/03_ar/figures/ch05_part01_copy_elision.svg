@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Tahoma, Arial, sans-serif">
+  <title>حذف النسخ عند التهيئة بقيمة مُعادة — رسم تعليمي إضافي</title>
+  <rect width="800" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">حذف النسخ: بناء الكائن مباشرة في الهدف</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+  <text x="400" y="78" text-anchor="middle" font-size="15" fill="#333" font-family="Consolas, monospace" direction="ltr">File_handle log = open_log("app.log");</text>
+
+  <!-- Row 1: without elision -->
+  <rect x="20" y="95" width="760" height="150" rx="8" fill="#fdf2f2" stroke="#c62828" stroke-width="1.5"/>
+  <text direction="rtl" x="765" y="120" text-anchor="start" font-size="16" font-weight="bold" fill="#c62828">١. دون حذف: ثلاث عمليات</text>
+
+  <!-- temp inside open_log (right) -->
+  <rect x="540" y="140" width="200" height="60" rx="6" fill="#ffffff" stroke="#555" stroke-width="1.5"/>
+  <text direction="rtl" x="640" y="165" text-anchor="middle" font-size="14" fill="#222">كائن مؤقت داخل الدالة</text>
+  <text x="640" y="188" text-anchor="middle" font-size="13" fill="#555" font-family="Consolas, monospace" direction="ltr">open_log(): temp</text>
+
+  <!-- arrow to log -->
+  <line x1="535" y1="170" x2="275" y2="170" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <text x="405" y="160" text-anchor="middle" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">File_handle(File_handle&amp;&amp;)</text>
+  <text direction="rtl" x="405" y="190" text-anchor="middle" font-size="13" fill="#c62828">نسخ أو نقل</text>
+
+  <!-- log (left) -->
+  <rect x="70" y="140" width="200" height="60" rx="6" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text x="170" y="176" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">log</text>
+
+  <text direction="rtl" x="640" y="228" text-anchor="middle" font-size="13" fill="#c62828">ثم يُهدم المؤقت</text>
+  <text x="510" y="228" text-anchor="middle" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">~File_handle()</text>
+
+  <!-- Row 2: with elision -->
+  <rect x="20" y="265" width="760" height="130" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
+  <text direction="rtl" x="765" y="290" text-anchor="start" font-size="16" font-weight="bold" fill="#2e7d32">٢. مع الحذف: عملية واحدة</text>
+
+  <rect x="540" y="310" width="200" height="60" rx="6" fill="#ffffff" stroke="#555" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text direction="rtl" x="640" y="336" text-anchor="middle" font-size="14" fill="#222">الدالة تبني نتيجتها</text>
+  <text x="640" y="358" text-anchor="middle" font-size="13" fill="#555" font-family="Consolas, monospace" direction="ltr">open_log()</text>
+
+  <line x1="535" y1="340" x2="275" y2="340" stroke="#2e7d32" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <text direction="rtl" x="405" y="330" text-anchor="middle" font-size="13" fill="#2e7d32">تكتب مباشرة في ذاكرة الهدف</text>
+  <text direction="rtl" x="405" y="360" text-anchor="middle" font-size="13" fill="#2e7d32">لا مؤقت، لا نسخ، لا نقل</text>
+
+  <rect x="70" y="310" width="200" height="60" rx="6" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text x="170" y="346" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">log</text>
+
+  <text direction="rtl" x="370" y="425" text-anchor="middle" font-size="13" fill="#555">الحذف إلزامي عند إعادة قيمة مؤقتة، وجائز عند إعادة متغير محلي مسمّى</text>
+  <text x="640" y="425" text-anchor="middle" font-size="13" font-weight="bold" fill="#555" font-family="Consolas, monospace" direction="ltr">C++17:</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="Tahoma, Arial, sans-serif">
+  <title>انتقال ملكية الموارد خارج نطاق prepare — رسم تعليمي إضافي</title>
+  <rect width="800" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/>
+    </marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">النقل يُخرج الموارد من النطاق دون نسخها</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- prepare() scope on the right -->
+  <rect x="430" y="75" width="350" height="300" rx="10" fill="#f7f7f7" stroke="#555" stroke-width="1.5" stroke-dasharray="7 4"/>
+  <text direction="rtl" x="765" y="100" text-anchor="start" font-size="15" font-weight="bold" fill="#222">نطاق الدالة</text>
+  <text x="450" y="100" font-size="14" fill="#333" font-family="Consolas, monospace" direction="ltr">prepare(int n)</text>
+
+  <!-- t -->
+  <rect x="610" y="130" width="140" height="50" rx="6" fill="#fdf6ee" stroke="#b85c00" stroke-width="1.5"/>
+  <text x="680" y="152" text-anchor="middle" font-size="15" font-weight="bold" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">t</text>
+  <text direction="rtl" x="680" y="171" text-anchor="middle" font-size="12" fill="#b85c00">صار فارغًا</text>
+
+  <!-- data -->
+  <rect x="610" y="250" width="140" height="50" rx="6" fill="#fdf6ee" stroke="#b85c00" stroke-width="1.5"/>
+  <text x="680" y="272" text-anchor="middle" font-size="15" font-weight="bold" fill="#b85c00" font-family="Consolas, monospace" direction="ltr">data</text>
+  <text direction="rtl" x="680" y="291" text-anchor="middle" font-size="12" fill="#b85c00">صار فارغًا</text>
+
+  <!-- end of scope note -->
+  <text direction="rtl" x="765" y="340" text-anchor="start" font-size="13" fill="#555">عند نهاية النطاق يُهدم الكائنان</text>
+  <text direction="rtl" x="765" y="360" text-anchor="start" font-size="13" fill="#555">المنقول منهما، فلا يُحرَّر شيء</text>
+
+  <!-- outside: workers and v on the left -->
+  <rect x="30" y="120" width="220" height="70" rx="6" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text x="140" y="148" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">workers[0]</text>
+  <text direction="rtl" x="140" y="174" text-anchor="middle" font-size="13" fill="#1f4e79">يملك خيط النظام الآن</text>
+
+  <rect x="30" y="240" width="220" height="70" rx="6" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text x="140" y="268" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">v</text>
+  <text direction="rtl" x="140" y="294" text-anchor="middle" font-size="13" fill="#1f4e79">يملك المليون عنصر الآن</text>
+
+  <!-- move arrows -->
+  <line x1="605" y1="155" x2="255" y2="155" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#m)"/>
+  <text x="430" y="145" text-anchor="middle" font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">workers.push_back(std::move(t));</text>
+  <text direction="rtl" x="340" y="175" text-anchor="middle" font-size="12" fill="#2e7d32">نقل إجباري: thread لا يُنسخ</text>
+
+  <line x1="605" y1="275" x2="255" y2="275" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#m)"/>
+  <text x="430" y="265" text-anchor="middle" font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">return data;</text>
+  <text direction="rtl" x="340" y="295" text-anchor="middle" font-size="12" fill="#2e7d32">نقل اختياري: لا نريد نسخ المليون</text>
+
+
+
+  <text direction="rtl" x="400" y="410" text-anchor="middle" font-size="14" fill="#555">الموارد نفسها (الخيط والمصفوفة) لم تتحرك؛ تغيّر مالكها فقط</text>
+</svg>
