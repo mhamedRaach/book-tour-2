@@ -1,6 +1,6 @@
 # Chapter 1 — The Basics
 
-STATE: translated
+STATE: pdf-in-progress
 
 | Batch | Printed pages | PDF pages | Source | Translation |
 | --- | --- | --- | --- | --- |
