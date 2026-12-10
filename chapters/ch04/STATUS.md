@@ -1,6 +1,6 @@
 # Chapter 4 — Classes
 
-STATE: translated
+STATE: pdf-in-progress
 
 | Batch | Printed pages | PDF pages | Source | Translation |
 | --- | --- | --- | --- | --- |
