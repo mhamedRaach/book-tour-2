@@ -190,7 +190,7 @@ C++ supports two notions of immutability:
 - constexpr: meaning roughly ‘‘to be evaluated at compile time.’’ This is used primarily to specify constants, to allow placement of data in read-only memory (where it is unlikely to be corrupted), and for performance. The value of a constexpr must be calculated by the compiler. For example:
 
 ~~~cpp
-constexprint dmv = 17; // dmv is a named constant
+constexpr int dmv = 17; // dmv is a named constant
 int var = 17; // var is not a constant
 const double sqv = sqrt(var); // sqv is a named constant, possibly computed at run time
 
