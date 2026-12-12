@@ -92,7 +92,7 @@ template<typename C>
 ‎`X`.‎**
 
 > **للمدرّس:** في الكتاب<br>
-> ‎«for a vector<X>, Value_type<X> is X»،‎<br>
+> ‎«for a vector\<X>, Value_type\<X> is X»،‎<br>
 > والمقصود<br>
 > ‎`Value_type<vector<X>>`؛‎<br>
 > خطأ مطبعي. وفي الجملة السابقة<br>
