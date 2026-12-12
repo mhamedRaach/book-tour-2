@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 580" font-family="Tahoma, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 636" font-family="Tahoma, Arial, sans-serif">
   <title>نمو Vector بالمضاعفة عند push_back — رسم تعليمي إضافي</title>
-  <rect width="820" height="580" fill="#ffffff"/>
+  <rect width="820" height="636" fill="#ffffff"/>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
@@ -15,60 +15,60 @@
     </pattern>
   </defs>
 
-  <text direction="rtl" x="410" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">نمو Vector بالمضاعفة عند كل امتلاء</text>
-  <text direction="rtl" x="410" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
-  <text x="410" y="78" text-anchor="middle" font-size="14" fill="#333" font-family="Consolas, monospace" direction="ltr">reserve(size()==0 ? 8 : 2*size());</text>
+  <text direction="rtl" x="410" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222"><tspan>نمو</tspan><tspan x="410" dy="27.3" direction="ltr" unicode-bidi="isolate">Vector</tspan><tspan x="410" dy="27.3">بالمضاعفة عند كل امتلاء</tspan></text>
+  <text direction="rtl" x="410" y="108" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+  <text x="410" y="134" text-anchor="middle" font-size="14" fill="#333" font-family="Consolas, monospace" direction="ltr">reserve(size()==0 ? 8 : 2*size());</text>
 
   <!-- Row 1 -->
-  <text direction="rtl" x="790" y="112" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">١. بعد الإضافة الأولى: حُجزت 8 خانات وبُني عنصر واحد</text>
-  <text x="60" y="137" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">elem</text>
-  <text x="90" y="137" text-anchor="start" font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">space</text>
-  <text x="300" y="137" text-anchor="middle" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">last</text>
-  <line x1="60" y1="142" x2="60" y2="156" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
-  <line x1="90" y1="142" x2="90" y2="156" stroke="#2e7d32" stroke-width="2" marker-end="url(#a)"/>
-  <line x1="300" y1="142" x2="300" y2="156" stroke="#c62828" stroke-width="2" marker-end="url(#a)"/>
-  <rect x="60" y="158" width="240" height="34" fill="url(#empty)" stroke="#888" stroke-dasharray="4 3"/>
-  <rect x="60" y="158" width="30" height="34" fill="url(#full)" stroke="#1f4e79"/>
-  <text xml:space="preserve" x="60" y="215" text-anchor="start" font-size="13" fill="#333" font-family="Consolas, monospace" direction="ltr">size() == 1    capacity() == 8</text>
+  <text direction="rtl" x="790" y="168" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">١. بعد الإضافة الأولى: حُجزت 8 خانات وبُني عنصر واحد</text>
+  <text x="60" y="193" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">elem</text>
+  <text x="90" y="193" text-anchor="start" font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">space</text>
+  <text x="300" y="193" text-anchor="middle" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">last</text>
+  <line x1="60" y1="198" x2="60" y2="212" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="90" y1="198" x2="90" y2="212" stroke="#2e7d32" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="300" y1="198" x2="300" y2="212" stroke="#c62828" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="60" y="214" width="240" height="34" fill="url(#empty)" stroke="#888" stroke-dasharray="4 3"/>
+  <rect x="60" y="214" width="30" height="34" fill="url(#full)" stroke="#1f4e79"/>
+  <text xml:space="preserve" x="60" y="271" text-anchor="start" font-size="13" fill="#333" font-family="Consolas, monospace" direction="ltr">size() == 1    capacity() == 8</text>
 
   <!-- Row 2 -->
-  <text direction="rtl" x="790" y="252" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">٢. بعد الإضافة الثامنة: السعة ممتلئة، ويلتقي المؤشران</text>
-  <text x="60" y="277" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">elem</text>
-  <text x="296" y="277" text-anchor="end" font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">space</text>
-  <text x="304" y="277" text-anchor="start" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">= last</text>
-  <line x1="60" y1="282" x2="60" y2="296" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
-  <line x1="300" y1="282" x2="300" y2="296" stroke="#c62828" stroke-width="2" marker-end="url(#a)"/>
-  <rect x="60" y="298" width="240" height="34" fill="url(#full)" stroke="#1f4e79"/>
-  <text xml:space="preserve" x="60" y="355" text-anchor="start" font-size="13" fill="#333" font-family="Consolas, monospace" direction="ltr">size() == 8    capacity() == 8    capacity() &lt; size()+1</text>
+  <text direction="rtl" x="790" y="308" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">٢. بعد الإضافة الثامنة: السعة ممتلئة، ويلتقي المؤشران</text>
+  <text x="60" y="333" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">elem</text>
+  <text x="296" y="333" text-anchor="end" font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">space</text>
+  <text x="304" y="333" text-anchor="start" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">= last</text>
+  <line x1="60" y1="338" x2="60" y2="352" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="300" y1="338" x2="300" y2="352" stroke="#c62828" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="60" y="354" width="240" height="34" fill="url(#full)" stroke="#1f4e79"/>
+  <text xml:space="preserve" x="60" y="411" text-anchor="start" font-size="13" fill="#333" font-family="Consolas, monospace" direction="ltr">size() == 8    capacity() == 8    capacity() &lt; size()+1</text>
 
   <!-- Row 3 -->
-  <text direction="rtl" x="790" y="392" text-anchor="start" font-size="16" font-weight="bold" fill="#c62828">٣. الإضافة التاسعة: لا مكان، فيُستدعى</text>
-  <text x="470" y="392" text-anchor="end" font-size="15" font-weight="bold" fill="#c62828" font-family="Consolas, monospace" direction="ltr">reserve(16)</text>
-  <text x="60" y="417" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">elem</text>
-  <text x="330" y="417" text-anchor="middle" font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">space</text>
-  <text x="540" y="417" text-anchor="middle" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">last</text>
-  <line x1="60" y1="422" x2="60" y2="436" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
-  <line x1="330" y1="422" x2="330" y2="436" stroke="#2e7d32" stroke-width="2" marker-end="url(#a)"/>
-  <line x1="540" y1="422" x2="540" y2="436" stroke="#c62828" stroke-width="2" marker-end="url(#a)"/>
-  <rect x="60" y="438" width="480" height="34" fill="url(#empty)" stroke="#888" stroke-dasharray="4 3"/>
-  <rect x="60" y="438" width="240" height="34" fill="url(#full)" stroke="#1f4e79"/>
-  <rect x="300" y="438" width="30" height="34" fill="#a5d6a7" stroke="#2e7d32" stroke-width="1.5"/>
+  <text direction="rtl" x="790" y="448" text-anchor="start" font-size="16" font-weight="bold" fill="#c62828">٣. الإضافة التاسعة: لا مكان، فيُستدعى</text>
+  <text x="470" y="448" text-anchor="end" font-size="15" font-weight="bold" fill="#c62828" font-family="Consolas, monospace" direction="ltr">reserve(16)</text>
+  <text x="60" y="473" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">elem</text>
+  <text x="330" y="473" text-anchor="middle" font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">space</text>
+  <text x="540" y="473" text-anchor="middle" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">last</text>
+  <line x1="60" y1="478" x2="60" y2="492" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="330" y1="478" x2="330" y2="492" stroke="#2e7d32" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="540" y1="478" x2="540" y2="492" stroke="#c62828" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="60" y="494" width="480" height="34" fill="url(#empty)" stroke="#888" stroke-dasharray="4 3"/>
+  <rect x="60" y="494" width="240" height="34" fill="url(#full)" stroke="#1f4e79"/>
+  <rect x="300" y="494" width="30" height="34" fill="#a5d6a7" stroke="#2e7d32" stroke-width="1.5"/>
 
   <!-- old block -->
-  <text direction="rtl" x="702" y="428" text-anchor="middle" font-size="13" fill="#999">الكتلة القديمة تُحرَّر</text>
-  <rect x="630" y="438" width="144" height="34" fill="#f2f2f2" stroke="#aaa" stroke-width="1" stroke-dasharray="4 3"/>
-  <line x1="630" y1="438" x2="774" y2="472" stroke="#c62828" stroke-width="1.5"/>
-  <line x1="630" y1="472" x2="774" y2="438" stroke="#c62828" stroke-width="1.5"/>
-  <line x1="625" y1="455" x2="546" y2="455" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
-  <text direction="rtl" x="586" y="492" text-anchor="middle" font-size="13" fill="#555">نقل 8 عناصر</text>
-  <text xml:space="preserve" x="60" y="495" text-anchor="start" font-size="13" fill="#333" font-family="Consolas, monospace" direction="ltr">size() == 9    capacity() == 16</text>
+  <text direction="rtl" x="702" y="484" text-anchor="middle" font-size="13" fill="#999">الكتلة القديمة تُحرَّر</text>
+  <rect x="630" y="494" width="144" height="34" fill="#f2f2f2" stroke="#aaa" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="630" y1="494" x2="774" y2="528" stroke="#c62828" stroke-width="1.5"/>
+  <line x1="630" y1="528" x2="774" y2="494" stroke="#c62828" stroke-width="1.5"/>
+  <line x1="625" y1="511" x2="546" y2="511" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <text direction="rtl" x="586" y="548" text-anchor="middle" font-size="13" fill="#555">نقل 8 عناصر</text>
+  <text xml:space="preserve" x="60" y="551" text-anchor="start" font-size="13" fill="#333" font-family="Consolas, monospace" direction="ltr">size() == 9    capacity() == 16</text>
 
   <!-- legend -->
-  <rect x="742" y="525" width="30" height="20" fill="#cfd8e3" stroke="#1f4e79"/>
-  <text direction="rtl" x="732" y="540" text-anchor="start" font-size="13" fill="#333">عنصر مبني</text>
-  <rect x="610" y="525" width="30" height="20" fill="#a5d6a7" stroke="#2e7d32"/>
-  <text direction="rtl" x="600" y="540" text-anchor="start" font-size="13" fill="#333">العنصر المضاف الآن</text>
-  <rect x="430" y="525" width="30" height="20" fill="#ffffff" stroke="#888" stroke-dasharray="3 2"/>
-  <text direction="rtl" x="420" y="540" text-anchor="start" font-size="13" fill="#333">خانة محجوزة غير مهيأة</text>
-  <text direction="rtl" x="410" y="568" text-anchor="middle" font-size="13" fill="#555">ثلاث إعادات حجز فقط في أول عشرين إضافة: عند الإضافة 1 و9 و17</text>
+  <rect x="742" y="581" width="30" height="20" fill="#cfd8e3" stroke="#1f4e79"/>
+  <text direction="rtl" x="732" y="596" text-anchor="start" font-size="13" fill="#333">عنصر مبني</text>
+  <rect x="610" y="581" width="30" height="20" fill="#a5d6a7" stroke="#2e7d32"/>
+  <text direction="rtl" x="600" y="596" text-anchor="start" font-size="13" fill="#333">العنصر المضاف الآن</text>
+  <rect x="430" y="581" width="30" height="20" fill="#ffffff" stroke="#888" stroke-dasharray="3 2"/>
+  <text direction="rtl" x="420" y="596" text-anchor="start" font-size="13" fill="#333">خانة محجوزة غير مهيأة</text>
+  <text direction="rtl" x="410" y="624" text-anchor="middle" font-size="13" fill="#555">ثلاث إعادات حجز فقط في أول عشرين إضافة: عند الإضافة 1 و9 و17</text>
 </svg>
