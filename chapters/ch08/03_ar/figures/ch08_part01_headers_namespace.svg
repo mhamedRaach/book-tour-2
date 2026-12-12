@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Tahoma, Arial, sans-serif">
+  <title>الترويسات ومجال الأسماء std — رسم تعليمي إضافي</title>
+  <rect width="800" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">الترويسة تُدخل التصريحات، ومجال الأسماء يحدد التسمية</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- Step 1 -->
+  <rect x="20" y="70" width="760" height="190" rx="8" fill="#f3f8fd" stroke="#1f4e79" stroke-width="1.5"/>
+  <text direction="rtl" x="765" y="96" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">الخطوة ١: التضمين يُدخل التصريحات</text>
+
+  <!-- headers (right) -->
+  <rect x="570" y="115" width="180" height="44" rx="6" fill="#ffffff" stroke="#555" stroke-width="1.5"/>
+  <text x="660" y="143" text-anchor="middle" font-size="15" fill="#222" font-family="Consolas, monospace" direction="ltr">#include &lt;string&gt;</text>
+  <rect x="570" y="175" width="180" height="44" rx="6" fill="#ffffff" stroke="#555" stroke-width="1.5"/>
+  <text x="660" y="203" text-anchor="middle" font-size="15" fill="#222" font-family="Consolas, monospace" direction="ltr">#include &lt;list&gt;</text>
+  <text direction="rtl" x="660" y="243" text-anchor="middle" font-size="13" fill="#555">ترويسات قياسية</text>
+
+  <!-- arrows -->
+  <line x1="565" y1="137" x2="405" y2="160" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="565" y1="197" x2="405" y2="180" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- namespace std (left) -->
+  <rect x="60" y="110" width="340" height="120" rx="10" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="385" y="132" text-anchor="start" font-size="14" font-weight="bold" fill="#1f4e79">مجال الأسماء</text>
+  <text x="80" y="132" text-anchor="start" font-size="15" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">namespace std</text>
+  <rect x="85" y="150" width="135" height="40" rx="6" fill="#ffffff" stroke="#1f4e79" stroke-width="1.5"/>
+  <text x="152" y="176" text-anchor="middle" font-size="15" fill="#222" font-family="Consolas, monospace" direction="ltr">string</text>
+  <rect x="240" y="150" width="135" height="40" rx="6" fill="#ffffff" stroke="#1f4e79" stroke-width="1.5"/>
+  <text x="307" y="176" text-anchor="middle" font-size="15" fill="#222" font-family="Consolas, monospace" direction="ltr">list</text>
+  <text direction="rtl" x="230" y="215" text-anchor="middle" font-size="13" fill="#555">التصريحات صارت معروفة للمترجم</text>
+
+  <!-- arrow down -->
+  <line x1="400" y1="262" x2="400" y2="290" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- Step 2 -->
+  <rect x="20" y="295" width="760" height="250" rx="8" fill="#f6fbf3" stroke="#2e7d32" stroke-width="1.5"/>
+  <text direction="rtl" x="765" y="321" text-anchor="start" font-size="16" font-weight="bold" fill="#2e7d32">الخطوة ٢: اختر كيف تسمّي الأداة</text>
+
+  <!-- option A (right) -->
+  <rect x="540" y="340" width="225" height="190" rx="8" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+  <text direction="rtl" x="652" y="366" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">البادئة الكاملة</text>
+  <text x="652" y="404" text-anchor="middle" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">std::string s;</text>
+  <text direction="rtl" x="652" y="446" text-anchor="middle" font-size="13" fill="#2e7d32">آمن دائمًا</text>
+  <text direction="rtl" x="652" y="470" text-anchor="middle" font-size="13" fill="#555">الأنسب في ملفات الترويسة</text>
+
+  <!-- option B (middle) -->
+  <rect x="290" y="340" width="225" height="190" rx="8" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+  <text direction="rtl" x="402" y="366" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">إعلان using لاسم واحد</text>
+  <text x="402" y="404" text-anchor="middle" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">using std::string;</text>
+  <text x="402" y="426" text-anchor="middle" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">string s;</text>
+  <text direction="rtl" x="402" y="460" text-anchor="middle" font-size="13" fill="#555">يُدخل اسمًا واحدًا فقط</text>
+
+  <!-- option C (left) -->
+  <rect x="35" y="340" width="230" height="190" rx="8" fill="#fffaf0" stroke="#e08a00" stroke-width="1.5"/>
+  <text direction="rtl" x="150" y="366" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">توجيه using لكل الأسماء</text>
+  <text x="150" y="404" text-anchor="middle" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">using namespace std;</text>
+  <text x="150" y="426" text-anchor="middle" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">string s;</text>
+  <text direction="rtl" x="150" y="460" text-anchor="middle" font-size="13" fill="#b26a00">أسلوب الكتاب للتبسيط</text>
+  <text direction="rtl" x="150" y="484" text-anchor="middle" font-size="13" fill="#b26a00">خطر تصادم الأسماء</text>
+  <text x="150" y="508" text-anchor="middle" font-size="12" fill="#777" font-family="Consolas, monospace" direction="ltr">count vs std::count</text>
+</svg>
