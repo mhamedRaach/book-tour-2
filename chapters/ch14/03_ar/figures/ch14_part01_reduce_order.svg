@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Tahoma, Arial, sans-serif">
+  <title>ترتيب الجمع في accumulate مقابل reduce — رسم تعليمي إضافي</title>
+  <rect width="800" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">ترتيب الجمع: سلسلة مقابل شجرة</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+  <text x="400" y="76" text-anchor="middle" font-size="14" fill="#333" font-family="Consolas, monospace" direction="ltr">readings = {0.5, 1.5, 2.0, 6.0}</text>
+
+  <!-- Right panel: accumulate -->
+  <rect x="410" y="90" width="370" height="330" rx="8" fill="#e8f1fb" stroke="#1f4e79"/>
+  <text x="595" y="118" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">accumulate(b, e, 0.0)</text>
+  <text direction="rtl" x="595" y="140" text-anchor="middle" font-size="13" fill="#1f4e79">بالترتيب، من اليسار إلى اليمين</text>
+  <g font-family="Consolas, monospace" font-size="15" text-anchor="middle" direction="ltr">
+    <rect x="440" y="160" width="140" height="34" rx="5" fill="#fff" stroke="#1f4e79"/><text x="510" y="182">0.0 + 0.5</text>
+    <text x="680" y="182" fill="#1f4e79">= 0.5</text>
+    <rect x="440" y="215" width="140" height="34" rx="5" fill="#fff" stroke="#1f4e79"/><text x="510" y="237">0.5 + 1.5</text>
+    <text x="680" y="237" fill="#1f4e79">= 2.0</text>
+    <rect x="440" y="270" width="140" height="34" rx="5" fill="#fff" stroke="#1f4e79"/><text x="510" y="292">2.0 + 2.0</text>
+    <text x="680" y="292" fill="#1f4e79">= 4.0</text>
+    <rect x="440" y="325" width="140" height="34" rx="5" fill="#fff" stroke="#1f4e79"/><text x="510" y="347">4.0 + 6.0</text>
+    <text x="680" y="347" fill="#1f4e79" font-weight="bold">= 10.0</text>
+  </g>
+  <line x1="510" y1="195" x2="510" y2="212" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="510" y1="250" x2="510" y2="267" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="510" y1="305" x2="510" y2="322" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <text direction="rtl" x="595" y="395" text-anchor="middle" font-size="13" fill="#1f4e79">أربع خطوات متتالية، كل خطوة تنتظر سابقتها</text>
+
+  <!-- Left panel: reduce -->
+  <rect x="20" y="90" width="370" height="330" rx="8" fill="#eef7ee" stroke="#2e7d32"/>
+  <text x="205" y="118" text-anchor="middle" font-size="16" font-weight="bold" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">reduce(par, b, e)</text>
+  <text direction="rtl" x="205" y="140" text-anchor="middle" font-size="13" fill="#2e7d32">ترتيب غير محدد: قد يجمع أزواجًا معًا</text>
+  <g font-family="Consolas, monospace" font-size="15" text-anchor="middle" direction="ltr">
+    <rect x="45" y="165" width="70" height="32" rx="5" fill="#fff" stroke="#2e7d32"/><text x="80" y="186">0.5</text>
+    <rect x="125" y="165" width="70" height="32" rx="5" fill="#fff" stroke="#2e7d32"/><text x="160" y="186">1.5</text>
+    <rect x="215" y="165" width="70" height="32" rx="5" fill="#fff" stroke="#2e7d32"/><text x="250" y="186">2.0</text>
+    <rect x="295" y="165" width="70" height="32" rx="5" fill="#fff" stroke="#2e7d32"/><text x="330" y="186">6.0</text>
+    <rect x="80" y="250" width="80" height="32" rx="5" fill="#fff" stroke="#2e7d32"/><text x="120" y="271">2.0</text>
+    <rect x="250" y="250" width="80" height="32" rx="5" fill="#fff" stroke="#2e7d32"/><text x="290" y="271">8.0</text>
+    <rect x="160" y="330" width="90" height="34" rx="5" fill="#fff" stroke="#2e7d32" stroke-width="2"/><text x="205" y="352" font-weight="bold">10.0</text>
+  </g>
+  <line x1="80" y1="198" x2="112" y2="247" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="160" y1="198" x2="128" y2="247" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="250" y1="198" x2="282" y2="247" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="330" y1="198" x2="298" y2="247" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="120" y1="283" x2="195" y2="327" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="290" y1="283" x2="215" y2="327" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="125" y="215" width="160" height="22" rx="4" fill="#eef7ee"/>
+  <text direction="rtl" x="205" y="231" text-anchor="middle" font-size="12" fill="#2e7d32">خيطان يعملان في الوقت نفسه</text>
+  <text direction="rtl" x="205" y="395" text-anchor="middle" font-size="13" fill="#2e7d32">مستويان فقط بدل أربع خطوات متتالية</text>
+
+  <text direction="rtl" x="400" y="450" text-anchor="middle" font-size="14" fill="#c62828">النتيجة واحدة هنا، لكن مع أعداد عشرية أخرى قد يختلف التقريب باختلاف الترتيب</text>
+</svg>
