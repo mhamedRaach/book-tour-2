@@ -7,7 +7,7 @@
     </marker>
   </defs>
 
-  <text direction="rtl" x="480" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#222"><tspan>ماذا يرى الرابط؟ تشويه الأسماء وربط لغة</tspan><tspan x="480" dy="27.3" direction="ltr" unicode-bidi="isolate">C</tspan></text>
+  <text direction="rtl" x="480" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#222"><tspan>ماذا يرى الرابط؟ تشويه الأسماء وربط لغة</tspan><tspan x="480" dy="27.3">‎C‎</tspan></text>
   <text direction="rtl" x="480" y="82" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
 
   <!-- column headers -->
@@ -38,11 +38,11 @@
   <rect x="290" y="314" width="160" height="48" rx="6" fill="#ffffff" stroke="#2e7d32"/>
   <text x="370" y="344" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">cbrt</text>
 
-  <text direction="rtl" x="740" y="388" text-anchor="middle" font-size="13" fill="#2e7d32"><tspan>ربط لغة</tspan><tspan x="740" dy="16.9" direction="ltr" unicode-bidi="isolate">C:</tspan><tspan x="740" dy="16.9">الاسم كما هو، فلا يُسمح إلا بدالة واحدة بهذا الاسم</tspan></text>
+  <text direction="rtl" x="740" y="388" text-anchor="middle" font-size="13" fill="#2e7d32"><tspan>ربط لغة</tspan><tspan x="740" dy="16.9">‎C:‎</tspan><tspan x="740" dy="16.9">الاسم كما هو، فلا يُسمح إلا بدالة واحدة بهذا الاسم</tspan></text>
 
   <!-- C library box -->
   <rect x="290" y="460" width="160" height="72" rx="6" fill="#fff8d6" stroke="#8a6d00" stroke-width="1.5"/>
-  <text direction="rtl" x="370" y="484" text-anchor="middle" font-size="13" fill="#8a6d00"><tspan>مكتبة مترجمة بـ</tspan><tspan x="370" dy="16.9" direction="ltr" unicode-bidi="isolate">C</tspan></text>
+  <text direction="rtl" x="370" y="484" text-anchor="middle" font-size="13" fill="#8a6d00"><tspan>مكتبة مترجمة بـ</tspan><tspan x="370" dy="16.9">‎C‎</tspan></text>
   <text x="370" y="524" text-anchor="middle" font-size="14" font-weight="bold" fill="#8a6d00" font-family="Consolas, monospace" direction="ltr">cbrt</text>
 
   <!-- linker -->
@@ -57,7 +57,7 @@
   <!-- note -->
   <rect x="490" y="460" width="430" height="195" rx="8" fill="#fafafa" stroke="#ccc"/>
   <text direction="rtl" x="905" y="488" text-anchor="start" font-size="13" fill="#333">لو حُذف التصريح الخارجي لبحث الرابط عن رمز مشوّه</text>
-  <text direction="rtl" x="905" y="510" text-anchor="start" font-size="13" fill="#333"><tspan>لا يوجد في مكتبة</tspan><tspan x="905" dy="16.9" direction="ltr" unicode-bidi="isolate">C،</tspan><tspan x="905" dy="16.9">فيظهر خطأ رمز غير معرّف.</tspan></text>
+  <text direction="rtl" x="905" y="510" text-anchor="start" font-size="13" fill="#333"><tspan>لا يوجد في مكتبة</tspan><tspan x="905" dy="16.9">‎C،‎</tspan><tspan x="905" dy="16.9">فيظهر خطأ رمز غير معرّف.</tspan></text>
   <text direction="rtl" x="905" y="568" text-anchor="start" font-size="13" fill="#555">فحص الأنواع عند الاستدعاء يبقى بقواعد سي بلس بلس.</text>
-  <text direction="rtl" x="905" y="592" text-anchor="start" font-size="12" fill="#777"><tspan>أسماء الرموز بحسب ترميز يستعمله مترجما</tspan><tspan x="905" dy="15.6" direction="ltr" unicode-bidi="isolate">GCC</tspan><tspan x="905" dy="15.6">و</tspan><tspan x="905" dy="15.6" direction="ltr" unicode-bidi="isolate">Clang.</tspan></text>
+  <text direction="rtl" x="905" y="592" text-anchor="start" font-size="12" fill="#777"><tspan>أسماء الرموز بحسب ترميز يستعمله مترجما</tspan><tspan x="905" dy="15.6">‎GCC‎</tspan><tspan x="905" dy="15.6">و</tspan><tspan x="905" dy="15.6">‎Clang.‎</tspan></text>
 </svg>

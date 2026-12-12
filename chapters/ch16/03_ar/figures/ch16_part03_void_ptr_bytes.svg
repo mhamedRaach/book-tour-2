@@ -57,5 +57,5 @@
 
   <!-- verdict box -->
   <rect x="40" y="460" width="820" height="82" rx="8" fill="#eef7ee" stroke="#2e7d32"/>
-  <text direction="rtl" x="845" y="484" text-anchor="start" font-size="14" fill="#2e7d32"><tspan>في لغة</tspan><tspan x="845" dy="18.2" direction="ltr" unicode-bidi="isolate">C</tspan><tspan x="845" dy="18.2">يُقبل السطر الثالث بصمت. أما مترجم سي بلس بلس فيرفضه، فلا تصل إلى السطر الرابع أصلًا.</tspan></text>
+  <text direction="rtl" x="845" y="484" text-anchor="start" font-size="14" fill="#2e7d32"><tspan>في لغة</tspan><tspan x="845" dy="18.2">‎C‎</tspan><tspan x="845" dy="18.2">يُقبل السطر الثالث بصمت. أما مترجم سي بلس بلس فيرفضه، فلا تصل إلى السطر الرابع أصلًا.</tspan></text>
 </svg>
