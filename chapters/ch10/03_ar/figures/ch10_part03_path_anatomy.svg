@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" font-family="Tahoma, Arial, sans-serif">
+  <title>تشريح المسار path — رسم تعليمي إضافي</title>
+  <rect width="820" height="440" fill="#ffffff"/>
+  <text direction="rtl" x="410" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">أجزاء المسار كما تعيدها دوال المكتبة</text>
+  <text direction="rtl" x="410" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+  <g font-family="Consolas, monospace" font-size="20" text-anchor="middle" direction="ltr">
+    <rect x="60" y="90" width="30" height="46" fill="#ffe0b2" stroke="#e65100" stroke-width="1.5"/>
+    <text x="75" y="120" fill="#222">/</text>
+    <rect x="90" y="90" width="300" height="46" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.5"/>
+    <text x="240" y="120" fill="#222">home/amina/docs/</text>
+    <rect x="390" y="90" width="230" height="46" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.5"/>
+    <text x="505" y="120" fill="#222">report.v2</text>
+    <rect x="620" y="90" width="140" height="46" fill="#fce4ec" stroke="#ad1457" stroke-width="1.5"/>
+    <text x="690" y="120" fill="#222">.md</text>
+  </g>
+  <g stroke="#555" stroke-width="1.5" fill="none">
+    <path d="M60,150 V160 H380 V150"/>
+    <path d="M390,150 V160 H760 V150"/>
+    <path d="M390,190 V200 H620 V190"/>
+    <path d="M620,190 V200 H760 V190"/>
+    <path d="M60,76 V68 H90 V76"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="14" text-anchor="middle" direction="ltr" fill="#222">
+    <text x="60" y="62" text-anchor="start">root_directory() = "/"</text>
+    <text x="220" y="180">parent_path() = "/home/amina/docs"</text>
+    <text x="575" y="180">filename() = "report.v2.md"</text>
+    <text x="505" y="220">stem() = "report.v2"</text>
+    <text x="690" y="220">extension() = ".md"</text>
+  </g>
+  <line x1="40" y1="250" x2="780" y2="250" stroke="#ddd"/>
+  <text direction="rtl" x="410" y="282" text-anchor="middle" font-size="15" fill="#222">الامتداد يبدأ من آخر نقطة فقط، وما قبلها كله جذع</text>
+  <g font-family="Consolas, monospace" font-size="14" text-anchor="middle" direction="ltr" fill="#333">
+    <text x="410" y="312">"archive.tar.gz"   stem = "archive.tar"   extension = ".gz"</text>
+    <text x="410" y="336">".bashrc"          stem = ".bashrc"       extension = ""</text>
+  </g>
+  <text direction="rtl" x="410" y="372" text-anchor="middle" font-size="15" fill="#222">الوصل بالفاصل يستبدل المسار كله إذا كان الطرف الثاني مطلقًا</text>
+  <g font-family="Consolas, monospace" font-size="14" text-anchor="middle" direction="ltr" fill="#333">
+    <text x="410" y="402">path{"docs"} / "ch10" / "notes.md"   →   "docs/ch10/notes.md"</text>
+    <text x="410" y="426">path{"docs"} /= "/etc"   →   "/etc"</text>
+  </g>
+</svg>
