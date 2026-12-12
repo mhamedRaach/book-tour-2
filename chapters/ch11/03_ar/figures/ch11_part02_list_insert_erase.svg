@@ -15,7 +15,7 @@
   <text xml:space="preserve" x="410" y="78" text-anchor="middle" font-size="14" fill="#333" font-family="Consolas, monospace" direction="ltr">City c {"Amman", 4000};   p → Tunis;   q → Muscat</text>
 
   <!-- Row 1: after insert -->
-  <text direction="rtl" x="790" y="115" text-anchor="start" font-size="16" font-weight="bold" fill="#2e7d32"><tspan>١. بعد الإدراج قبل</tspan><tspan x="790" dy="20.8" direction="ltr" unicode-bidi="isolate">p:</tspan><tspan x="790" dy="20.8">عقدة جديدة وأربعة روابط معدّلة</tspan></text>
+  <text direction="rtl" x="790" y="115" text-anchor="start" font-size="16" font-weight="bold" fill="#2e7d32"><tspan>١. بعد الإدراج قبل</tspan><tspan x="790" dy="20.8">‎p:‎</tspan><tspan x="790" dy="20.8">عقدة جديدة وأربعة روابط معدّلة</tspan></text>
   <text x="40" y="115" text-anchor="start" font-size="15" font-weight="bold" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">atlas.insert(p, c);</text>
 
   <rect x="40" y="185" width="110" height="50" rx="5" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
@@ -37,12 +37,12 @@
   <text x="435" y="285" text-anchor="middle" font-size="15" font-weight="bold" fill="#333" font-family="Consolas, monospace" direction="ltr">p</text>
   <line x1="605" y1="267" x2="605" y2="239" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
   <text x="605" y="285" text-anchor="middle" font-size="15" font-weight="bold" fill="#333" font-family="Consolas, monospace" direction="ltr">q</text>
-  <text direction="rtl" x="265" y="260" text-anchor="middle" font-size="13" fill="#2e7d32"><tspan>نسخة جديدة من</tspan><tspan x="265" dy="16.9" direction="ltr" unicode-bidi="isolate">c</tspan></text>
+  <text direction="rtl" x="265" y="260" text-anchor="middle" font-size="13" fill="#2e7d32"><tspan>نسخة جديدة من</tspan><tspan x="265" dy="16.9">‎c‎</tspan></text>
   <text direction="rtl" x="745" y="260" text-anchor="middle" font-size="12" fill="#777">ما بعد الأخير</text>
-  <text direction="rtl" x="520" y="307" text-anchor="middle" font-size="13" fill="#555"><tspan direction="ltr" unicode-bidi="isolate">p</tspan><tspan x="520" dy="16.9">ما زال صالحًا ويشير إلى</tspan><tspan x="520" dy="16.9" direction="ltr" unicode-bidi="isolate">Tunis،</tspan><tspan x="520" dy="16.9">ولم يتحرك أي عنصر قديم</tspan></text>
+  <text direction="rtl" x="520" y="307" text-anchor="middle" font-size="13" fill="#555"><tspan>‎p‎</tspan><tspan x="520" dy="16.9">ما زال صالحًا ويشير إلى</tspan><tspan x="520" dy="16.9">‎Tunis،‎</tspan><tspan x="520" dy="16.9">ولم يتحرك أي عنصر قديم</tspan></text>
 
   <!-- Row 2: after erase -->
-  <text direction="rtl" x="790" y="370" text-anchor="start" font-size="16" font-weight="bold" fill="#c62828"><tspan>٢. بعد الحذف عند</tspan><tspan x="790" dy="20.8" direction="ltr" unicode-bidi="isolate">q:</tspan><tspan x="790" dy="20.8">تُفصل العقدة وتُهدم</tspan></text>
+  <text direction="rtl" x="790" y="370" text-anchor="start" font-size="16" font-weight="bold" fill="#c62828"><tspan>٢. بعد الحذف عند</tspan><tspan x="790" dy="20.8">‎q:‎</tspan><tspan x="790" dy="20.8">تُفصل العقدة وتُهدم</tspan></text>
   <text x="40" y="370" text-anchor="start" font-size="15" font-weight="bold" fill="#c62828" font-family="Consolas, monospace" direction="ltr">atlas.erase(q);</text>
 
   <rect x="40" y="440" width="110" height="50" rx="5" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
@@ -68,5 +68,5 @@
   <text direction="rtl" x="775" y="540" text-anchor="start" font-size="13" fill="#c62828">غير صالح الآن</text>
 
   <text direction="rtl" x="410" y="580" text-anchor="middle" font-size="13" fill="#555">الأسهم الخضراء روابط عُدّلت في هذه الخطوة، وبقية العقد لم تُمسّ</text>
-  <text direction="rtl" x="410" y="602" text-anchor="middle" font-size="13" fill="#555"><tspan>استعمال</tspan><tspan x="410" dy="16.9" direction="ltr" unicode-bidi="isolate">q</tspan><tspan x="410" dy="16.9">بعد الحذف سلوك غير معرَّف</tspan></text>
+  <text direction="rtl" x="410" y="602" text-anchor="middle" font-size="13" fill="#555"><tspan>استعمال</tspan><tspan x="410" dy="16.9">‎q‎</tspan><tspan x="410" dy="16.9">بعد الحذف سلوك غير معرَّف</tspan></text>
 </svg>
