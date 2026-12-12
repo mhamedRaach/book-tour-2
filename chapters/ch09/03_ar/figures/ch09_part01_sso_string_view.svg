@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Tahoma, Arial, sans-serif">
+  <title>تحسين السلاسل القصيرة وعرض السلسلة — رسم تعليمي إضافي</title>
+  <rect width="800" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">أين تُخزَّن المحارف؟ سلسلة قصيرة وطويلة وعرض</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- Row 1: short string -->
+  <text direction="rtl" x="780" y="95" text-anchor="start" font-size="15" font-weight="bold" fill="#2e7d32">١. سلسلة قصيرة: المحارف داخل الكائن</text>
+  <text x="60" y="88" font-size="14" fill="#333" font-family="Consolas, monospace" direction="ltr">string w1 {"Hello"};</text>
+  <rect x="60" y="100" width="240" height="60" rx="6" fill="#eef7ee" stroke="#2e7d32" stroke-width="2"/>
+  <text x="180" y="124" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">size = 5</text>
+  <text x="180" y="148" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">Hello\0</text>
+  <text direction="rtl" x="780" y="125" text-anchor="start" font-size="13" fill="#333">لا حجز من المخزن الحر</text>
+
+  <!-- Row 2: long string -->
+  <text direction="rtl" x="780" y="190" text-anchor="start" font-size="15" font-weight="bold" fill="#c62828">٢. سلسلة طويلة: الكائن يحمل الحجم ومؤشرًا</text>
+  <text x="60" y="205" font-size="14" fill="#333" font-family="Consolas, monospace" direction="ltr">string w2 {"Hello from the standard library"};</text>
+  <rect x="60" y="215" width="240" height="60" rx="6" fill="#fdf2f2" stroke="#c62828" stroke-width="2"/>
+  <text x="180" y="239" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">size = 31</text>
+  <text x="180" y="263" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">ptr</text>
+  <line x1="200" y1="259" x2="326" y2="259" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- heap cells -->
+  <text direction="rtl" x="746" y="238" text-anchor="start" font-size="13" fill="#555">المخزن الحر</text>
+  <text x="330" y="238" font-size="12" fill="#777" font-family="Consolas, monospace" direction="ltr">free store</text>
+  <g font-family="Consolas, monospace" font-size="15" text-anchor="middle" fill="#222">
+    <rect x="330" y="245" width="26" height="30" fill="#fff" stroke="#555"/><text x="343" y="266" direction="ltr">H</text>
+    <rect x="356" y="245" width="26" height="30" fill="#fff" stroke="#555"/><text x="369" y="266" direction="ltr">e</text>
+    <rect x="382" y="245" width="26" height="30" fill="#fff" stroke="#555"/><text x="395" y="266" direction="ltr">l</text>
+    <rect x="408" y="245" width="26" height="30" fill="#fff" stroke="#555"/><text x="421" y="266" direction="ltr">l</text>
+    <rect x="434" y="245" width="26" height="30" fill="#fff" stroke="#555"/><text x="447" y="266" direction="ltr">o</text>
+    <rect x="460" y="245" width="26" height="30" fill="#fff" stroke="#555"/>
+    <rect x="486" y="245" width="26" height="30" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/><text x="499" y="266" direction="ltr">f</text>
+    <rect x="512" y="245" width="26" height="30" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/><text x="525" y="266" direction="ltr">r</text>
+    <rect x="538" y="245" width="26" height="30" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/><text x="551" y="266" direction="ltr">o</text>
+    <rect x="564" y="245" width="26" height="30" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/><text x="577" y="266" direction="ltr">m</text>
+    <rect x="590" y="245" width="26" height="30" fill="#fff" stroke="#555"/>
+    <rect x="616" y="245" width="26" height="30" fill="#fff" stroke="#555"/><text x="629" y="266" direction="ltr">t</text>
+    <rect x="642" y="245" width="26" height="30" fill="#fff" stroke="#555"/><text x="655" y="266" direction="ltr">h</text>
+    <rect x="668" y="245" width="26" height="30" fill="#fff" stroke="#555"/><text x="681" y="266" direction="ltr">e</text>
+    <rect x="694" y="245" width="26" height="30" fill="#fff" stroke="#555"/>
+    <rect x="720" y="245" width="52" height="30" fill="#fff" stroke="#555"/><text x="746" y="266" direction="ltr">...\0</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="10" fill="#999" text-anchor="middle">
+    <text x="343" y="288" direction="ltr">0</text>
+    <text x="499" y="288" direction="ltr">6</text>
+    <text x="577" y="288" direction="ltr">9</text>
+  </g>
+
+  <!-- Row 3: string_view -->
+  <text direction="rtl" x="780" y="345" text-anchor="start" font-size="15" font-weight="bold" fill="#1f4e79">٣. عرض السلسلة: مؤشر وطول، بلا ملكية</text>
+  <text x="60" y="340" font-size="14" fill="#333" font-family="Consolas, monospace" direction="ltr">string_view sv {&amp;w2[6], 4};</text>
+  <rect x="60" y="352" width="240" height="60" rx="6" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text x="180" y="376" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">ptr = &amp;w2[6]</text>
+  <text x="180" y="400" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">size = 4</text>
+  <line x1="290" y1="370" x2="496" y2="279" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+  <!-- length bracket -->
+  <path d="M486,300 L486,308 L590,308 L590,300" fill="none" stroke="#1f4e79" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="538" y="325" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">"from"</text>
+  <text direction="rtl" x="780" y="380" text-anchor="start" font-size="13" fill="#333">يقرأ جزءًا من محارف السلسلة الثانية</text>
+  <text direction="rtl" x="780" y="402" text-anchor="start" font-size="13" fill="#333">دون نسخ ودون حجز</text>
+
+  <!-- bottom note -->
+  <rect x="20" y="425" width="760" height="34" rx="6" fill="#fff8e1" stroke="#f9a825"/>
+  <text direction="rtl" x="400" y="447" text-anchor="middle" font-size="13" fill="#5d4037">تنبيه: العرض لا يملك المحارف؛ إن هُدمت السلسلة التي يشير إليها صار العرض معلّقًا</text>
+</svg>

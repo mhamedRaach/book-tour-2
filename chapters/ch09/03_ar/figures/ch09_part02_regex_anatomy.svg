@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Tahoma, Arial, sans-serif">
+  <title>تفكيك نمط الرمز البريدي — رسم تعليمي إضافي</title>
+  <rect width="800" height="450" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#777"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">تفكيك نمط الرمز البريدي جزءًا جزءًا</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- row labels (right) -->
+  <text direction="rtl" x="785" y="128" text-anchor="start" font-size="14" font-weight="bold" fill="#333">النمط</text>
+  <text direction="rtl" x="785" y="238" text-anchor="start" font-size="14" font-weight="bold" fill="#333">النص ١</text>
+  <text direction="rtl" x="785" y="358" text-anchor="start" font-size="14" font-weight="bold" fill="#333">النص ٢</text>
+
+  <!-- pattern tokens -->
+  <g font-family="Consolas, monospace" font-size="18" font-weight="bold" text-anchor="middle">
+    <rect x="80" y="100" width="120" height="44" rx="6" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+    <text x="140" y="129" fill="#1f4e79" direction="ltr">\w{2}</text>
+    <rect x="215" y="100" width="90" height="44" rx="6" fill="#eef7ee" stroke="#2e7d32" stroke-width="2"/>
+    <text x="260" y="129" fill="#2e7d32" direction="ltr">\s*</text>
+    <rect x="320" y="100" width="130" height="44" rx="6" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+    <text x="385" y="129" fill="#e65100" direction="ltr">\d{5}</text>
+    <rect x="465" y="100" width="220" height="44" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="2" stroke-dasharray="6,3"/>
+    <text x="575" y="129" fill="#6a1b9a" direction="ltr">(-\d{4})?</text>
+  </g>
+
+  <!-- pattern meanings (Arabic, no code) -->
+  <g font-size="13" fill="#333" text-anchor="middle">
+    <text direction="rtl" x="140" y="166">محرفا كلمة</text>
+    <text direction="rtl" x="260" y="166">مسافات اختيارية</text>
+    <text direction="rtl" x="385" y="166">خمسة أرقام</text>
+    <text direction="rtl" x="575" y="166">مجموعة اختيارية: شرطة وأربعة أرقام</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#777" stroke-width="1.5" marker-end="url(#a)">
+    <line x1="140" y1="174" x2="140" y2="208"/>
+    <line x1="260" y1="174" x2="260" y2="208"/>
+    <line x1="385" y1="174" x2="385" y2="208"/>
+    <line x1="575" y1="174" x2="575" y2="208"/>
+  </g>
+
+  <!-- text 1: DC 20500-0001 -->
+  <g font-family="Consolas, monospace" font-size="18" font-weight="bold" text-anchor="middle">
+    <rect x="80" y="212" width="120" height="40" rx="6" fill="#e8f1fb" stroke="#1f4e79"/>
+    <text x="140" y="239" fill="#1f4e79" direction="ltr">DC</text>
+    <rect x="215" y="212" width="90" height="40" rx="6" fill="#eef7ee" stroke="#2e7d32"/>
+    <text x="260" y="239" fill="#2e7d32" direction="ltr">␣</text>
+    <rect x="320" y="212" width="130" height="40" rx="6" fill="#fff3e0" stroke="#e65100"/>
+    <text x="385" y="239" fill="#e65100" direction="ltr">20500</text>
+    <rect x="465" y="212" width="220" height="40" rx="6" fill="#f3e5f5" stroke="#6a1b9a"/>
+    <text x="575" y="239" fill="#6a1b9a" direction="ltr">-0001</text>
+  </g>
+
+  <!-- brackets for matches[0] and matches[1] -->
+  <path d="M80,262 L80,270 L685,270 L685,262" fill="none" stroke="#333" stroke-width="1.5"/>
+  <text x="300" y="290" text-anchor="middle" font-size="14" fill="#333" font-family="Consolas, monospace" direction="ltr">matches[0] == "DC 20500-0001"</text>
+  <path d="M465,280 L465,288 L685,288 L685,280" fill="none" stroke="#6a1b9a" stroke-width="1.5"/>
+  <text x="575" y="306" text-anchor="middle" font-size="14" fill="#6a1b9a" font-family="Consolas, monospace" direction="ltr">matches[1] == "-0001"</text>
+
+  <!-- text 2: TX77845 -->
+  <g font-family="Consolas, monospace" font-size="18" font-weight="bold" text-anchor="middle">
+    <rect x="80" y="332" width="120" height="40" rx="6" fill="#e8f1fb" stroke="#1f4e79"/>
+    <text x="140" y="359" fill="#1f4e79" direction="ltr">TX</text>
+    <rect x="215" y="332" width="90" height="40" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-dasharray="4,3"/>
+    <text x="260" y="359" fill="#999" direction="ltr">∅</text>
+    <rect x="320" y="332" width="130" height="40" rx="6" fill="#fff3e0" stroke="#e65100"/>
+    <text x="385" y="359" fill="#e65100" direction="ltr">77845</text>
+    <rect x="465" y="332" width="220" height="40" rx="6" fill="#ffffff" stroke="#6a1b9a" stroke-dasharray="4,3"/>
+    <text x="575" y="359" fill="#999" direction="ltr">∅</text>
+  </g>
+  <text direction="rtl" x="260" y="392" text-anchor="middle" font-size="12" fill="#2e7d32">صفر مسافات</text>
+  <text direction="rtl" x="575" y="392" text-anchor="middle" font-size="12" fill="#6a1b9a">المجموعة لم تشارك</text>
+
+  <!-- bottom note -->
+  <rect x="20" y="405" width="760" height="34" rx="6" fill="#fff8e1" stroke="#f9a825"/>
+  <text direction="rtl" x="768" y="427" text-anchor="start" font-size="13" fill="#5d4037">في النص الثاني يبقى عدد المطابقات 2، لكن المطابقة الفرعية فارغة:</text>
+  <text x="30" y="427" font-size="13" fill="#5d4037" font-family="Consolas, monospace" direction="ltr">matches[1].matched == false</text>
+</svg>
