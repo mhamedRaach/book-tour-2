@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Tahoma, Arial, sans-serif">
+  <title>سلّم فئات المكرِّرات — رسم تعليمي إضافي</title>
+  <rect width="800" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">سلّم فئات المكرِّرات: كل درجة تضيف قدرة</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- column headers -->
+  <text direction="rtl" x="770" y="85" text-anchor="start" font-size="14" font-weight="bold" fill="#555">الفئة وما تضيفه</text>
+  <text direction="rtl" x="390" y="85" text-anchor="start" font-size="14" font-weight="bold" fill="#555">مثال حاوية</text>
+  <text direction="rtl" x="170" y="85" text-anchor="start" font-size="14" font-weight="bold" fill="#555">خوارزمية تحتاجها</text>
+
+  <!-- Level 4: random access (top) -->
+  <rect x="420" y="100" width="360" height="80" rx="8" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text direction="rtl" x="765" y="127" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">وصول عشوائي</text>
+  <text x="600" y="152" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">RandomAccessIterator</text>
+  <text direction="rtl" x="765" y="172" text-anchor="start" font-size="13" fill="#333">يضيف القفز:</text>
+  <text x="560" y="172" text-anchor="middle" font-size="13" fill="#333" font-family="Consolas, monospace" direction="ltr">p+n  p-n  p[n]</text>
+  <text x="300" y="145" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">vector, deque, T*</text>
+  <text x="100" y="145" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">sort</text>
+
+  <!-- Level 3: bidirectional -->
+  <rect x="420" y="200" width="360" height="80" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="2"/>
+  <text direction="rtl" x="765" y="227" text-anchor="start" font-size="16" font-weight="bold" fill="#2e7d32">ثنائي الاتجاه</text>
+  <text x="600" y="252" text-anchor="middle" font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">BidirectionalIterator</text>
+  <text direction="rtl" x="765" y="272" text-anchor="start" font-size="13" fill="#333">يضيف الرجوع:</text>
+  <text x="560" y="272" text-anchor="middle" font-size="13" fill="#333" font-family="Consolas, monospace" direction="ltr">--p</text>
+  <text x="300" y="245" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">list, map, set</text>
+  <text x="100" y="245" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">reverse</text>
+
+  <!-- Level 2: forward -->
+  <rect x="420" y="300" width="360" height="80" rx="8" fill="#fff8e1" stroke="#b26a00" stroke-width="2"/>
+  <text direction="rtl" x="765" y="327" text-anchor="start" font-size="16" font-weight="bold" fill="#b26a00">أمامي</text>
+  <text x="600" y="352" text-anchor="middle" font-size="13" fill="#b26a00" font-family="Consolas, monospace" direction="ltr">ForwardIterator</text>
+  <text direction="rtl" x="765" y="372" text-anchor="start" font-size="13" fill="#333">يضيف المرور المتعدد: نسخة المكرِّر تعيد المرور</text>
+  <text x="300" y="345" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">forward_list</text>
+  <text x="100" y="345" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">unique</text>
+
+  <!-- Level 1: input / output -->
+  <rect x="420" y="400" width="175" height="100" rx="8" fill="#f4f4f4" stroke="#555" stroke-width="2"/>
+  <text direction="rtl" x="582" y="425" text-anchor="start" font-size="15" font-weight="bold" fill="#333">إدخال</text>
+  <text x="508" y="448" text-anchor="middle" font-size="12" fill="#555" font-family="Consolas, monospace" direction="ltr">InputIterator</text>
+  <text direction="rtl" x="582" y="470" text-anchor="start" font-size="12" fill="#333">قراءة مرة واحدة</text>
+  <text x="508" y="490" text-anchor="middle" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">x = *p; ++p</text>
+
+  <rect x="605" y="400" width="175" height="100" rx="8" fill="#f4f4f4" stroke="#555" stroke-width="2"/>
+  <text direction="rtl" x="767" y="425" text-anchor="start" font-size="15" font-weight="bold" fill="#333">إخراج</text>
+  <text x="693" y="448" text-anchor="middle" font-size="12" fill="#555" font-family="Consolas, monospace" direction="ltr">OutputIterator</text>
+  <text direction="rtl" x="767" y="470" text-anchor="start" font-size="12" fill="#333">كتابة فقط</text>
+  <text x="693" y="490" text-anchor="middle" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">*p = x; ++p</text>
+
+  <text x="300" y="440" text-anchor="middle" font-size="13" fill="#222" font-family="Consolas, monospace" direction="ltr">istream_iterator</text>
+  <text x="300" y="465" text-anchor="middle" font-size="13" fill="#222" font-family="Consolas, monospace" direction="ltr">ostream_iterator</text>
+  <text x="300" y="490" text-anchor="middle" font-size="13" fill="#222" font-family="Consolas, monospace" direction="ltr">back_inserter</text>
+  <text x="100" y="440" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">find</text>
+  <text x="100" y="465" text-anchor="middle" font-size="14" fill="#222" font-family="Consolas, monospace" direction="ltr">copy</text>
+
+  <!-- upward arrow on far left of ladder -->
+  <line x1="405" y1="495" x2="405" y2="110" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+
+  <text direction="rtl" x="400" y="530" text-anchor="middle" font-size="13" fill="#555">السهم إلى الأعلى: قدرات أكثر. مكرِّر الدرجة العليا يصلح لكل خوارزمية تطلب درجة أدنى</text>
+  <text direction="rtl" x="400" y="550" text-anchor="middle" font-size="12" fill="#777">فلا يمكن فرز قائمة بخوارزمية الفرز العامة، لأن مكرِّرها لا يقفز</text>
+</svg>
