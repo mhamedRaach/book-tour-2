@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Tahoma, Arial, sans-serif">
+  <title>تجسيد القالب: من قالب واحد إلى ثلاثة أصناف — رسم تعليمي إضافي</title>
+  <rect width="800" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">التجسيد: المترجم يولّد صنفًا لكل نوع مستعمل</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- source template -->
+  <rect x="220" y="70" width="360" height="130" rx="8" fill="#e8f1fb" stroke="#1f4e79" stroke-width="2"/>
+  <text direction="rtl" x="565" y="94" text-anchor="start" font-size="15" font-weight="bold" fill="#1f4e79">١. القالب في الكود المصدري</text>
+  <g font-family="Consolas, monospace" font-size="14" fill="#222" direction="ltr">
+    <text x="240" y="122">template&lt;typename T&gt;</text>
+    <text x="240" y="142">class Array {</text>
+    <text x="260" y="162">T* elem;  int sz;</text>
+    <text x="240" y="182">};</text>
+  </g>
+  <text direction="rtl" x="565" y="182" text-anchor="start" font-size="12" fill="#555">لا يُولَّد له كود وحده</text>
+
+  <!-- uses -->
+  <rect x="10" y="225" width="780" height="70" rx="8" fill="#fff8e1" stroke="#e0b000"/>
+  <text direction="rtl" x="775" y="247" text-anchor="start" font-size="15" font-weight="bold" fill="#222">٢. الاستعمالات في البرنامج</text>
+  <g font-family="Consolas, monospace" font-size="14" fill="#222" text-anchor="middle" direction="ltr">
+    <text x="140" y="280">Array&lt;char&gt; ac(200);</text>
+    <text x="400" y="280">Array&lt;string&gt; as(17);</text>
+    <text x="655" y="280">Array&lt;list&lt;int&gt;&gt; ali(45);</text>
+  </g>
+
+  <line x1="330" y1="200" x2="160" y2="225" stroke="#999" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="400" y1="200" x2="400" y2="225" stroke="#999" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="470" y1="200" x2="600" y2="225" stroke="#999" stroke-width="1.2" stroke-dasharray="4 3"/>
+
+  <line x1="140" y1="295" x2="140" y2="345" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+  <line x1="400" y1="295" x2="400" y2="345" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+  <line x1="655" y1="295" x2="655" y2="345" stroke="#333" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <text direction="rtl" x="775" y="325" text-anchor="start" font-size="14" font-weight="bold" fill="#2e7d32">٣. وقت التجسيد</text>
+
+  <!-- generated classes -->
+  <g font-family="Consolas, monospace" font-size="13" fill="#222" direction="ltr">
+    <rect x="20" y="350" width="240" height="105" rx="6" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
+    <text x="35" y="375" font-weight="bold">class Array&lt;char&gt; {</text>
+    <text x="50" y="398">char* elem;</text>
+    <text x="50" y="418">int sz;</text>
+    <text x="35" y="440">};</text>
+
+    <rect x="280" y="350" width="240" height="105" rx="6" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
+    <text x="295" y="375" font-weight="bold">class Array&lt;string&gt; {</text>
+    <text x="310" y="398">string* elem;</text>
+    <text x="310" y="418">int sz;</text>
+    <text x="295" y="440">};</text>
+
+    <rect x="540" y="350" width="240" height="105" rx="6" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
+    <text x="555" y="375" font-weight="bold">class Array&lt;list&lt;int&gt;&gt; {</text>
+    <text x="570" y="398">list&lt;int&gt;* elem;</text>
+    <text x="570" y="418">int sz;</text>
+    <text x="555" y="440">};</text>
+  </g>
+
+  <!-- notes -->
+  <text direction="rtl" x="780" y="490" text-anchor="start" font-size="14" fill="#222">ثلاثة أصناف مستقلة، وفي كل منها حلّ نوع محدد محلّ T.</text>
+  <text direction="rtl" x="780" y="515" text-anchor="start" font-size="14" fill="#222">يُفحص كل صنف مولَّد من حيث الأنواع، ولا كلفة إضافية وقت التشغيل.</text>
+  <text direction="rtl" x="780" y="540" text-anchor="start" font-size="14" fill="#b85c00">تجسيد لم يُستعمل في البرنامج لا يُولَّد له كود.</text>
+</svg>

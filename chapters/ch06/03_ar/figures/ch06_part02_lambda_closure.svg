@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Tahoma, Arial, sans-serif">
+  <title>ما يولّده المترجم من تعبير لامبدا — رسم تعليمي إضافي</title>
+  <rect width="800" height="600" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">اللامبدا كائن دالة يولّده المترجم</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- local variable x -->
+  <rect x="330" y="72" width="140" height="56" rx="6" fill="#fdf6ee" stroke="#b85c00" stroke-width="2"/>
+  <text x="400" y="96" text-anchor="middle" font-size="15" font-family="Consolas, monospace" fill="#222" direction="ltr">int x = 40;</text>
+  <text direction="rtl" x="400" y="118" text-anchor="middle" font-size="12" fill="#555">متغير محلي في الدالة</text>
+
+  <!-- right column: by reference -->
+  <rect x="410" y="150" width="380" height="270" rx="8" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
+  <text direction="rtl" x="775" y="174" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">الالتقاط بالمرجع</text>
+  <text x="425" y="204" font-size="14" font-family="Consolas, monospace" fill="#222" direction="ltr">[&amp;](int a){ return a&gt;x; }</text>
+  <text direction="rtl" x="775" y="232" text-anchor="start" font-size="13" fill="#555">يولّد المترجم صنفًا بلا اسم يكافئ:</text>
+  <g font-family="Consolas, monospace" font-size="14" fill="#222" direction="ltr">
+    <rect x="425" y="245" width="350" height="120" rx="5" fill="#fff" stroke="#1f4e79"/>
+    <text x="440" y="270">class __lambda1 {</text>
+    <text x="460" y="292" font-weight="bold" fill="#1f4e79">int&amp; x;</text>
+    <text x="440" y="314">public:</text>
+    <text x="460" y="336">bool operator()(int a) const</text>
+    <text x="480" y="356">{ return a&gt;x; }  };</text>
+  </g>
+  <text direction="rtl" x="775" y="400" text-anchor="start" font-size="13" fill="#1f4e79">العضو مرجع إلى المتغير الأصلي نفسه</text>
+  <path d="M425,287 L404,287 L404,131" fill="none" stroke="#1f4e79" stroke-width="1.8" marker-end="url(#a)"/>
+
+  <!-- left column: by value -->
+  <rect x="10" y="150" width="380" height="270" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
+  <text direction="rtl" x="375" y="174" text-anchor="start" font-size="16" font-weight="bold" fill="#2e7d32">الالتقاط بالقيمة</text>
+  <text x="25" y="204" font-size="14" font-family="Consolas, monospace" fill="#222" direction="ltr">[x](int a){ return a&gt;x; }</text>
+  <text direction="rtl" x="375" y="232" text-anchor="start" font-size="13" fill="#555">يولّد المترجم صنفًا بلا اسم يكافئ:</text>
+  <g font-family="Consolas, monospace" font-size="14" fill="#222" direction="ltr">
+    <rect x="25" y="245" width="350" height="120" rx="5" fill="#fff" stroke="#2e7d32"/>
+    <text x="40" y="270">class __lambda2 {</text>
+    <text x="60" y="292" font-weight="bold" fill="#2e7d32">int x;</text>
+    <text x="40" y="314">public:</text>
+    <text x="60" y="336">bool operator()(int a) const</text>
+    <text x="80" y="356">{ return a&gt;x; }  };</text>
+  </g>
+  <text direction="rtl" x="375" y="400" text-anchor="start" font-size="13" fill="#2e7d32">العضو نسخة من قيمة المتغير وقت الإنشاء</text>
+  <path d="M396,128 L396,287 L377,287" fill="none" stroke="#2e7d32" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#a)"/>
+  <text direction="rtl" x="320" y="142" text-anchor="middle" font-size="12" fill="#2e7d32">تُنسخ القيمة 40</text>
+
+  <!-- after change -->
+  <rect x="10" y="440" width="780" height="145" rx="8" fill="#fff8e1" stroke="#e0b000"/>
+  <text direction="rtl" x="775" y="464" text-anchor="start" font-size="15" font-weight="bold" fill="#222">بعد تغيير المتغير الأصلي:</text>
+  <text x="25" y="464" font-size="14" font-family="Consolas, monospace" fill="#222" direction="ltr">x = 99;</text>
+
+  <text direction="rtl" x="775" y="500" text-anchor="start" font-size="14" fill="#1f4e79">بالمرجع: تقارن اللامبدا بالقيمة الجديدة</text>
+  <text x="440" y="500" text-anchor="end" font-size="14" font-family="Consolas, monospace" fill="#1f4e79" direction="ltr">a &gt; 99</text>
+
+  <text direction="rtl" x="775" y="530" text-anchor="start" font-size="14" fill="#2e7d32">بالقيمة: تبقى المقارنة بالنسخة القديمة</text>
+  <text x="440" y="530" text-anchor="end" font-size="14" font-family="Consolas, monospace" fill="#2e7d32" direction="ltr">a &gt; 40</text>
+
+  <text direction="rtl" x="775" y="565" text-anchor="start" font-size="13" fill="#b85c00">تحذير: إن عاشت لامبدا بالمرجع أطول من المتغير صار المرجع معلّقًا.</text>
+</svg>
