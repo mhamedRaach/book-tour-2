@@ -1,0 +1,22 @@
+01 433 167 Times-Roman       10
+02 328 254 Times-Bold        Input and Output
+03 371 310 Times-Italic      What you see is all you get.
+04 393 322 Times-Italic      – Brian W. Kernighan
+05  95 368 Times-Roman       (cid:129) Introduction
+06  95 380 Times-Roman       (cid:129) Output
+07  95 392 Times-Roman       (cid:129) Input
+08  95 404 Times-Roman       (cid:129) I/O State
+09  95 416 Times-Roman       (cid:129) I/O of User-Defined Types
+10  95 428 Times-Roman       (cid:129) Formatting
+11  95 440 Times-Roman       (cid:129) File Streams
+12  95 452 Times-Roman       (cid:129) String Streams
+13  95 464 Times-Roman       (cid:129) C-style I/O
+14  95 476 Times-Roman       (cid:129) File System
+15  95 488 Times-Roman       (cid:129) Advice
+16  81 521 Times-Bold        10.1 Introduction
+17  81 542 Times-Roman       The I/O stream library provides formatted and unformatted buffered I/O of text and numeric values.
+18  95 554 Times-Roman       An ostream converts typed objects to a stream of characters (bytes):
+19 122 581 Times-Bold        Typed values: Byte sequences:
+20 122 600 Helvetica-Bold    'c'
+21 127 622 Helvetica-Bold    123 ostream ‘‘Somewhere’’
+22 126 644 Helvetica-Bold    (123,45) stream buffer

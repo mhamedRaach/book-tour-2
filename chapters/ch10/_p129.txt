@@ -1,0 +1,35 @@
+Section 10.5 I/O of User-Defined Types 129
+{ "John Marwood Cleese", 123456 }
+{"Michael Edward Palin", 987654}
+We can read such a pair of values from input into an Entr y like this:
+for (Entr y ee; cin>>ee; ) // read from cin into ee
+cout << ee << '\n'; // wr ite ee to cout
+The output is:
+{"John Marwood Cleese", 123456}
+{"Michael Edward Palin", 987654}
+See §9.4 for a more systematic technique for recognizing patterns in streams of characters (regular
+expression matching).
+10.6 Formatting
+The iostream library provides a large set of operations for controlling the format of input and out￾put. The simplest formatting controls are called manipulators and are found in <ios>, <istream>,
+<ostream>, and <iomanip> (for manipulators that take arguments). For example, we can output inte￾gers as decimal (the default), octal, or hexadecimal numbers:
+cout << 1234 << ',' << hex << 1234 << ',' << oct << 1234 << '\n'; // pr int 1234,4d2,2322
+We can explicitly set the output format for floating-point numbers:
+constexpr double d = 123.456;
+cout << d << "; " // use the default for mat for d
+<< scientific << d << "; " // use 1.123e2 style for mat for d
+<< hexfloat << d << "; " // use hexadecimal notation for d
+<< fixed << d << "; " // use 123.456 style for mat for d
+<< defaultfloat << d << '\n'; // use the default for mat for d
+This produces:
+123.456; 1.234560e+002; 0x1.edd2f2p+6; 123.456000; 123.456
+Precision is an integer that determines the number of digits used to display a floating-point number:
+• The general format (defaultfloat) lets the implementation choose a format that presents a
+value in the style that best preserves the value in the space available. The precision specifies
+the maximum number of digits.
+• The scientific format (scientific) presents a value with one digit before a decimal point and
+an exponent. The precision specifies the maximum number of digits after the decimal point.
+• The fixed format (fixed) presents a value as an integer part followed by a decimal point and a
+fractional part. The precision specifies the maximum number of digits after the decimal
+point.
+Floating-point values are rounded rather than just truncated, and precision() doesn’t affect integer
+output. For example:

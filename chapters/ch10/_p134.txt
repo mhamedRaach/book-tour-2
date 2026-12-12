@@ -1,0 +1,43 @@
+134 Input and Output Chapter 10
+Class path offers many common and useful operations:
+Path Operations (partial)
+p and p2 are paths
+value_type Character type used by the native encoding of the filesystem:
+char on POSIX, wchar_t on Windows
+string_type std::basic_string<value_type>
+const_iterator A const BidirectionalIterator with a value_type of path
+iterator Alias for const_iterator
+p=p2 Assign p2 to p
+p/=p2 p and p2 concatenated using the file-name separator (by default /)
+p+=p2 p and p2 concatenated (no separator)
+p.native() The native format of p
+p.string() p in the native format of p as a string
+p.g eneric_string() p in the generic format as a string
+p.filename() The filename part of p
+p.stem() The stem part of p
+p.extension() The file extension part of p
+p.begin() The beginning of p’s element sequence
+p.end() The end of p’s element sequence
+p==p2, p!=p2 Equality and inequality for p and p2
+p<p2, p<=p2, p>p2, p>=p2 Lexicographical comparisons
+is>>p, os<<p Stream I/O to/from p
+u8path(s) A path from a UTF-8 encoded source s
+For example:
+void test(path p)
+{
+if (is_directory(p)) {
+cout << p << ":\n";
+for (const directory_entr y& x : director y_iterator(p)) {
+const path& f = x; // refer to the path part of a director y entr y
+if (f.extension() == ".exe")
+cout << f.stem() << " is a Windows executable\n";
+else {
+string n = f.extension().string();
+if (n == ".cpp" || n == ".C" || n == ".cxx")
+cout << f.stem() << " is a C++ source file\n";
+}
+}
+}
+}
+We use a path as a string (e.g., f.extension) and we can extract strings of various types from a path
+(e.g., f.extension().string()).

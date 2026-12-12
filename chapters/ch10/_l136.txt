@@ -1,0 +1,36 @@
+01  49 102 Times-Bold        136 Input and Output Chapter 10
+02  49 136 Times-Bold        10.11 Advice
+03  49 156 Times-Roman       [1] iostreams are type-safe, type-sensitive, and extensible; §10.1.
+04  49 168 Times-Roman       [2] Use character-level input only when you have to; §10.3; [CG: SL.io.1].
+05  49 180 Times-Roman       [3] When reading, always consider ill-formed input; §10.3; [CG: SL.io.2].
+06  49 192 Times-Roman       [4] Avoid endl (if you don’t know what endl is, you haven’t missed anything); [CG: SL.io.50].
+07  49 204 Times-Roman       [5] Define << and >> for user-defined types with values that have meaningful textual representa-
+08  74 216 Times-Roman       tions; §10.1, §10.2, §10.3.
+09  49 228 Times-Roman       [6] Use cout for normal output and cerr for errors; §10.1.
+10  49 240 Times-Roman       [7] There are iostreams for ordinary characters and wide characters, and you can define an
+11  74 254 Helvetica-Bold    iostream for any kind of character; §10.1.
+12  49 264 Times-Roman       [8] Binary I/O is supported; §10.1.
+13  49 276 Times-Roman       [9] There are standard iostreams for standard I/O streams, files, and strings; §10.2, §10.3, §10.7,
+14  74 288 Times-Roman       §10.8.
+15  49 300 Times-Roman       [10] Chain << operations for a terser notation; §10.2.
+16  49 312 Times-Roman       [11] Chain >> operations for a terser notation; §10.3.
+17  49 324 Times-Roman       [12] Input into strings does not overflow; §10.3.
+18  49 336 Times-Roman       [13] By default >> skips initial whitespace; §10.3.
+19  49 348 Times-Roman       [14] Use the stream state fail to handle potentially recoverable I/O errors; §10.4.
+20  49 360 Times-Roman       [15] You can define << and >> operators for your own types; §10.5.
+21  49 372 Times-Roman       [16] You don’t need to modify istream or ostream to add new << and >> operators; §10.5.
+22  49 384 Times-Roman       [17] Use manipulators to control formatting; §10.6.
+23  49 396 Times-Roman       [18] precision() specifications apply to all following floating-point output operations; §10.6.
+24  49 408 Times-Roman       [19] Floating-point format specifications (e.g., scientific) apply to all following floating-point out-
+25  74 420 Times-Roman       put operations; §10.6.
+26  49 432 Times-Roman       [20] #include <ios> when using standard manipulators; §10.6.
+27  49 444 Times-Roman       [21] #include <iomanip> when using standard manipulators taking arguments; §10.6.
+28  49 456 Times-Roman       [22] Don’t try to copy a file stream.
+29  49 468 Times-Roman       [23] Remember to check that a file stream is attached to a file before using it; §10.7.
+30  49 480 Times-Roman       [24] Use stringstreams for in-memory formatting; §10.8.
+31  49 492 Times-Roman       [25] You can define conversions between any two types that both have string representation;
+32  74 504 Times-Roman       §10.8.
+33  49 516 Times-Roman       [26] C-style I/O is not type-safe; §10.9.
+34  49 528 Times-Roman       [27] Unless you use printf-family functions call ios_base::sync_with_stdio(false); §10.9; [CG:
+35  74 540 Times-Roman       SL.io.10].
+36  49 552 Times-Roman       [28] Prefer <filesystem> to direct use of a specific operating system interfaces; §10.10.

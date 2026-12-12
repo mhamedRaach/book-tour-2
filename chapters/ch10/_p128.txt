@@ -1,0 +1,41 @@
+128 Input and Output Chapter 10
+10.5 I/O of User-Defined Types
+In addition to the I/O of built-in types and standard strings, the iostream library allows programmers
+to define I/O for their own types. For example, consider a simple type Entr y that we might use to
+represent entries in a telephone book:
+struct Entry {
+string name;
+int number;
+};
+We can define a simple output operator to write an Entr y using a {"name",number} format similar to
+the one we use for initialization in code:
+ostream& operator<<(ostream& os, const Entry& e)
+{
+return os << "{\"" << e.name << "\", " << e.number << "}";
+}
+A user-defined output operator takes its output stream (by reference) as its first argument and
+returns it as its result.
+The corresponding input operator is more complicated because it has to check for correct for￾matting and deal with errors:
+istream& operator>>(istream& is, Entry& e)
+// read { "name" , number } pair. Note: for matted with { " " , and }
+{
+char c, c2;
+if (is>>c && c=='{' && is>>c2 && c2=='"') { // star t with a { "
+string name; // the default value of a string is the empty string: ""
+while (is.get(c) && c!='"') // anything before a " is part of the name
+name+=c;
+if (is>>c && c==',') {
+int number = 0;
+if (is>>number>>c && c=='}') { // read the number and a }
+e = {name ,number}; // assign to the entry
+return is;
+}
+}
+}
+is.setstate(ios_base::failbit); // register the failure in the stream
+return is;
+}
+An input operation returns a reference to its istream that can be used to test if the operation suc￾ceeded. For example, when used as a condition, is>>c means ‘‘Did we succeed at reading a char
+from is into c?’’
+The is>>c skips whitespace by default, but is.g et(c) does not, so this Entr y-input operator ignores
+(skips) whitespace outside the name string, but not within it. For example:

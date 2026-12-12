@@ -1,0 +1,36 @@
+Section 10.10 File System 135
+Note that naming conventions, natural languages, and string encodings are rich in complexity.
+The filesystem-library abstractions offer portability and great simplification.
+File System Operations (partial)
+p, p1, and p2 are paths; e is an error_code; b is a bool indicating success or failure
+exists(p) Does p refer to an existing file system object?
+copy(p1,p2) Copy files or directories from p1 to p2; report errors as exceptions
+copy(p1,p2,e) Copy files or directories; report errors as error codes
+b=copy_file(p1,p2) Copy file contents from p1 to p2; report errors as exceptions
+b=create_director y(p) Create new directory named p; all intermediate directories on p must exist
+b=create_directories(p) Create new directory named p; create all intermediate directories on p
+p=current_path() p is the current working directory
+current_path(p) Make p the current working directory
+s=file_siz e(p) s is the number of bytes in p
+b=remove(p) Remove p if it is a file or an empty directory
+Many operations have overloads that take extra arguments, such as operating systems permissions.
+The handling of such is far beyond the scope of this book, so look them up if you need them.
+Like copy(), all operations come in two versions:
+• The basic version as listed in the table, e.g., exists(p). The function will throw filesys￾tem_error if the operation failed.
+• A version with an extra error_code argument, e.g., exists(p,e). Check e to see if the opera￾tions succeeded.
+We use the error codes when operations are expected to fail frequently in normal use and the
+throwing operations when an error is considered exceptional.
+Often, using an inquiry function is the simplest and most straightforward approach to examin￾ing the properties of a file. The <filesystem> library knows about a few common kinds of files and
+classifies the rest as ‘‘other’’:
+File types
+f Is a path or a file_status
+is_block_file(f) Is f a block device?
+is_character_file(f) Is f a character device?
+is_director y(f) Is f a directory?
+is_empty(f) Is f an empty file or directory?
+is_fifo(f) Is f a named pipe?
+is_other(f) Is f some other kind of file?
+is_regular_file(f) Is f a regular (ordinary) file?
+is_socket(f) Is f a named IPC socket?
+is_symlink(f) Is f a symbolic link?
+status_known(f) Is f’s file status known?

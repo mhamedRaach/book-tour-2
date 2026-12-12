@@ -1,0 +1,42 @@
+01  81 102 Times-Bold        Section 10.10 File System 133
+02  95 138 Times-Roman       Naturally, a path can be used to open a file
+03  95 156 Helvetica-Bold    void use(path p)
+04  95 167 Helvetica-Bold    {
+05 115 177 Helvetica-Bold    ofstream f {p};
+06 115 188 Helvetica-Bold    if (!f) error("bad file name: ", p);
+07 115 198 Helvetica-Bold    f << "Hello, file!";
+08  95 209 Helvetica-Bold    }
+09  81 224 Times-Roman       In addition to path, <filesystem> offers types for traversing directories and inquiring about the prop-
+10  81 236 Times-Roman       erties of the files found:
+11 223 256 Times-Bold        File System Types (partial)
+12 119 274 Helvetica-Bold    path A directory path
+13 119 286 Helvetica-Bold    filesystem_error A file system exception
+14 119 298 Helvetica-Bold    director y_entr y A directory entry
+15 119 310 Helvetica-Bold    director y_iterator For iterating over a directory
+16 119 322 Helvetica-Bold    recursive_director y_iterator For iterating over a directory and its subdirectories
+17  81 338 Times-Roman       Consider a simple, but not completely unrealistic, example:
+18  95 356 Helvetica-Bold    void print_directory(path p)
+19  95 367 Helvetica-Bold    tr y
+20  95 377 Helvetica-Bold    {
+21 115 388 Helvetica-Bold    if (is_directory(p)) {
+22 134 398 Helvetica-Bold    cout << p << ":\n";
+23 134 409 Helvetica-Bold    for (const directory_entr y& x : director y_iterator{p})
+24 153 419 Helvetica-Bold    cout << " " << x.path() << '\n';
+25 115 430 Helvetica-Bold    }
+26  95 440 Helvetica-Bold    }
+27  95 451 Helvetica-Bold    catch (const filesystem_error& ex) {
+28 115 461 Helvetica-Bold    cerr << ex.what() << '\n';
+29  95 472 Helvetica-Bold    }
+30  81 487 Times-Roman       A string can be implicitly converted to a path so we can exercise print_director y like this:
+31  95 505 Helvetica-Bold    void use()
+32  95 515 Helvetica-Bold    {
+33 115 526 Helvetica-Bold    print_director y("."); // current directory
+34 115 536 Helvetica-Bold    print_director y(".."); // parent directory
+35 115 547 Helvetica-Bold    print_director y("/"); // Unix root directory
+36 115 557 Helvetica-Bold    print_director y("c:"); // Windows volume C
+37 115 578 Helvetica-Bold    for (string s; cin>>s; )
+38 134 589 Helvetica-Bold    print_director y(s);
+39  95 599 Helvetica-Bold    }
+40  81 615 Times-Roman       Had I wanted to list subdirectories also, I would have said recursive_director y_iterator{p}. Had I
+41  81 627 Times-Roman       wanted to print entries in lexicographical order, I would have copied the paths into a vector and
+42  81 639 Times-Roman       sorted that before printing.

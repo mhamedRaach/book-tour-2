@@ -1,0 +1,41 @@
+Section 10.10 File System 133
+Naturally, a path can be used to open a file
+void use(path p)
+{
+ofstream f {p};
+if (!f) error("bad file name: ", p);
+f << "Hello, file!";
+}
+In addition to path, <filesystem> offers types for traversing directories and inquiring about the prop￾erties of the files found:
+File System Types (partial)
+path A directory path
+filesystem_error A file system exception
+director y_entr y A directory entry
+director y_iterator For iterating over a directory
+recursive_director y_iterator For iterating over a directory and its subdirectories
+Consider a simple, but not completely unrealistic, example:
+void print_directory(path p)
+tr y
+{
+if (is_directory(p)) {
+cout << p << ":\n";
+for (const directory_entr y& x : director y_iterator{p})
+cout << " " << x.path() << '\n';
+}
+}
+catch (const filesystem_error& ex) {
+cerr << ex.what() << '\n';
+}
+A string can be implicitly converted to a path so we can exercise print_director y like this:
+void use()
+{
+print_director y("."); // current directory
+print_director y(".."); // parent directory
+print_director y("/"); // Unix root directory
+print_director y("c:"); // Windows volume C
+for (string s; cin>>s; )
+print_director y(s);
+}
+Had I wanted to list subdirectories also, I would have said recursive_director y_iterator{p}. Had I
+wanted to print entries in lexicographical order, I would have copied the paths into a vector and
+sorted that before printing.

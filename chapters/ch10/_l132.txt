@@ -1,0 +1,37 @@
+01  49 102 Times-Bold        132 Input and Output Chapter 10
+02  64 144 Helvetica-Bold    ios_base::sync_with_stdio(false); // avoid significant overhead
+03  49 160 Times-Roman       Without that call, iostreams can be significantly slowed down to be compatible with the C-style I/O.
+04  49 193 Times-Bold        10.10 File System
+05  49 214 Times-Roman       Most systems have a notion of a file system providing access to permanent information stored as
+06  49 226 Times-Italic      files. Unfortunately, the properties of file systems and the ways of manipulating them vary greatly.
+07  49 238 Times-Roman       To deal with that, the file system library in <filesystem> offers a uniform interface to most facilities
+08  49 250 Times-Roman       of most file systems. Using <filesystem>, we can portably
+09  64 262 Times-Roman       (cid:129) express file system paths and navigate through a file system
+10  64 274 Times-Roman       (cid:129) examine file types and the permissions associated with them
+11  49 286 Times-Roman       The filesystem library can handle unicode, but explaining how is beyond the scope of this book. I
+12  49 298 Times-Roman       recommend the cppreference [Cppreference] and the Boost filesystem documentation [Boost] for
+13  49 310 Times-Roman       detailed information.
+14  64 322 Times-Roman       Consider an example:
+15  64 340 Helvetica-Bold    path f = "dir/hypothetical.cpp"; // naming a file
+16  64 361 Helvetica-Bold    asser t(exists(f)); // f must exist
+17  64 382 Helvetica-Bold    if (is_regular_file(f)) // is f an ordinary file?
+18  77 392 Helvetica-Bold    cout << f << " is a file; its size is " << file_siz e(f) << '\n';
+19  49 407 Times-Roman       Note that a program manipulating a file system is usually running on a computer together with
+20  49 419 Times-Roman       other programs. Thus, the contents of a file system can change between two commands. For exam-
+21  49 431 Times-Roman       ple, even though we first of all carefully asserted that f existed, that may no longer be true when on
+22  49 443 Times-Roman       the next line, we ask if f is a regular file.
+23  64 455 Times-Roman       A path is quite a complicated class, capable of handling the native character sets and conven-
+24  49 467 Times-Roman       tions of many operating systems. In particular, it can handle file names from command lines as
+25  49 479 Times-Roman       presented by main(); for example:
+26  64 497 Helvetica-Bold    int main(int argc, char∗ argv[])
+27  64 508 Helvetica-Bold    {
+28  83 518 Helvetica-Bold    if (argc < 2) {
+29 102 529 Helvetica-Bold    cerr << "arguments expected\n";
+30 102 539 Helvetica-Bold    return 1;
+31  83 550 Helvetica-Bold    }
+32  83 571 Helvetica-Bold    path p {argv[1]}; // create a path from the command line
+33  83 592 Helvetica-Bold    cout << p << " " << exists(p) << '\n'; // note: a path can be printed like a str ing
+34  83 602 Helvetica-Bold    // ...
+35  64 613 Helvetica-Bold    }
+36  49 628 Times-Roman       A path is not checked for validity until it is used. Even then, its validity depends on the conven-
+37  49 640 Times-Roman       tions of the system on which the program runs.

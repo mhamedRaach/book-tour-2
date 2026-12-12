@@ -1,0 +1,43 @@
+01  49 102 Times-Bold        134 Input and Output Chapter 10
+02  64 138 Times-Roman       Class path offers many common and useful operations:
+03 195 158 Times-Bold        Path Operations (partial)
+04 213 172 Helvetica-Bold    p and p2 are paths
+05  61 188 Helvetica-Bold    value_type Character type used by the native encoding of the filesystem:
+06 176 200 Helvetica-Bold    char on POSIX, wchar_t on Windows
+07  61 212 Helvetica-Bold    string_type std::basic_string<value_type>
+08  61 224 Helvetica-Bold    const_iterator A const BidirectionalIterator with a value_type of path
+09  61 236 Helvetica-Bold    iterator Alias for const_iterator
+10  61 250 Helvetica-Bold    p=p2 Assign p2 to p
+11  61 262 Helvetica-Bold    p/=p2 p and p2 concatenated using the file-name separator (by default /)
+12  61 274 Helvetica-Bold    p+=p2 p and p2 concatenated (no separator)
+13  61 286 Helvetica-Bold    p.native() The native format of p
+14  61 298 Helvetica-Bold    p.string() p in the native format of p as a string
+15  61 310 Helvetica-Bold    p.g eneric_string() p in the generic format as a string
+16  61 322 Helvetica-Bold    p.filename() The filename part of p
+17  61 334 Helvetica-Bold    p.stem() The stem part of p
+18  61 346 Helvetica-Bold    p.extension() The file extension part of p
+19  61 358 Helvetica-Bold    p.begin() The beginning of p’s element sequence
+20  61 370 Helvetica-Bold    p.end() The end of p’s element sequence
+21  61 382 Helvetica-Bold    p==p2, p!=p2 Equality and inequality for p and p2
+22  61 394 Helvetica-Bold    p<p2, p<=p2, p>p2, p>=p2 Lexicographical comparisons
+23  61 406 Helvetica-Bold    is>>p, os<<p Stream I/O to/from p
+24  61 418 Helvetica-Bold    u8path(s) A path from a UTF-8 encoded source s
+25  49 434 Times-Roman       For example:
+26  64 452 Helvetica-Bold    void test(path p)
+27  64 463 Helvetica-Bold    {
+28  83 473 Helvetica-Bold    if (is_directory(p)) {
+29 102 484 Helvetica-Bold    cout << p << ":\n";
+30 102 494 Helvetica-Bold    for (const directory_entr y& x : director y_iterator(p)) {
+31 121 505 Helvetica-Bold    const path& f = x; // refer to the path part of a director y entr y
+32 121 515 Helvetica-Bold    if (f.extension() == ".exe")
+33 141 526 Helvetica-Bold    cout << f.stem() << " is a Windows executable\n";
+34 121 536 Helvetica-Bold    else {
+35 141 547 Helvetica-Bold    string n = f.extension().string();
+36 141 557 Helvetica-Bold    if (n == ".cpp" || n == ".C" || n == ".cxx")
+37 160 568 Helvetica-Bold    cout << f.stem() << " is a C++ source file\n";
+38 121 578 Helvetica-Bold    }
+39 102 589 Helvetica-Bold    }
+40  83 599 Helvetica-Bold    }
+41  64 610 Helvetica-Bold    }
+42  49 625 Times-Roman       We use a path as a string (e.g., f.extension) and we can extract strings of various types from a path
+43  49 637 Times-Roman       (e.g., f.extension().string()).

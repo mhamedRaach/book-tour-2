@@ -1,0 +1,40 @@
+01  81 102 Times-Bold        Section 10.2 Output 125
+02  95 144 Helvetica-Bold    void h(int i)
+03  95 155 Helvetica-Bold    {
+04 115 165 Helvetica-Bold    cout << "the value of i is ";
+05 115 176 Helvetica-Bold    cout << i;
+06 115 186 Helvetica-Bold    cout << '\n';
+07  95 197 Helvetica-Bold    }
+08  81 212 Times-Roman       For h(10), the output will be:
+09  95 230 Helvetica-Bold    the value of i is 10
+10  81 245 Times-Roman       People soon tire of repeating the name of the output stream when outputting several related items.
+11  81 257 Times-Roman       Fortunately, the result of an output expression can itself be used for further output. For example:
+12  95 275 Helvetica-Bold    void h2(int i)
+13  95 286 Helvetica-Bold    {
+14 115 296 Helvetica-Bold    cout << "the value of i is " << i << '\n';
+15  95 307 Helvetica-Bold    }
+16  81 322 Times-Roman       This h2() produces the same output as h().
+17  95 334 Times-Roman       A character constant is a character enclosed in single quotes. Note that a character is output as
+18  81 346 Times-Roman       a character rather than as a numerical value. For example:
+19  95 364 Helvetica-Bold    void k()
+20  95 375 Helvetica-Bold    {
+21 115 385 Helvetica-Bold    int b = 'b'; // note: char implicitly converted to int
+22 115 396 Helvetica-Bold    char c = 'c';
+23 115 406 Helvetica-Bold    cout << 'a' << b << c;
+24  95 417 Helvetica-Bold    }
+25  81 432 Times-Roman       The integer value of the character 'b' is 98 (in the ASCII encoding used on the C++ implementation
+26  81 444 Times-Roman       that I used), so this will output a98c.
+27  81 478 Times-Bold        10.3 Input
+28  81 498 Times-Roman       In <istream>, the standard library offers istreams for input. Like ostreams, istreams deal with char-
+29  81 510 Times-Roman       acter string representations of built-in types and can easily be extended to cope with user-defined
+30  81 522 Times-Roman       types.
+31  95 534 Times-Roman       The operator >> (‘‘get from’’) is used as an input operator; cin is the standard input stream. The
+32  81 546 Times-Roman       type of the right-hand operand of >> determines what input is accepted and what is the target of the
+33  81 558 Times-Roman       input operation. For example:
+34  95 576 Helvetica-Bold    void f()
+35  95 587 Helvetica-Bold    {
+36 115 597 Helvetica-Bold    int i;
+37 115 608 Helvetica-Bold    cin >> i; // read an integer into i
+38 115 629 Helvetica-Bold    double d;
+39 115 639 Helvetica-Bold    cin >> d; // read a double-precision floating-point number into d
+40  95 649 Helvetica-Bold    }

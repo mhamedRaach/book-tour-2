@@ -1,0 +1,34 @@
+124 Input and Output Chapter 10
+An istream converts a stream of characters (bytes) to typed objects:
+'c'
+123
+(123,45)
+istream
+stream buffer
+‘‘Somewhere’’
+Typed values: Byte sequences:
+The operations on istreams and ostreams are described in §10.2 and §10.3. The operations are type￾safe, type-sensitive, and extensible to handle user-defined types (§10.5).
+Other forms of user interaction, such as graphical I/O, are handled through libraries that are not
+part of the ISO standard and therefore not described here.
+These streams can be used for binary I/O, be used for a variety of character types, be locale spe￾cific, and use advanced buffering strategies, but these topics are beyond the scope of this book.
+The streams can be used for input into and output from std::strings (§10.3), for formatting into
+string buffers (§10.8), and for file I/O (§10.10).
+The I/O stream classes all have destructors that free all resources owned (such as buffers and
+file handles). That is, they are examples of "Resource Acquisition Is Initialization" (RAII; §5.3).
+10.2 Output
+In <ostream>, the I/O stream library defines output for every built-in type. Further, it is easy to
+define output of a user-defined type (§10.5). The operator << (‘‘put to’’) is used as an output opera￾tor on objects of type ostream; cout is the standard output stream and cerr is the standard stream for
+reporting errors. By default, values written to cout are converted to a sequence of characters. For
+example, to output the decimal number 10, we can write:
+void f()
+{
+cout << 10;
+}
+This places the character 1 followed by the character 0 on the standard output stream.
+Equivalently, we could write:
+void g()
+{
+int x {10};
+cout << x;
+}
+Output of different types can be combined in the obvious way:

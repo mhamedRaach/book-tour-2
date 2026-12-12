@@ -1,0 +1,37 @@
+01  81 102 Times-Bold        Section 10.5 I/O of User-Defined Types 129
+02  95 144 Helvetica-Bold    { "John Marwood Cleese", 123456 }
+03  95 155 Helvetica-Bold    {"Michael Edward Palin", 987654}
+04  81 170 Times-Roman       We can read such a pair of values from input into an Entr y like this:
+05  95 188 Helvetica-Bold    for (Entr y ee; cin>>ee; ) // read from cin into ee
+06 115 199 Helvetica-Bold    cout << ee << '\n'; // wr ite ee to cout
+07  81 214 Times-Roman       The output is:
+08  95 232 Helvetica-Bold    {"John Marwood Cleese", 123456}
+09  95 242 Helvetica-Bold    {"Michael Edward Palin", 987654}
+10  81 258 Times-Roman       See §9.4 for a more systematic technique for recognizing patterns in streams of characters (regular
+11  81 270 Times-Roman       expression matching).
+12  81 303 Times-Bold        10.6 Formatting
+13  81 324 Times-Roman       The iostream library provides a large set of operations for controlling the format of input and out-
+14  81 336 Times-Roman       put. The simplest formatting controls are called manipulators and are found in <ios>, <istream>,
+15  81 349 Helvetica-Bold    <ostream>, and <iomanip> (for manipulators that take arguments). For example, we can output inte-
+16  81 360 Times-Roman       gers as decimal (the default), octal, or hexadecimal numbers:
+17  95 378 Helvetica-Bold    cout << 1234 << ',' << hex << 1234 << ',' << oct << 1234 << '\n'; // pr int 1234,4d2,2322
+18  81 393 Times-Roman       We can explicitly set the output format for floating-point numbers:
+19 115 411 Helvetica-Bold    constexpr double d = 123.456;
+20 115 432 Helvetica-Bold    cout << d << "; " // use the default for mat for d
+21 134 443 Helvetica-Bold    << scientific << d << "; " // use 1.123e2 style for mat for d
+22 134 453 Helvetica-Bold    << hexfloat << d << "; " // use hexadecimal notation for d
+23 134 464 Helvetica-Bold    << fixed << d << "; " // use 123.456 style for mat for d
+24 134 474 Helvetica-Bold    << defaultfloat << d << '\n'; // use the default for mat for d
+25  81 489 Times-Roman       This produces:
+26  95 507 Helvetica-Bold    123.456; 1.234560e+002; 0x1.edd2f2p+6; 123.456000; 123.456
+27  81 523 Times-Roman       Precision is an integer that determines the number of digits used to display a floating-point number:
+28  95 535 Times-Roman       (cid:129) The general format (defaultfloat) lets the implementation choose a format that presents a
+29 110 547 Times-Roman       value in the style that best preserves the value in the space available. The precision specifies
+30 110 559 Times-Roman       the maximum number of digits.
+31  95 571 Times-Roman       (cid:129) The scientific format (scientific) presents a value with one digit before a decimal point and
+32 110 583 Times-Roman       an exponent. The precision specifies the maximum number of digits after the decimal point.
+33  95 595 Times-Roman       (cid:129) The fixed format (fixed) presents a value as an integer part followed by a decimal point and a
+34 110 607 Times-Roman       fractional part. The precision specifies the maximum number of digits after the decimal
+35 110 619 Times-Roman       point.
+36  81 631 Times-Roman       Floating-point values are rounded rather than just truncated, and precision() doesn’t affect integer
+37  81 643 Times-Roman       output. For example:

@@ -1,0 +1,39 @@
+Section 10.2 Output 125
+void h(int i)
+{
+cout << "the value of i is ";
+cout << i;
+cout << '\n';
+}
+For h(10), the output will be:
+the value of i is 10
+People soon tire of repeating the name of the output stream when outputting several related items.
+Fortunately, the result of an output expression can itself be used for further output. For example:
+void h2(int i)
+{
+cout << "the value of i is " << i << '\n';
+}
+This h2() produces the same output as h().
+A character constant is a character enclosed in single quotes. Note that a character is output as
+a character rather than as a numerical value. For example:
+void k()
+{
+int b = 'b'; // note: char implicitly converted to int
+char c = 'c';
+cout << 'a' << b << c;
+}
+The integer value of the character 'b' is 98 (in the ASCII encoding used on the C++ implementation
+that I used), so this will output a98c.
+10.3 Input
+In <istream>, the standard library offers istreams for input. Like ostreams, istreams deal with char￾acter string representations of built-in types and can easily be extended to cope with user-defined
+types.
+The operator >> (‘‘get from’’) is used as an input operator; cin is the standard input stream. The
+type of the right-hand operand of >> determines what input is accepted and what is the target of the
+input operation. For example:
+void f()
+{
+int i;
+cin >> i; // read an integer into i
+double d;
+cin >> d; // read a double-precision floating-point number into d
+}

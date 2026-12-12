@@ -1,0 +1,39 @@
+01  81 102 Times-Bold        Section 10.10 File System 135
+02  95 138 Times-Roman       Note that naming conventions, natural languages, and string encodings are rich in complexity.
+03  81 150 Times-Roman       The filesystem-library abstractions offer portability and great simplification.
+04 215 170 Times-Bold        File System Operations (partial)
+05 123 184 Helvetica-Bold    p, p1, and p2 are paths; e is an error_code; b is a bool indicating success or failure
+06  86 200 Helvetica-Bold    exists(p) Does p refer to an existing file system object?
+07  86 212 Helvetica-Bold    copy(p1,p2) Copy files or directories from p1 to p2; report errors as exceptions
+08  86 224 Helvetica-Bold    copy(p1,p2,e) Copy files or directories; report errors as error codes
+09  86 236 Helvetica-Bold    b=copy_file(p1,p2) Copy file contents from p1 to p2; report errors as exceptions
+10  86 248 Helvetica-Bold    b=create_director y(p) Create new directory named p; all intermediate directories on p must exist
+11  86 260 Helvetica-Bold    b=create_directories(p) Create new directory named p; create all intermediate directories on p
+12  86 272 Helvetica-Bold    p=current_path() p is the current working directory
+13  86 284 Helvetica-Bold    current_path(p) Make p the current working directory
+14  86 296 Helvetica-Bold    s=file_siz e(p) s is the number of bytes in p
+15  86 308 Helvetica-Bold    b=remove(p) Remove p if it is a file or an empty directory
+16  81 324 Times-Roman       Many operations have overloads that take extra arguments, such as operating systems permissions.
+17  81 336 Times-Roman       The handling of such is far beyond the scope of this book, so look them up if you need them.
+18  95 348 Times-Roman       Like copy(), all operations come in two versions:
+19  95 360 Times-Roman       (cid:129) The basic version as listed in the table, e.g., exists(p). The function will throw filesys-
+20 110 374 Helvetica-Bold    tem_error if the operation failed.
+21  95 384 Times-Roman       (cid:129) A version with an extra error_code argument, e.g., exists(p,e). Check e to see if the opera-
+22 110 396 Times-Roman       tions succeeded.
+23  95 408 Times-Roman       We use the error codes when operations are expected to fail frequently in normal use and the
+24  81 420 Times-Roman       throwing operations when an error is considered exceptional.
+25  95 432 Times-Roman       Often, using an inquiry function is the simplest and most straightforward approach to examin-
+26  81 444 Times-Roman       ing the properties of a file. The <filesystem> library knows about a few common kinds of files and
+27  81 456 Times-Roman       classifies the rest as ‘‘other’’:
+28 260 476 Times-Bold        File types
+29 232 490 Helvetica-Bold    f Is a path or a file_status
+30 177 506 Helvetica-Bold    is_block_file(f) Is f a block device?
+31 177 518 Helvetica-Bold    is_character_file(f) Is f a character device?
+32 177 530 Helvetica-Bold    is_director y(f) Is f a directory?
+33 177 542 Helvetica-Bold    is_empty(f) Is f an empty file or directory?
+34 177 554 Helvetica-Bold    is_fifo(f) Is f a named pipe?
+35 177 566 Helvetica-Bold    is_other(f) Is f some other kind of file?
+36 177 578 Helvetica-Bold    is_regular_file(f) Is f a regular (ordinary) file?
+37 177 590 Helvetica-Bold    is_socket(f) Is f a named IPC socket?
+38 177 602 Helvetica-Bold    is_symlink(f) Is f a symbolic link?
+39 177 614 Helvetica-Bold    status_known(f) Is f’s file status known?

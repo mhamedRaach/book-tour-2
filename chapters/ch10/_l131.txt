@@ -1,0 +1,39 @@
+01  81 102 Times-Bold        Section 10.8 String Streams 131
+02  95 144 Helvetica-Bold    void test()
+03  95 155 Helvetica-Bold    {
+04 115 165 Helvetica-Bold    ostringstream oss;
+05 115 188 Helvetica-Bold    oss << "{temperature," << scientific << 123.4567890 << "}";
+06 115 198 Helvetica-Bold    cout << oss.str() << '\n';
+07  95 209 Helvetica-Bold    }
+08  81 224 Times-Roman       The result from an ostringstream can be read using str(). One common use of an ostringstream is to
+09  81 236 Times-Roman       format before giving the resulting string to a GUI. Similarly, a string received from a GUI can be
+10  81 248 Times-Roman       read using formatted input operations (§10.3) by putting it into an istringstream.
+11  95 260 Times-Roman       A stringstream can be used for both reading and writing. For example, we can define an opera-
+12  81 272 Times-Roman       tion that can convert any type with a string representation into another that can also be represented
+13  81 284 Times-Roman       as a string:
+14  95 302 Helvetica-Bold    template<typename Target =string, typename Source =string>
+15  95 313 Helvetica-Bold    Targ et to(Source arg) // convert Source to Target
+16  95 323 Helvetica-Bold    {
+17 104 334 Helvetica-Bold    stringstream interpreter;
+18 104 344 Helvetica-Bold    Targ et result;
+19 104 365 Helvetica-Bold    if (!(interpreter << arg) // wr ite arg into stream
+20 113 376 Helvetica-Bold    || !(interpreter >> result) // read result from stream
+21 113 386 Helvetica-Bold    || !(interpreter >> std::ws).eof()) // stuff left in stream?
+22 115 397 Helvetica-Bold    throw runtime_error{"to<>() failed"};
+23 104 418 Helvetica-Bold    return result;
+24  95 428 Helvetica-Bold    }
+25  81 443 Times-Roman       A function template argument needs to be explicitly mentioned only if it cannot be deduced or if
+26  81 455 Times-Roman       there is no default (§7.2.4), so we can write:
+27  95 473 Helvetica-Bold    auto x1 = to<string,double>(1.2); // very explicit (and verbose)
+28  95 484 Helvetica-Bold    auto x2 = to<string>(1.2); // Source is deduced to double
+29  95 494 Helvetica-Bold    auto x3 = to<>(1.2); // Target is defaulted to string; Source is deduced to double
+30  95 505 Helvetica-Bold    auto x4 = to(1.2); // the <> is redundant;
+31 230 515 Helvetica-Bold    // Target is defaulted to string; Source is deduced to double
+32  81 531 Times-Roman       If all function template arguments are defaulted, the <> can be left out.
+33  95 543 Times-Roman       I consider this a good example of the generality and ease of use that can be achieved by a com-
+34  81 555 Times-Roman       bination of language features and standard-library facilities.
+35  81 588 Times-Bold        10.9 C-style I/O
+36  81 609 Times-Roman       The C++ standard library also supports the C standard-library I/O, including printf() and scanf().
+37  81 621 Times-Roman       Many uses of this library are unsafe from a type and security point-of-view, so I don’t recommend
+38  81 633 Times-Roman       its use. In particular, it can be difficult to use for safe and convenient input. It does not support
+39  81 645 Times-Roman       user-defined types. If you don’t use C-style I/O and care about I/O performance, call

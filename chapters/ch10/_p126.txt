@@ -1,0 +1,41 @@
+126 Input and Output Chapter 10
+This reads a number, such as 1234, from the standard input into the integer variable i and a floating￾point number, such as 12.34e5, into the double-precision floating-point variable d.
+Like output operations, input operations can be chained, so I could equivalently have written:
+void f()
+{
+int i;
+double d;
+cin >> i >> d; // read into i and d
+}
+In both cases, the read of the integer is terminated by any character that is not a digit. By default,
+>> skips initial whitespace, so a suitable complete input sequence would be
+1234
+12.34e5
+Often, we want to read a sequence of characters. A convenient way of doing that is to read into a
+string. For example:
+void hello()
+{
+cout << "Please enter your name\n";
+string str;
+cin >> str;
+cout << "Hello, " << str << "!\n";
+}
+If you type in Eric the response is:
+Hello, Eric!
+By default, a whitespace character, such as a space or a newline, terminates the read, so if you enter
+Eric Bloodaxe pretending to be the ill-fated king of York, the response is still:
+Hello, Eric!
+You can read a whole line using the getline() function. For example:
+void hello_line()
+{
+cout << "Please enter your name\n";
+string str;
+getline(cin,str);
+cout << "Hello, " << str << "!\n";
+}
+With this program, the input Eric Bloodaxe yields the desired output:
+Hello, Eric Bloodaxe!
+The newline that terminated the line is discarded, so cin is ready for the next input line.
+Using the formatted I/O operations is usually less error-prone, more efficient, and less code than
+manipulating characters one by one. In particular, istreams take care of memory management and
+range checking. We can do formatting to and from memory using stringstreams (§10.8).

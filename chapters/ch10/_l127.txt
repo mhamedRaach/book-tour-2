@@ -1,0 +1,40 @@
+01  81 102 Times-Bold        Section 10.3 Input 127
+02  95 138 Times-Roman       The standard strings have the nice property of expanding to hold what you put in them; you
+03  81 150 Times-Roman       don’t hav e to pre-calculate a maximum size. So, if you enter a couple of megabytes of semicolons,
+04  81 162 Times-Roman       the program will echo pages of semicolons back at you.
+05  81 196 Times-Bold        10.4 I/O State
+06  81 216 Times-Roman       An iostream has a state that we can examine to determine whether an operation succeeded. The
+07  81 228 Times-Roman       most common use is to read a sequence of values:
+08  95 246 Helvetica-Bold    vector<int> read_ints(istream& is)
+09  95 257 Helvetica-Bold    {
+10 115 267 Helvetica-Bold    vector<int> res;
+11 115 278 Helvetica-Bold    for (int i; is>>i; )
+12 134 288 Helvetica-Bold    res.push_back(i);
+13 115 299 Helvetica-Bold    return res;
+14  95 309 Helvetica-Bold    }
+15  81 325 Times-Roman       This reads from is until something that is not an integer is encountered. That something will typi-
+16  81 337 Times-Roman       cally be the end of input. What is happening here is that the operation is>>i returns a reference to
+17  81 350 Helvetica-Bold    is, and testing an iostream yields true if the stream is ready for another operation.
+18  95 361 Times-Roman       In general, the I/O state holds all the information needed to read or write, such as formatting
+19  81 373 Times-Roman       information (§10.6), error state (e.g., has end-of-input been reached?), and what kind of buffering is
+20  81 385 Times-Roman       used. In particular, a user can set the state to reflect that an error has occurred (§10.5) and clear the
+21  81 397 Times-Roman       state if an error wasn’t serious. For example, we could imagine a version of read_ints() that
+22  81 409 Times-Roman       accepted a terminating string:
+23  95 427 Helvetica-Bold    vector<int> read_ints(istream& is, const string& terminator)
+24  95 437 Helvetica-Bold    {
+25 115 448 Helvetica-Bold    vector<int> res;
+26 115 458 Helvetica-Bold    for (int i; is >> i; )
+27 134 469 Helvetica-Bold    res.push_back(i);
+28 115 490 Helvetica-Bold    if (is.eof()) // fine: end of file
+29 134 500 Helvetica-Bold    return res;
+30 115 521 Helvetica-Bold    if (is.fail()) { // we failed to read an int; was it the terminator?
+31 134 532 Helvetica-Bold    is.clear(); // reset the state to good()
+32 134 542 Helvetica-Bold    is.ung et(); // put the non-digit back into the stream
+33 134 553 Helvetica-Bold    string s;
+34 134 563 Helvetica-Bold    if (cin>>s && s==terminator)
+35 153 574 Helvetica-Bold    return res;
+36 134 584 Helvetica-Bold    cin.setstate(ios_base::failbit); // add fail() to cin’s state
+37 115 595 Helvetica-Bold    }
+38 115 616 Helvetica-Bold    return res;
+39  95 626 Helvetica-Bold    }
+40  95 647 Helvetica-Bold    auto v = read_ints(cin,"stop");

@@ -1,0 +1,25 @@
+10
+Input and Output
+What you see is all you get.
+– Brian W. Kernighan
+• Introduction
+• Output
+• Input
+• I/O State
+• I/O of User-Defined Types
+• Formatting
+• File Streams
+• String Streams
+• C-style I/O
+• File System
+• Advice
+10.1 Introduction
+The I/O stream library provides formatted and unformatted buffered I/O of text and numeric values.
+An ostream converts typed objects to a stream of characters (bytes):
+'c'
+123
+(123,45)
+ostream
+stream buffer
+‘‘Somewhere’’
+Typed values: Byte sequences:

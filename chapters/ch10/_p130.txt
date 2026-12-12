@@ -1,0 +1,35 @@
+130 Input and Output Chapter 10
+cout.precision(8);
+cout << 1234.56789 << ' ' << 1234.56789 << ' ' << 123456 << '\n';
+cout.precision(4);
+cout << 1234.56789 << ' ' << 1234.56789 << ' ' << 123456 << '\n';
+cout << 1234.56789 << '\n';
+This produces:
+1234.5679 1234.5679 123456
+1235 1235 123456
+1235
+These floating-point manipulators are ‘‘sticky’’; that is, their effects persist for subsequent floating￾point operations.
+10.7 File Streams
+In <fstream>, the standard library provides streams to and from a file:
+• ifstreams for reading from a file
+• ofstreams for writing to a file
+• fstreams for reading from and writing to a file
+For example:
+ofstream ofs {"target"}; // ‘‘o’’ for ‘‘output’’
+if (!ofs)
+error("couldn't open 'target' for writing");
+Testing that a file stream has been properly opened is usually done by checking its state.
+ifstream ifs {"source"}; // ‘‘i’’ for ‘‘input’’
+if (!ifs)
+error("couldn't open 'source' for reading");
+Assuming that the tests succeeded, ofs can be used as an ordinary ostream (just like cout) and ifs
+can be used as an ordinary istream (just like cin).
+File positioning and more detailed control of the way a file is opened is possible, but beyond the
+scope of this book.
+For the composition of file names and file system manipulation, see §10.10.
+10.8 String Streams
+In <sstream>, the standard library provides streams to and from a string:
+• istringstreams for reading from a string
+• ostringstreams for writing to a string
+• stringstreams for reading from and writing to a string.
+For example:

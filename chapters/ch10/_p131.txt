@@ -1,0 +1,37 @@
+Section 10.8 String Streams 131
+void test()
+{
+ostringstream oss;
+oss << "{temperature," << scientific << 123.4567890 << "}";
+cout << oss.str() << '\n';
+}
+The result from an ostringstream can be read using str(). One common use of an ostringstream is to
+format before giving the resulting string to a GUI. Similarly, a string received from a GUI can be
+read using formatted input operations (§10.3) by putting it into an istringstream.
+A stringstream can be used for both reading and writing. For example, we can define an opera￾tion that can convert any type with a string representation into another that can also be represented
+as a string:
+template<typename Target =string, typename Source =string>
+Targ et to(Source arg) // convert Source to Target
+{
+stringstream interpreter;
+Targ et result;
+if (!(interpreter << arg) // wr ite arg into stream
+|| !(interpreter >> result) // read result from stream
+|| !(interpreter >> std::ws).eof()) // stuff left in stream?
+throw runtime_error{"to<>() failed"};
+return result;
+}
+A function template argument needs to be explicitly mentioned only if it cannot be deduced or if
+there is no default (§7.2.4), so we can write:
+auto x1 = to<string,double>(1.2); // very explicit (and verbose)
+auto x2 = to<string>(1.2); // Source is deduced to double
+auto x3 = to<>(1.2); // Target is defaulted to string; Source is deduced to double
+auto x4 = to(1.2); // the <> is redundant;
+// Target is defaulted to string; Source is deduced to double
+If all function template arguments are defaulted, the <> can be left out.
+I consider this a good example of the generality and ease of use that can be achieved by a com￾bination of language features and standard-library facilities.
+10.9 C-style I/O
+The C++ standard library also supports the C standard-library I/O, including printf() and scanf().
+Many uses of this library are unsafe from a type and security point-of-view, so I don’t recommend
+its use. In particular, it can be difficult to use for safe and convenient input. It does not support
+user-defined types. If you don’t use C-style I/O and care about I/O performance, call

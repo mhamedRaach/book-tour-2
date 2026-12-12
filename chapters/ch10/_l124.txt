@@ -1,0 +1,34 @@
+01  49 102 Times-Bold        124 Input and Output Chapter 10
+02  49 138 Times-Roman       An istream converts a stream of characters (bytes) to typed objects:
+03  90 166 Times-Bold        Typed values: Byte sequences:
+04  90 185 Helvetica-Bold    'c'
+05  95 207 Helvetica-Bold    123 istream ‘‘Somewhere’’
+06  94 228 Helvetica-Bold    (123,45) stream buffer
+07  49 255 Times-Roman       The operations on istreams and ostreams are described in §10.2 and §10.3. The operations are type-
+08  49 267 Times-Roman       safe, type-sensitive, and extensible to handle user-defined types (§10.5).
+09  64 279 Times-Roman       Other forms of user interaction, such as graphical I/O, are handled through libraries that are not
+10  49 291 Times-Roman       part of the ISO standard and therefore not described here.
+11  64 303 Times-Roman       These streams can be used for binary I/O, be used for a variety of character types, be locale spe-
+12  49 315 Times-Roman       cific, and use advanced buffering strategies, but these topics are beyond the scope of this book.
+13  64 327 Times-Roman       The streams can be used for input into and output from std::strings (§10.3), for formatting into
+14  49 340 Helvetica-Bold    string buffers (§10.8), and for file I/O (§10.10).
+15  64 351 Times-Roman       The I/O stream classes all have destructors that free all resources owned (such as buffers and
+16  49 363 Times-Roman       file handles). That is, they are examples of "Resource Acquisition Is Initialization" (RAII; §5.3).
+17  49 396 Times-Bold        10.2 Output
+18  49 417 Times-Roman       In <ostream>, the I/O stream library defines output for every built-in type. Further, it is easy to
+19  49 429 Times-Roman       define output of a user-defined type (§10.5). The operator << (‘‘put to’’) is used as an output opera-
+20  49 441 Times-Roman       tor on objects of type ostream; cout is the standard output stream and cerr is the standard stream for
+21  49 453 Times-Roman       reporting errors. By default, values written to cout are converted to a sequence of characters. For
+22  49 465 Times-Roman       example, to output the decimal number 10, we can write:
+23  64 483 Helvetica-Bold    void f()
+24  64 493 Helvetica-Bold    {
+25  83 504 Helvetica-Bold    cout << 10;
+26  64 514 Helvetica-Bold    }
+27  49 530 Times-Roman       This places the character 1 followed by the character 0 on the standard output stream.
+28  64 542 Times-Roman       Equivalently, we could write:
+29  64 560 Helvetica-Bold    void g()
+30  64 570 Helvetica-Bold    {
+31  83 581 Helvetica-Bold    int x {10};
+32  83 591 Helvetica-Bold    cout << x;
+33  64 602 Helvetica-Bold    }
+34  49 617 Times-Roman       Output of different types can be combined in the obvious way:
