@@ -7,7 +7,7 @@
     </marker>
   </defs>
 
-  <text direction="rtl" x="410" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222"><tspan>حالة التدفق خطوة بخطوة في</tspan><tspan x="410" dy="26.0" direction="ltr" unicode-bidi="isolate">read_scores</tspan></text>
+  <text direction="rtl" x="410" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222"><tspan>حالة التدفق خطوة بخطوة في</tspan><tspan x="410" dy="26.0">‎read_scores‎</tspan></text>
   <text direction="rtl" x="410" y="80" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
 
   <!-- input tape -->
@@ -30,7 +30,7 @@
     <rect x="516" y="126" width="34" height="34" fill="#eef3fb" stroke="#1565c0"/><text x="533" y="149">0</text>
   </g>
   <line x1="363" y1="186" x2="363" y2="164" stroke="#c62828" stroke-width="2" marker-end="url(#a)"/>
-  <text direction="rtl" x="410" y="206" text-anchor="middle" font-size="13" fill="#c62828"><tspan>موضع القراءة بعد فشل الخطوة 4: المحرف</tspan><tspan x="410" dy="16.9" direction="ltr" unicode-bidi="isolate">e</tspan><tspan x="410" dy="16.9">لم يُستهلك</tspan></text>
+  <text direction="rtl" x="410" y="206" text-anchor="middle" font-size="13" fill="#c62828"><tspan>موضع القراءة بعد فشل الخطوة 4: المحرف</tspan><tspan x="410" dy="16.9">‎e‎</tspan><tspan x="410" dy="16.9">لم يُستهلك</tspan></text>
 
   <!-- table header -->
   <g font-size="14" font-weight="bold" fill="#222" text-anchor="middle">
@@ -55,26 +55,26 @@
     <rect x="30" y="329" width="760" height="56" fill="#fff8f0" stroke="#cfd8dc"/>
     <text x="760" y="362">4</text>
     <text x="645" y="362" font-family="Consolas, monospace" direction="ltr">is &gt;&gt; x</text>
-    <text x="450" y="353" direction="rtl"><tspan direction="ltr" unicode-bidi="isolate">e</tspan><tspan x="450" dy="18.2">ليس رقمًا: فشل وتخرج الحلقة</tspan></text>
+    <text x="450" y="353" direction="rtl"><tspan>‎e‎</tspan><tspan x="450" dy="18.2">ليس رقمًا: فشل وتخرج الحلقة</tspan></text>
     <circle cx="305" cy="357" r="9" fill="#e0e0e0" stroke="#9e9e9e"/>
     <circle cx="235" cy="357" r="9" fill="#e53935" stroke="#b71c1c"/>
     <text x="115" y="362" font-family="Consolas, monospace" direction="ltr">{10,20,30}</text>
     <rect x="30" y="385" width="760" height="56" fill="#ffffff" stroke="#cfd8dc"/>
     <text x="760" y="418">5</text>
     <text x="645" y="418" font-family="Consolas, monospace" direction="ltr">is.eof()</text>
-    <text x="450" y="409" direction="rtl"><tspan direction="ltr" unicode-bidi="isolate">false:</tspan><tspan x="450" dy="18.2">لم ينته الإدخال</tspan></text>
+    <text x="450" y="409" direction="rtl"><tspan>‎false:‎</tspan><tspan x="450" dy="18.2">لم ينته الإدخال</tspan></text>
     <circle cx="305" cy="413" r="9" fill="#e0e0e0" stroke="#9e9e9e"/>
     <circle cx="235" cy="413" r="9" fill="#e53935" stroke="#b71c1c"/>
     <rect x="30" y="441" width="760" height="56" fill="#f1f8e9" stroke="#cfd8dc"/>
     <text x="760" y="474">6</text>
     <text x="645" y="474" font-family="Consolas, monospace" direction="ltr">is.clear()</text>
-    <text x="450" y="465" direction="rtl"><tspan>تُمسح البتّات:</tspan><tspan x="450" dy="18.2" direction="ltr" unicode-bidi="isolate">good()</tspan></text>
+    <text x="450" y="465" direction="rtl"><tspan>تُمسح البتّات:</tspan><tspan x="450" dy="18.2">‎good()‎</tspan></text>
     <circle cx="305" cy="469" r="9" fill="#e0e0e0" stroke="#9e9e9e"/>
     <circle cx="235" cy="469" r="9" fill="#e0e0e0" stroke="#9e9e9e"/>
     <rect x="30" y="497" width="760" height="72" fill="#ffffff" stroke="#cfd8dc"/>
     <text x="760" y="538">7</text>
     <text x="645" y="538" font-family="Consolas, monospace" direction="ltr">is &gt;&gt; word</text>
-    <text x="450" y="520" direction="rtl"><tspan direction="ltr" unicode-bidi="isolate">word == "end":</tspan><tspan x="450" dy="18.2">نعيد</tspan><tspan x="450" dy="18.2" direction="ltr" unicode-bidi="isolate">res</tspan></text>
+    <text x="450" y="520" direction="rtl"><tspan>‎word == "end":‎</tspan><tspan x="450" dy="18.2">نعيد</tspan><tspan x="450" dy="18.2">‎res‎</tspan></text>
     <circle cx="305" cy="533" r="9" fill="#e0e0e0" stroke="#9e9e9e"/>
     <circle cx="235" cy="533" r="9" fill="#e0e0e0" stroke="#9e9e9e"/>
     <text x="115" y="538" font-family="Consolas, monospace" direction="ltr">{10,20,30}</text>
@@ -88,6 +88,6 @@
     <text direction="rtl" x="295" y="600">البت غير مضبوط</text>
   </g>
 
-  <text direction="rtl" x="410" y="637" text-anchor="middle" font-size="14" fill="#2e7d32" font-weight="bold"><tspan>بعد الخروج يبقى 40 في التدفق، والحالة</tspan><tspan x="410" dy="18.2" direction="ltr" unicode-bidi="isolate">good،</tspan><tspan x="410" dy="18.2">فقراءة تالية تعطي 40</tspan></text>
-  <text direction="rtl" x="410" y="706" text-anchor="middle" font-size="12" fill="#555"><tspan>لو استُدعيت</tspan><tspan x="410" dy="15.6" direction="ltr" unicode-bidi="isolate">unget()</tspan><tspan x="410" dy="15.6">بعد</tspan><tspan x="410" dy="15.6" direction="ltr" unicode-bidi="isolate">clear()</tspan><tspan x="410" dy="15.6">لعادت المسافة التي قبل</tspan><tspan x="410" dy="15.6" direction="ltr" unicode-bidi="isolate">e.</tspan><tspan x="410" dy="15.6">هنا لا ضرر، لكن مع</tspan><tspan x="410" dy="15.6" direction="ltr" unicode-bidi="isolate">3stop</tspan><tspan x="410" dy="15.6">تعود 3 فتفشل المطابقة</tspan></text>
+  <text direction="rtl" x="410" y="637" text-anchor="middle" font-size="14" fill="#2e7d32" font-weight="bold"><tspan>بعد الخروج يبقى 40 في التدفق، والحالة</tspan><tspan x="410" dy="18.2">‎good،‎</tspan><tspan x="410" dy="18.2">فقراءة تالية تعطي 40</tspan></text>
+  <text direction="rtl" x="410" y="706" text-anchor="middle" font-size="12" fill="#555"><tspan>لو استُدعيت</tspan><tspan x="410" dy="15.6">‎unget()‎</tspan><tspan x="410" dy="15.6">بعد</tspan><tspan x="410" dy="15.6">‎clear()‎</tspan><tspan x="410" dy="15.6">لعادت المسافة التي قبل</tspan><tspan x="410" dy="15.6">‎e.‎</tspan><tspan x="410" dy="15.6">هنا لا ضرر، لكن مع</tspan><tspan x="410" dy="15.6">‎3stop‎</tspan><tspan x="410" dy="15.6">تعود 3 فتفشل المطابقة</tspan></text>
 </svg>
