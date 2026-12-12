@@ -13,21 +13,21 @@
   <!-- Part 1: committees (right-to-left flow) -->
   <text direction="rtl" x="970" y="92" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">١. نشأة اللجنة</text>
 
-  <rect x="760" y="108" width="210" height="72" rx="8" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
+  <rect x="760" y="108" width="210" height="88" rx="8" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
   <text x="865" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79" direction="ltr">ANSI X3J16</text>
   <text direction="rtl" x="865" y="156" text-anchor="middle" font-size="13" fill="#333">ديسمبر 1989</text>
-  <text direction="rtl" x="865" y="173" text-anchor="middle" font-size="12" fill="#666">بمبادرة من HP</text>
+  <text direction="rtl" x="865" y="173" text-anchor="middle" font-size="12" fill="#666"><tspan>بمبادرة من</tspan><tspan x="865" dy="15.6" direction="ltr" unicode-bidi="isolate">HP</tspan></text>
 
   <line x1="755" y1="144" x2="655" y2="144" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
 
-  <rect x="440" y="108" width="210" height="72" rx="8" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
+  <rect x="440" y="108" width="210" height="88" rx="8" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
   <text x="545" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79" direction="ltr">ISO WG21</text>
   <text direction="rtl" x="545" y="156" text-anchor="middle" font-size="13" fill="#333">يونيو 1991</text>
   <text direction="rtl" x="545" y="173" text-anchor="middle" font-size="12" fill="#666">جهد دولي مشترك</text>
 
   <line x1="435" y1="144" x2="335" y2="144" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
 
-  <rect x="30" y="108" width="300" height="72" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
+  <rect x="30" y="108" width="300" height="88" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
   <text x="180" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">C++98</text>
   <text direction="rtl" x="180" y="156" text-anchor="middle" font-size="13" fill="#333">أول معيار: تصويت 22 مقابل 0</text>
   <text direction="rtl" x="180" y="173" text-anchor="middle" font-size="12" fill="#666">مسودة عامة في أبريل 1995</text>

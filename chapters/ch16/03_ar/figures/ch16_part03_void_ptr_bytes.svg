@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Tahoma, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="Tahoma, Arial, sans-serif">
   <title>كتابة int عبر مؤشر void* إلى char — رسم تعليمي إضافي</title>
-  <rect width="900" height="520" fill="#ffffff"/>
+  <rect width="900" height="560" fill="#ffffff"/>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
       <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
@@ -56,6 +56,6 @@
   <text direction="rtl" x="515" y="440" text-anchor="middle" font-size="14" fill="#c62828">يكتب 4 بايتات بترتيب صغير النهاية: بايت للمتغير وثلاثة تدهس جيرانه</text>
 
   <!-- verdict box -->
-  <rect x="40" y="460" width="820" height="44" rx="8" fill="#eef7ee" stroke="#2e7d32"/>
-  <text direction="rtl" x="845" y="488" text-anchor="start" font-size="14" fill="#2e7d32">في لغة C يُقبل السطر الثالث بصمت. أما مترجم سي بلس بلس فيرفضه، فلا تصل إلى السطر الرابع أصلًا.</text>
+  <rect x="40" y="460" width="820" height="82" rx="8" fill="#eef7ee" stroke="#2e7d32"/>
+  <text direction="rtl" x="845" y="484" text-anchor="start" font-size="14" fill="#2e7d32"><tspan>في لغة</tspan><tspan x="845" dy="18.2" direction="ltr" unicode-bidi="isolate">C</tspan><tspan x="845" dy="18.2">يُقبل السطر الثالث بصمت. أما مترجم سي بلس بلس فيرفضه، فلا تصل إلى السطر الرابع أصلًا.</tspan></text>
 </svg>
