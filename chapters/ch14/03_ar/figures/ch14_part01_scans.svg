@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Tahoma, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Tahoma, Arial, sans-serif">
   <title>المجاميع التراكمية والفروق المتجاورة والمسح — رسم تعليمي إضافي</title>
-  <rect width="800" height="520" fill="#ffffff"/>
+  <rect width="800" height="600" fill="#ffffff"/>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M0,0 L10,5 L0,10 z" fill="#777"/>
@@ -52,20 +52,20 @@
     <rect x="560" y="280" width="60" height="38" rx="5" fill="#fff" stroke="#b26a00"/><text x="590" y="306">10</text>
   </g>
   <text x="430" y="355" text-anchor="middle" font-size="13" fill="#b26a00" font-family="Consolas, monospace" direction="ltr">out[2] = init+a[0]+a[1] = 0+1+2 = 3</text>
-  <text direction="rtl" x="400" y="375" text-anchor="middle" font-size="13" fill="#b26a00">العنصر رقم i مستثنى من المجموع رقم i، فيتأخر الناتج خانة واحدة</text>
+  <text direction="rtl" x="400" y="375" text-anchor="middle" font-size="13" fill="#b26a00"><tspan>العنصر رقم</tspan><tspan x="400" dy="16.9" direction="ltr" unicode-bidi="isolate">i</tspan><tspan x="400" dy="16.9">مستثنى من المجموع رقم</tspan><tspan x="400" dy="16.9" direction="ltr" unicode-bidi="isolate">i،</tspan><tspan x="400" dy="16.9">فيتأخر الناتج خانة واحدة</tspan></text>
 
   <!-- adjacent_difference -->
-  <rect x="20" y="395" width="760" height="70" rx="8" fill="#fdf2f2" stroke="#c62828"/>
-  <text direction="rtl" x="765" y="420" text-anchor="start" font-size="15" font-weight="bold" fill="#c62828">فروق متجاورة</text>
-  <text x="40" y="420" text-anchor="start" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">adjacent_difference</text>
-  <text x="40" y="440" text-anchor="start" font-size="12" fill="#c62828" font-family="Consolas, monospace" direction="ltr">applied to 1 3 6 10 15</text>
+  <rect x="20" y="475" width="760" height="70" rx="8" fill="#fdf2f2" stroke="#c62828"/>
+  <text direction="rtl" x="765" y="500" text-anchor="start" font-size="15" font-weight="bold" fill="#c62828">فروق متجاورة</text>
+  <text x="40" y="500" text-anchor="start" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">adjacent_difference</text>
+  <text x="40" y="520" text-anchor="start" font-size="12" fill="#c62828" font-family="Consolas, monospace" direction="ltr">applied to 1 3 6 10 15</text>
   <g font-family="Consolas, monospace" font-size="18" text-anchor="middle">
-    <rect x="240" y="410" width="60" height="38" rx="5" fill="#fff" stroke="#c62828"/><text x="270" y="436">1</text>
-    <rect x="320" y="410" width="60" height="38" rx="5" fill="#fff" stroke="#c62828"/><text x="350" y="436">2</text>
-    <rect x="400" y="410" width="60" height="38" rx="5" fill="#fff" stroke="#c62828"/><text x="430" y="436">3</text>
-    <rect x="480" y="410" width="60" height="38" rx="5" fill="#fff" stroke="#c62828"/><text x="510" y="436">4</text>
-    <rect x="560" y="410" width="60" height="38" rx="5" fill="#fff" stroke="#c62828"/><text x="590" y="436">5</text>
+    <rect x="240" y="490" width="60" height="38" rx="5" fill="#fff" stroke="#c62828"/><text x="270" y="516">1</text>
+    <rect x="320" y="490" width="60" height="38" rx="5" fill="#fff" stroke="#c62828"/><text x="350" y="516">2</text>
+    <rect x="400" y="490" width="60" height="38" rx="5" fill="#fff" stroke="#c62828"/><text x="430" y="516">3</text>
+    <rect x="480" y="490" width="60" height="38" rx="5" fill="#fff" stroke="#c62828"/><text x="510" y="516">4</text>
+    <rect x="560" y="490" width="60" height="38" rx="5" fill="#fff" stroke="#c62828"/><text x="590" y="516">5</text>
   </g>
-  <text x="430" y="485" text-anchor="middle" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">out[0] = 1,  out[2] = 6-3 = 3</text>
-  <text direction="rtl" x="400" y="508" text-anchor="middle" font-size="13" fill="#c62828">الفروق المتجاورة للمجاميع التراكمية تعيد المتتالية الأصلية</text>
+  <text x="430" y="565" text-anchor="middle" font-size="13" fill="#c62828" font-family="Consolas, monospace" direction="ltr">out[0] = 1,  out[2] = 6-3 = 3</text>
+  <text direction="rtl" x="400" y="588" text-anchor="middle" font-size="13" fill="#c62828">الفروق المتجاورة للمجاميع التراكمية تعيد المتتالية الأصلية</text>
 </svg>
