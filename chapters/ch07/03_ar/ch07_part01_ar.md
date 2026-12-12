@@ -1,4 +1,4 @@
-# الفصل 7 — المفاهيم والبرمجة العامة<br>‎(Concepts and Generic Programming) ·‎<br>الدفعة 1: الصفحات 93–97
+# الفصل 7 — المفاهيم والبرمجة العامة<br>‎(Concepts and Generic Programming)‎<br>· الدفعة 1: الصفحات 93–97
 
 > **ملاحظة منهجية:** شرح عربي شامل يسير على ترتيب الكتاب فقرةً فقرة، وليس ترجمة حرفية. أمثلة الكود **من إعداد الشرح** وتكافئ أمثلة الكتاب، ويُذكر رقم صفحة المثال الأصلي بجانب كل منها. لم تُشغَّل الأمثلة لعدم وجود مترجم على الجهاز. أمثلة المفاهيم<br>
 > ‎(concepts)‎<br>
@@ -624,7 +624,11 @@ void demo(std::vector<int>::iterator vi, std::list<std::string>::iterator li)
 ![اختيار القالب الأقوى في التحميل الزائد المبني على المفاهيم](figures/ch07_part01_concept_overloading.svg)
 
 *رسم تعليمي إضافي (ليس من الكتاب): يعرض سلّم مفاهيم المكرِّرات من الأضعف إلى الأقوى<br>
-‎(`forward_iterator` ← `bidirectional_iterator` ← `random_access_iterator`)،‎<br>
+‎(`forward_iterator`‎<br>
+←<br>
+‎`bidirectional_iterator`‎<br>
+←<br>
+‎`random_access_iterator`)،‎<br>
 وكل مفهوم أقوى يتضمّن كل متطلبات الأضعف ويزيد عليها. مكرِّر<br>
 ‎`list`‎<br>
 يحقق الأمامي (وثنائي الاتجاه) فقط، فتُختار النسخة الوحيدة الممكنة. مكرِّر<br>
