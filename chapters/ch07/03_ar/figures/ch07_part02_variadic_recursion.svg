@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="'Segoe UI', Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#455a64"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+
+  <text x="400" y="34" text-anchor="middle" direction="rtl" font-size="21" font-weight="bold" fill="#222">تفكيك حزمة المعاملات: رأس يُطبع وذيل يُمرَّر</text>
+  <text x="400" y="58" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#333">show("a", 7, 2.5);</text>
+  <text x="400" y="80" text-anchor="middle" direction="rtl" font-size="13" fill="#b71c1c">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- output column header -->
+  <text x="715" y="112" text-anchor="middle" direction="rtl" font-size="14" font-weight="bold" fill="#2e7d32">ما يُطبع</text>
+
+  <!-- level 1 -->
+  <rect x="40" y="125" width="460" height="68" rx="9" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+  <text x="55" y="152" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#0d47a1">show&lt;const char*, int, double&gt;</text>
+  <text x="55" y="178" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#333">first = "a";  rest = {7, 2.5}</text>
+  <text x="488" y="152" text-anchor="start" direction="rtl" font-size="13" fill="#555">المستوى 1</text>
+  <rect x="650" y="138" width="130" height="40" rx="6" fill="#e8f5e9" stroke="#43a047"/>
+  <text x="715" y="164" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#1b5e20">[a]</text>
+
+  <!-- level 2 -->
+  <rect x="80" y="220" width="460" height="68" rx="9" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+  <text x="95" y="247" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#0d47a1">show&lt;int, double&gt;</text>
+  <text x="95" y="273" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#333">first = 7;  rest = {2.5}</text>
+  <text x="528" y="247" text-anchor="start" direction="rtl" font-size="13" fill="#555">المستوى 2</text>
+  <rect x="650" y="233" width="130" height="40" rx="6" fill="#e8f5e9" stroke="#43a047"/>
+  <text x="715" y="259" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#1b5e20">[7]</text>
+
+  <!-- level 3 -->
+  <rect x="120" y="315" width="460" height="68" rx="9" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+  <text x="135" y="342" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#0d47a1">show&lt;double&gt;</text>
+  <text x="135" y="368" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#333">first = 2.5;  rest = { }</text>
+  <text x="568" y="342" text-anchor="start" direction="rtl" font-size="13" fill="#555">المستوى 3</text>
+  <rect x="650" y="328" width="130" height="40" rx="6" fill="#e8f5e9" stroke="#43a047"/>
+  <text x="715" y="354" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#1b5e20">[2.5]</text>
+
+  <!-- level 4 -->
+  <rect x="160" y="410" width="460" height="56" rx="9" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+  <text x="175" y="444" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#5d4037">show()</text>
+  <text x="608" y="444" text-anchor="start" direction="rtl" font-size="14" fill="#5d4037">الدالة العادية: الحزمة فارغة، لا شيء</text>
+  <text x="715" y="444" text-anchor="middle" direction="rtl" font-size="14" fill="#9e9e9e">لا شيء</text>
+
+  <!-- arrows -->
+  <line x1="110" y1="193" x2="150" y2="218" stroke="#455a64" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="160" y="210" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#455a64">show(rest...)</text>
+  <line x1="150" y1="288" x2="190" y2="313" stroke="#455a64" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="200" y="305" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#455a64">show(rest...)</text>
+  <line x1="190" y1="383" x2="230" y2="408" stroke="#455a64" stroke-width="2" marker-end="url(#ar)" stroke-dasharray="6,4"/>
+  <text x="240" y="400" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#455a64">show()</text>
+
+  <!-- output strip -->
+  <rect x="40" y="488" width="740" height="38" rx="7" fill="#f5f5f5" stroke="#bdbdbd"/>
+  <text x="765" y="512" text-anchor="start" direction="rtl" font-size="14" font-weight="bold" fill="#222">الناتج على الشاشة</text>
+  <text x="60" y="513" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#1b5e20">[a] [7] [2.5]</text>
+
+  <!-- if constexpr note -->
+  <text x="765" y="555" text-anchor="start" direction="rtl" font-size="14" fill="#6a1b9a">البديل: شرط وقت الترجمة يوقف السلسلة عند المستوى 3، فلا يلزم المستوى المتقطع</text>
+  <text x="60" y="583" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#6a1b9a">if constexpr (sizeof...(rest) &gt; 0) show(rest...);</text>
+</svg>

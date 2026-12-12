@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 610" width="800" height="610" font-family="'Segoe UI', Tahoma, Arial, sans-serif">
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1565c0"/></marker>
+    <marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9e9e9e"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="610" fill="#ffffff"/>
+
+  <!-- title -->
+  <text x="400" y="34" text-anchor="middle" direction="rtl" font-size="21" font-weight="bold" fill="#222">التحميل الزائد المبني على المفاهيم: يُختار القالب الأضيق</text>
+  <text x="400" y="60" text-anchor="middle" direction="rtl" font-size="13" fill="#b71c1c">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- nested concepts -->
+  <rect x="30" y="90" width="380" height="390" rx="14" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+  <text x="220" y="115" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#5d4037">std::forward_iterator</text>
+  <text x="220" y="137" text-anchor="middle" direction="rtl" font-size="13" fill="#5d4037">مكرِّر أمامي — المتطلبات الأضعف</text>
+
+  <rect x="55" y="150" width="330" height="310" rx="12" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+  <text x="220" y="175" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#0d47a1">std::bidirectional_iterator</text>
+  <text x="220" y="197" text-anchor="middle" direction="rtl" font-size="13" fill="#0d47a1">ثنائي الاتجاه — يضيف الرجوع</text>
+
+  <rect x="80" y="220" width="280" height="150" rx="10" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+  <text x="220" y="245" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#1b5e20">std::random_access_iterator</text>
+  <text x="220" y="267" text-anchor="middle" direction="rtl" font-size="13" fill="#1b5e20">وصول عشوائي — المتطلبات الأقوى</text>
+
+  <!-- iterator types as points -->
+  <circle cx="220" cy="315" r="7" fill="#2e7d32"/>
+  <text x="220" y="345" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#222">vector&lt;int&gt;::iterator</text>
+
+  <circle cx="220" cy="400" r="7" fill="#1565c0"/>
+  <text x="220" y="430" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#222">list&lt;string&gt;::iterator</text>
+
+  <!-- overload boxes -->
+  <rect x="480" y="170" width="290" height="100" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text x="625" y="197" text-anchor="middle" direction="rtl" font-size="15" font-weight="bold" fill="#1b5e20">النسخة السريعة — القيد الأقوى</text>
+  <text x="625" y="225" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#222">return p + n;</text>
+  <text x="625" y="253" text-anchor="middle" direction="rtl" font-size="14" fill="#333">قفزة واحدة</text>
+
+  <rect x="480" y="360" width="290" height="100" rx="10" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+  <text x="625" y="387" text-anchor="middle" direction="rtl" font-size="15" font-weight="bold" fill="#5d4037">النسخة البطيئة — القيد الأضعف</text>
+  <text x="625" y="415" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#222">while (n--) ++p;</text>
+  <text x="625" y="443" text-anchor="middle" direction="rtl" font-size="14" fill="#333">عشر خطوات صغيرة</text>
+
+  <!-- arrows -->
+  <line x1="230" y1="312" x2="476" y2="222" stroke="#2e7d32" stroke-width="3" marker-end="url(#ag)"/>
+  <line x1="230" y1="318" x2="476" y2="395" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="7,5" marker-end="url(#ay)"/>
+  <line x1="230" y1="402" x2="476" y2="420" stroke="#1565c0" stroke-width="3" marker-end="url(#ab)"/>
+
+  <!-- legend -->
+  <line x1="740" y1="512" x2="775" y2="512" stroke="#2e7d32" stroke-width="3"/>
+  <text x="730" y="517" text-anchor="start" direction="rtl" font-size="14" fill="#1b5e20">مكرِّر المتجه يحقق القيدين معًا، فيختار المترجم القالب الأضيق</text>
+  <line x1="740" y1="542" x2="775" y2="542" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="7,5"/>
+  <text x="730" y="547" text-anchor="start" direction="rtl" font-size="14" fill="#616161">بديل ممكن لكنه أضعف، فلا يُختار</text>
+  <line x1="740" y1="572" x2="775" y2="572" stroke="#1565c0" stroke-width="3"/>
+  <text x="730" y="577" text-anchor="start" direction="rtl" font-size="14" fill="#0d47a1">مكرِّر القائمة لا يحقق الوصول العشوائي، فالنسخة البطيئة هي الوحيدة الممكنة</text>
+</svg>
