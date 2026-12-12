@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Tahoma, Arial, sans-serif">
+  <title>التجزّؤ مقابل مخصِّص التجمّع — رسم تعليمي إضافي</title>
+  <rect width="800" height="440" fill="#ffffff"/>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">لماذا أنقذ مخصِّص التجمّع الذاكرة؟</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- Row 1: fragmentation -->
+  <rect x="20" y="70" width="760" height="160" rx="8" fill="#fdf2f2" stroke="#c62828" stroke-width="1.5"/>
+  <text direction="rtl" x="765" y="95" text-anchor="start" font-size="16" font-weight="bold" fill="#c62828">١. الحجز العام: حجوزات بأحجام مختلفة تُحرَّر بلا ترتيب</text>
+
+  <!-- heap strip -->
+  <rect x="40" y="115" width="720" height="40" fill="#ffffff" stroke="#555" stroke-width="1.2"/>
+  <rect x="40" y="115" width="60" height="40" fill="#ef9a9a"/>
+  <rect x="112" y="115" width="25" height="40" fill="#90caf9"/>
+  <rect x="160" y="115" width="80" height="40" fill="#ef9a9a"/>
+  <rect x="262" y="115" width="18" height="40" fill="#a5d6a7"/>
+  <rect x="300" y="115" width="60" height="40" fill="#ef9a9a"/>
+  <rect x="385" y="115" width="30" height="40" fill="#90caf9"/>
+  <rect x="440" y="115" width="70" height="40" fill="#ef9a9a"/>
+  <rect x="530" y="115" width="22" height="40" fill="#a5d6a7"/>
+  <rect x="575" y="115" width="65" height="40" fill="#ef9a9a"/>
+  <rect x="660" y="115" width="28" height="40" fill="#90caf9"/>
+  <rect x="705" y="115" width="55" height="40" stroke="#c62828" stroke-dasharray="4 3" fill="#fff"/>
+  <text direction="rtl" x="400" y="178" text-anchor="middle" font-size="13" fill="#c62828">الفراغات البيضاء ثقوب صغيرة لا تسع حجزًا جديدًا، فيطلب البرنامج ذاكرة جديدة من النظام</text>
+  <text direction="rtl" x="765" y="210" text-anchor="start" font-size="14" font-weight="bold" fill="#c62828">النتيجة: أكثر من 6 غيغابايت ويتزايد</text>
+  <!-- legend -->
+  <rect x="60" y="198" width="14" height="14" fill="#ef9a9a"/>
+  <text x="80" y="210" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">vector data</text>
+  <rect x="175" y="198" width="14" height="14" fill="#90caf9"/>
+  <text x="195" y="210" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">shared_ptr</text>
+  <rect x="285" y="198" width="14" height="14" fill="#a5d6a7"/>
+  <text x="305" y="210" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">list node</text>
+
+  <!-- Row 2: pool -->
+  <rect x="20" y="250" width="760" height="170" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
+  <text direction="rtl" x="765" y="275" text-anchor="start" font-size="16" font-weight="bold" fill="#2e7d32">٢. التجمّع: كتل كبيرة مقسّمة خانات متساوية تُعاد وتُستعمل</text>
+  <text x="40" y="275" text-anchor="start" font-size="13" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">pmr::synchronized_pool_resource</text>
+
+  <rect x="40" y="295" width="720" height="40" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
+  <g fill="#ef9a9a" stroke="#ffffff" stroke-width="2">
+    <rect x="40" y="295" width="60" height="40"/>
+    <rect x="100" y="295" width="60" height="40"/>
+    <rect x="220" y="295" width="60" height="40"/>
+    <rect x="280" y="295" width="60" height="40"/>
+    <rect x="340" y="295" width="60" height="40"/>
+  </g>
+  <rect x="160" y="295" width="60" height="40" fill="#ffffff" stroke="#2e7d32" stroke-dasharray="4 3"/>
+  <g fill="#90caf9" stroke="#ffffff" stroke-width="2">
+    <rect x="420" y="295" width="30" height="40"/>
+    <rect x="450" y="295" width="30" height="40"/>
+    <rect x="510" y="295" width="30" height="40"/>
+    <rect x="540" y="295" width="30" height="40"/>
+  </g>
+  <rect x="480" y="295" width="30" height="40" fill="#ffffff" stroke="#2e7d32" stroke-dasharray="4 3"/>
+  <g fill="#a5d6a7" stroke="#ffffff" stroke-width="2">
+    <rect x="590" y="295" width="20" height="40"/>
+    <rect x="610" y="295" width="20" height="40"/>
+    <rect x="630" y="295" width="20" height="40"/>
+    <rect x="670" y="295" width="20" height="40"/>
+  </g>
+  <rect x="650" y="295" width="20" height="40" fill="#ffffff" stroke="#2e7d32" stroke-dasharray="4 3"/>
+  <text direction="rtl" x="400" y="358" text-anchor="middle" font-size="13" fill="#2e7d32">لكل حجم مجموعة خانات خاصة به؛ الخانة المحرَّرة يأخذها الحدث التالي من الحجم نفسه</text>
+  <text direction="rtl" x="765" y="395" text-anchor="start" font-size="14" font-weight="bold" fill="#2e7d32">النتيجة: أقل من 3 ميغابايت وثابت لشهور</text>
+  <text direction="rtl" x="250" y="395" text-anchor="middle" font-size="13" fill="#555">البيانات المستعملة فعلًا لم تتغير</text>
+</svg>

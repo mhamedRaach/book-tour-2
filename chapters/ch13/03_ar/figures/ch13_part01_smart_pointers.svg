@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Tahoma, Arial, sans-serif">
+  <title>unique_ptr مقابل shared_ptr — رسم تعليمي إضافي</title>
+  <rect width="800" height="500" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">مالك وحيد مقابل ملكية مشتركة</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- Row 1: unique_ptr -->
+  <rect x="20" y="70" width="760" height="150" rx="8" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
+  <text direction="rtl" x="765" y="95" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">١. ملكية فريدة</text>
+  <text x="40" y="95" text-anchor="start" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">auto p = make_unique&lt;double&gt;(3.5);</text>
+
+  <rect x="580" y="120" width="160" height="50" rx="6" fill="#ffffff" stroke="#1f4e79" stroke-width="2"/>
+  <text x="660" y="151" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">p</text>
+
+  <line x1="575" y1="145" x2="345" y2="145" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <text direction="rtl" x="460" y="135" text-anchor="middle" font-size="13" fill="#333">يملك ويحذف</text>
+
+  <rect x="200" y="120" width="140" height="50" rx="6" fill="#fff8e1" stroke="#b28704" stroke-width="2"/>
+  <text x="270" y="151" text-anchor="middle" font-size="16" fill="#333" font-family="Consolas, monospace" direction="ltr">3.5</text>
+
+  <text direction="rtl" x="765" y="200" text-anchor="start" font-size="14" fill="#c62828">النسخ ممنوع، والنقل يترك المصدر فارغًا:</text>
+  <text x="40" y="200" text-anchor="start" font-size="14" fill="#c62828" font-family="Consolas, monospace" direction="ltr">auto q = move(p); // p == nullptr</text>
+
+  <!-- Row 2: shared_ptr -->
+  <rect x="20" y="240" width="760" height="230" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
+  <text direction="rtl" x="765" y="265" text-anchor="start" font-size="16" font-weight="bold" fill="#2e7d32">٢. ملكية مشتركة</text>
+  <text x="40" y="265" text-anchor="start" font-size="14" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">shared_ptr&lt;fstream&gt; fp {...};</text>
+
+  <!-- three owners on the right -->
+  <rect x="610" y="285" width="130" height="40" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+  <text x="675" y="311" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">fp</text>
+  <rect x="610" y="335" width="130" height="40" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+  <text x="675" y="361" text-anchor="middle" font-size="14" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">archive(fp)</text>
+  <rect x="610" y="385" width="130" height="40" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+  <text x="675" y="411" text-anchor="middle" font-size="14" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">index(fp)</text>
+
+  <line x1="605" y1="305" x2="405" y2="345" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="605" y1="355" x2="405" y2="355" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="605" y1="405" x2="405" y2="365" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <text direction="rtl" x="505" y="440" text-anchor="middle" font-size="13" fill="#333">ثلاث نسخ من المؤشر</text>
+
+  <!-- control block + object (make_shared: one allocation) -->
+  <rect x="170" y="290" width="230" height="130" rx="8" fill="#ffffff" stroke="#555" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="190" y="305" width="190" height="40" rx="5" fill="#fdf2f2" stroke="#c62828" stroke-width="1.5"/>
+  <text direction="rtl" x="330" y="331" text-anchor="middle" font-size="14" fill="#c62828">عدّاد الاستعمال</text>
+  <text x="225" y="331" text-anchor="middle" font-size="15" font-weight="bold" fill="#c62828" font-family="Consolas, monospace" direction="ltr">3</text>
+  <rect x="190" y="360" width="190" height="45" rx="5" fill="#fff8e1" stroke="#b28704" stroke-width="1.5"/>
+  <text direction="rtl" x="285" y="388" text-anchor="middle" font-size="14" fill="#333">الكائن: الملف المفتوح</text>
+  <text direction="rtl" x="340" y="440" text-anchor="middle" font-size="12" fill="#555">حجز واحد للاثنين مع</text>
+  <text x="225" y="440" text-anchor="middle" font-size="12" fill="#555" font-family="Consolas, monospace" direction="ltr">make_shared</text>
+
+  <text direction="rtl" x="400" y="462" text-anchor="middle" font-size="13" fill="#2e7d32">كل نسخة تُهدم تُنقص العدّاد؛ وعند الصفر يُهدم الكائن ويُغلق الملف</text>
+</svg>
