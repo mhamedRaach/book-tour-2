@@ -51,14 +51,14 @@
 
   <!-- option B (middle) -->
   <rect x="290" y="340" width="225" height="230" rx="8" fill="#ffffff" stroke="#2e7d32" stroke-width="1.5"/>
-  <text direction="rtl" x="402" y="366" text-anchor="middle" font-size="15" font-weight="bold" fill="#222"><tspan>إعلان</tspan><tspan x="402" dy="19.5" direction="ltr" unicode-bidi="isolate">using</tspan><tspan x="402" dy="19.5">لاسم واحد</tspan></text>
+  <text direction="rtl" x="402" y="366" text-anchor="middle" font-size="15" font-weight="bold" fill="#222"><tspan>إعلان</tspan><tspan x="402" dy="19.5">‎using‎</tspan><tspan x="402" dy="19.5">لاسم واحد</tspan></text>
   <text x="402" y="434" text-anchor="middle" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">using std::string;</text>
   <text x="402" y="456" text-anchor="middle" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">string s;</text>
   <text direction="rtl" x="402" y="490" text-anchor="middle" font-size="13" fill="#555">يُدخل اسمًا واحدًا فقط</text>
 
   <!-- option C (left) -->
   <rect x="35" y="340" width="230" height="230" rx="8" fill="#fffaf0" stroke="#e08a00" stroke-width="1.5"/>
-  <text direction="rtl" x="150" y="366" text-anchor="middle" font-size="15" font-weight="bold" fill="#222"><tspan>توجيه</tspan><tspan x="150" dy="19.5" direction="ltr" unicode-bidi="isolate">using</tspan><tspan x="150" dy="19.5">لكل الأسماء</tspan></text>
+  <text direction="rtl" x="150" y="366" text-anchor="middle" font-size="15" font-weight="bold" fill="#222"><tspan>توجيه</tspan><tspan x="150" dy="19.5">‎using‎</tspan><tspan x="150" dy="19.5">لكل الأسماء</tspan></text>
   <text x="150" y="434" text-anchor="middle" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">using namespace std;</text>
   <text x="150" y="456" text-anchor="middle" font-size="14" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">string s;</text>
   <text direction="rtl" x="150" y="490" text-anchor="middle" font-size="13" fill="#b26a00">أسلوب الكتاب للتبسيط</text>
