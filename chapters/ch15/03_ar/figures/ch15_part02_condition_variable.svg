@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 610" font-family="Tahoma, Arial, sans-serif">
+  <title>دورة الانتظار والإشعار في متغير الشرط — رسم تعليمي إضافي</title>
+  <rect width="800" height="610" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c62828"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="28" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">المستهلك ينام داخل الانتظار، والمنتج يوقظه</text>
+  <text direction="rtl" x="400" y="50" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب · الزمن يجري من الأعلى إلى الأسفل</text>
+
+  <!-- column headers -->
+  <text direction="rtl" x="700" y="85" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79">المستهلك</text>
+  <text x="600" y="85" text-anchor="middle" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">printer()</text>
+  <text direction="rtl" x="400" y="85" text-anchor="middle" font-size="14" font-weight="bold" fill="#555">من يمسك القفل؟</text>
+  <text direction="rtl" x="230" y="85" text-anchor="middle" font-size="15" font-weight="bold" fill="#b45f06">المنتج</text>
+  <text x="130" y="85" text-anchor="middle" font-size="13" fill="#b45f06" font-family="Consolas, monospace" direction="ltr">office()</text>
+
+  <!-- consumer lifeline: running, sleeping (dashed), running -->
+  <line x1="790" y1="110" x2="790" y2="200" stroke="#1f4e79" stroke-width="3"/>
+  <line x1="790" y1="200" x2="790" y2="355" stroke="#1f4e79" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="790" y1="355" x2="790" y2="555" stroke="#1f4e79" stroke-width="3"/>
+
+  <!-- Row 1: consumer locks -->
+  <rect x="480" y="110" width="300" height="42" rx="5" fill="#e8f1fb" stroke="#1f4e79"/>
+  <text direction="rtl" x="770" y="127" text-anchor="start" font-size="13" fill="#1f4e79">يكتسب القفل</text>
+  <text x="490" y="145" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">unique_lock lck {jobs_m};</text>
+  <rect x="345" y="115" width="110" height="32" rx="16" fill="#1f4e79"/>
+  <text direction="rtl" x="400" y="136" text-anchor="middle" font-size="13" fill="#ffffff">المستهلك</text>
+
+  <!-- Row 2: consumer waits -->
+  <rect x="480" y="160" width="300" height="42" rx="5" fill="#e8f1fb" stroke="#1f4e79"/>
+  <text direction="rtl" x="770" y="177" text-anchor="start" font-size="13" fill="#1f4e79">الطابور فارغ: يحرّر القفل وينام</text>
+  <text x="490" y="195" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">jobs_cond.wait(lck, pred);</text>
+  <rect x="345" y="165" width="110" height="32" rx="16" fill="#eeeeee" stroke="#999"/>
+  <text direction="rtl" x="400" y="186" text-anchor="middle" font-size="13" fill="#555">لا أحد</text>
+
+  <!-- Row 3: producer locks -->
+  <rect x="20" y="210" width="300" height="42" rx="5" fill="#fdf0e0" stroke="#b45f06"/>
+  <text direction="rtl" x="310" y="227" text-anchor="start" font-size="13" fill="#b45f06">يملأ الطلب ثم يقفل</text>
+  <text x="30" y="245" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">scoped_lock lck {jobs_m};</text>
+  <rect x="345" y="215" width="110" height="32" rx="16" fill="#b45f06"/>
+  <text direction="rtl" x="400" y="236" text-anchor="middle" font-size="13" fill="#ffffff">المنتج</text>
+
+  <!-- Row 4: push -->
+  <rect x="20" y="260" width="300" height="42" rx="5" fill="#fdf0e0" stroke="#b45f06"/>
+  <text direction="rtl" x="310" y="277" text-anchor="start" font-size="13" fill="#b45f06">يضيف الطلب إلى الطابور</text>
+  <text x="30" y="295" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">jobs.push(j);</text>
+  <rect x="345" y="265" width="110" height="32" rx="16" fill="#b45f06"/>
+  <text direction="rtl" x="400" y="286" text-anchor="middle" font-size="13" fill="#ffffff">المنتج</text>
+
+  <!-- Row 5: notify -->
+  <rect x="20" y="310" width="300" height="42" rx="5" fill="#fdf0e0" stroke="#b45f06"/>
+  <text direction="rtl" x="310" y="327" text-anchor="start" font-size="13" fill="#b45f06">يُشعر مستهلكًا واحدًا</text>
+  <text x="30" y="345" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">jobs_cond.notify_one();</text>
+  <rect x="345" y="315" width="110" height="32" rx="16" fill="#b45f06"/>
+  <text direction="rtl" x="400" y="336" text-anchor="middle" font-size="13" fill="#ffffff">المنتج</text>
+  <line x1="322" y1="331" x2="342" y2="331" stroke="#c62828" stroke-width="2"/>
+  <path d="M 400 349 Q 470 352 478 340" fill="none" stroke="#c62828" stroke-width="2" marker-end="url(#r)"/>
+  <rect x="480" y="310" width="300" height="42" rx="5" fill="#fdecec" stroke="#c62828" stroke-dasharray="4 3"/>
+  <text direction="rtl" x="770" y="327" text-anchor="start" font-size="13" fill="#c62828">يُوقَظ، لكنه ينتظر القفل</text>
+  <text direction="rtl" x="770" y="345" text-anchor="start" font-size="12" fill="#c62828">(ما زال المنتج يمسكه)</text>
+
+  <!-- Row 6: producer releases -->
+  <rect x="20" y="360" width="300" height="42" rx="5" fill="#fdf0e0" stroke="#b45f06"/>
+  <text direction="rtl" x="310" y="377" text-anchor="start" font-size="13" fill="#b45f06">نهاية النطاق: يحرّر القفل</text>
+  <text x="30" y="395" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">}  // ~scoped_lock()</text>
+  <rect x="345" y="365" width="110" height="32" rx="16" fill="#eeeeee" stroke="#999"/>
+  <text direction="rtl" x="400" y="386" text-anchor="middle" font-size="13" fill="#555">لا أحد</text>
+
+  <!-- Row 7: consumer reacquires -->
+  <rect x="480" y="410" width="300" height="42" rx="5" fill="#e8f1fb" stroke="#1f4e79"/>
+  <text direction="rtl" x="770" y="427" text-anchor="start" font-size="13" fill="#1f4e79">يعيد القفل ويفحص الشرط: صحيح</text>
+  <text x="490" y="445" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">!jobs.empty()  →  wait returns</text>
+  <rect x="345" y="415" width="110" height="32" rx="16" fill="#1f4e79"/>
+  <text direction="rtl" x="400" y="436" text-anchor="middle" font-size="13" fill="#ffffff">المستهلك</text>
+
+  <!-- Row 8: take job, unlock -->
+  <rect x="480" y="460" width="300" height="42" rx="5" fill="#e8f1fb" stroke="#1f4e79"/>
+  <text direction="rtl" x="770" y="477" text-anchor="start" font-size="13" fill="#1f4e79">يأخذ الطلب ثم يحرّر القفل</text>
+  <text x="490" y="495" text-anchor="start" font-size="12" fill="#333" font-family="Consolas, monospace" direction="ltr">front(); pop(); lck.unlock();</text>
+  <rect x="345" y="465" width="110" height="32" rx="16" fill="#1f4e79"/>
+  <text direction="rtl" x="400" y="486" text-anchor="middle" font-size="13" fill="#ffffff">المستهلك</text>
+
+  <!-- Row 9: process outside lock -->
+  <rect x="480" y="510" width="300" height="42" rx="5" fill="#eef7ee" stroke="#2e7d32"/>
+  <text direction="rtl" x="770" y="527" text-anchor="start" font-size="13" fill="#2e7d32">يعالج الطلب خارج القفل</text>
+  <text direction="rtl" x="770" y="545" text-anchor="start" font-size="12" fill="#2e7d32">والمنتج حرّ في إضافة طلب جديد</text>
+  <rect x="345" y="515" width="110" height="32" rx="16" fill="#eeeeee" stroke="#999"/>
+  <text direction="rtl" x="400" y="536" text-anchor="middle" font-size="13" fill="#555">لا أحد</text>
+
+  <!-- legend -->
+  <line x1="540" y1="585" x2="580" y2="585" stroke="#1f4e79" stroke-width="3"/>
+  <text direction="rtl" x="780" y="590" text-anchor="start" font-size="12" fill="#555">خط متصل: المستهلك يعمل</text>
+  <line x1="250" y1="585" x2="290" y2="585" stroke="#1f4e79" stroke-width="2" stroke-dasharray="5 5"/>
+  <text direction="rtl" x="480" y="590" text-anchor="start" font-size="12" fill="#555">خط متقطع: نائم دون استهلاك المعالج</text>
+</svg>

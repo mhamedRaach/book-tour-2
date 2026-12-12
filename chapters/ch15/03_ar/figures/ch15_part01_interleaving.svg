@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Tahoma, Arial, sans-serif">
+  <title>تداخل خيطين على cout وانتظار join — رسم تعليمي إضافي</title>
+  <rect width="800" height="500" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="400" y="30" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">خيطان يكتبان على الكائن نفسه دون مزامنة</text>
+  <text direction="rtl" x="400" y="52" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+  <text x="400" y="78" text-anchor="middle" font-size="14" fill="#333" font-family="Consolas, monospace" direction="ltr">thread t1 {download};  thread t2 {Indexer()};  t1.join();  t2.join();</text>
+
+  <!-- lane labels (right side) -->
+  <text direction="rtl" x="780" y="135" text-anchor="start" font-size="15" font-weight="bold" fill="#1f4e79">الخيط الرئيسي</text>
+  <text direction="rtl" x="780" y="215" text-anchor="start" font-size="15" font-weight="bold" fill="#2e7d32">الخيط</text>
+  <text x="732" y="215" text-anchor="end" font-size="14" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">t1</text>
+  <text direction="rtl" x="780" y="295" text-anchor="start" font-size="15" font-weight="bold" fill="#b45f06">الخيط</text>
+  <text x="732" y="295" text-anchor="end" font-size="14" fill="#b45f06" font-family="Consolas, monospace" direction="ltr">t2</text>
+
+  <!-- lane guide lines -->
+  <line x1="30" y1="130" x2="650" y2="130" stroke="#ddd" stroke-width="1"/>
+  <line x1="30" y1="210" x2="650" y2="210" stroke="#ddd" stroke-width="1"/>
+  <line x1="30" y1="290" x2="650" y2="290" stroke="#ddd" stroke-width="1"/>
+
+  <!-- main thread -->
+  <rect x="30" y="115" width="80" height="30" rx="4" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
+  <text direction="rtl" x="70" y="135" text-anchor="middle" font-size="12" fill="#1f4e79">إنشاء</text>
+  <line x1="110" y1="130" x2="560" y2="130" stroke="#1f4e79" stroke-width="2" stroke-dasharray="6 5"/>
+  <text direction="rtl" x="345" y="112" text-anchor="start" font-size="13" fill="#1f4e79">متوقف ينتظر</text>
+  <text x="262" y="112" text-anchor="end" font-size="13" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">join()</text>
+  <rect x="560" y="115" width="90" height="30" rx="4" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
+  <text direction="rtl" x="605" y="135" text-anchor="middle" font-size="12" fill="#1f4e79">يكمل</text>
+
+  <!-- spawn arrows -->
+  <line x1="80" y1="145" x2="80" y2="192" stroke="#2e7d32" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="100" y1="145" x2="100" y2="272" stroke="#b45f06" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- t1 slices -->
+  <rect x="110" y="195" width="60" height="30" rx="3" fill="#e6f4e6" stroke="#2e7d32"/>
+  <text x="140" y="215" text-anchor="middle" font-size="14" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">Do</text>
+  <rect x="230" y="195" width="60" height="30" rx="3" fill="#e6f4e6" stroke="#2e7d32"/>
+  <text x="260" y="215" text-anchor="middle" font-size="14" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">wn</text>
+  <rect x="350" y="195" width="60" height="30" rx="3" fill="#e6f4e6" stroke="#2e7d32"/>
+  <text x="380" y="215" text-anchor="middle" font-size="14" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">lo</text>
+  <rect x="470" y="195" width="60" height="30" rx="3" fill="#e6f4e6" stroke="#2e7d32"/>
+  <text x="500" y="215" text-anchor="middle" font-size="14" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">...</text>
+
+  <!-- t2 slices -->
+  <rect x="170" y="275" width="60" height="30" rx="3" fill="#fdf0e0" stroke="#b45f06"/>
+  <text x="200" y="295" text-anchor="middle" font-size="14" fill="#b45f06" font-family="Consolas, monospace" direction="ltr">Bu</text>
+  <rect x="290" y="275" width="60" height="30" rx="3" fill="#fdf0e0" stroke="#b45f06"/>
+  <text x="320" y="295" text-anchor="middle" font-size="14" fill="#b45f06" font-family="Consolas, monospace" direction="ltr">il</text>
+  <rect x="410" y="275" width="60" height="30" rx="3" fill="#fdf0e0" stroke="#b45f06"/>
+  <text x="440" y="295" text-anchor="middle" font-size="14" fill="#b45f06" font-family="Consolas, monospace" direction="ltr">di</text>
+  <rect x="530" y="275" width="30" height="30" rx="3" fill="#fdf0e0" stroke="#b45f06"/>
+  <text x="545" y="295" text-anchor="middle" font-size="12" fill="#b45f06" font-family="Consolas, monospace" direction="ltr">..</text>
+
+  <!-- end of threads -> join returns -->
+  <line x1="530" y1="195" x2="558" y2="148" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#a)"/>
+  <line x1="560" y1="275" x2="572" y2="148" stroke="#b45f06" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#a)"/>
+
+  <!-- time axis -->
+  <line x1="30" y1="335" x2="650" y2="335" stroke="#555" stroke-width="1.5" marker-end="url(#a)"/>
+  <text direction="rtl" x="340" y="355" text-anchor="middle" font-size="13" fill="#555">الزمن: ينتقل المعالج بين الخيطين في لحظات لا نتحكم فيها</text>
+
+  <!-- outputs -->
+  <rect x="30" y="375" width="740" height="105" rx="8" fill="#fafafa" stroke="#999"/>
+  <text direction="rtl" x="755" y="400" text-anchor="start" font-size="15" font-weight="bold" fill="#333">مخرجات ممكنة للبرنامج نفسه:</text>
+  <text direction="rtl" x="755" y="430" text-anchor="start" font-size="14" fill="#c62828">التشغيل الأول (متشابك):</text>
+  <text x="560" y="430" text-anchor="end" font-size="14" fill="#c62828" font-family="Consolas, monospace" direction="ltr">DoBuwnillodiadngin ig ndex!</text>
+  <text direction="rtl" x="755" y="462" text-anchor="start" font-size="14" fill="#2e7d32">التشغيل الثاني (سليم مصادفة):</text>
+  <text x="540" y="462" text-anchor="end" font-size="14" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">Downloading Building index!</text>
+</svg>
