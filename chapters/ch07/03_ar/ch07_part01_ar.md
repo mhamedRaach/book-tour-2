@@ -1083,4 +1083,4 @@ static_assert(Orderable<Point>);
 **آخر صفحة:** 97<br>
 ‎(PDF 110).‎<br>
 **آخر عبارة في المصدر:**<br>
-‎«static_assert(Equality_comparable<S>); // fails because structs don’t automatically get == and !=»‎
+‎«static_assert(Equality_comparable\<S>); // fails because structs don’t automatically get == and !=»‎
