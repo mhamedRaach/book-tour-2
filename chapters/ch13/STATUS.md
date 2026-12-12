@@ -17,7 +17,7 @@ STATE: translated
 
 ## تسليم Claude — translated
 
-- الملفات: `03_ar/ch13_part01_ar.md` إلى `03_ar/ch13_part05_ar.md`، وخمسة رسوم SVG في `03_ar/figures/` (`ch13_part01_smart_pointers.svg` و`ch13_part02_span.svg` و`ch13_part03_alternatives.svg` و`ch13_part04_pool_allocator.svg` و`ch13_part05_tag_dispatch.svg`)، و`03_ar/glossary_new.md` بـ 44 مصطلحًا جديدًا لتدمجها دردشة الفصل 6 في `GLOSSARY.md` (لم يُعدَّل `GLOSSARY.md`).
+- الملفات: `03_ar/ch13_part01_ar.md` إلى `03_ar/ch13_part05_ar.md`، وخمسة رسوم SVG في `03_ar/figures/` (`ch13_part01_smart_pointers.svg` و`ch13_part02_span.svg` و`ch13_part03_alternatives.svg` و`ch13_part04_pool_allocator.svg` و`ch13_part05_tag_dispatch.svg`)، و`03_ar/glossary_new.md` بـ 45 مصطلحًا جديدًا لتدمجها دردشة الفصل 6 في `GLOSSARY.md` (لم يُعدَّل `GLOSSARY.md`).
 - الأسلوب: شرح عربي شامل بترتيب الكتاب فقرةً فقرة، وليس ترجمة حرفية. أمثلة الكود من إعداد الشرح وتكافئ أمثلة الكتاب، مع رقم صفحة المثال الأصلي. نُقلت حرفيًا فقط التعريفات التي لا بديل عنها: تصريح `equal_range` و`overloaded` وتخصيص `iterator_traits<T*>` و`Regular`.
 - علامات `<!-- page X -->` و`[FIGURE: ...]` مطابقة للمصدر في الدفعات الخمس، ومنها الشكل الأصلي `ch13_p168_span.png` مع وصفه. روابط SVG تعمل، والملفات XML صالحة، وعُرضت في المتصفح وروجع اتجاه النص.
 - آخر صفحة مدققة: 185 (PDF 198)، وآخر عبارة النصيحة [30].
