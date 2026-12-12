@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Tahoma, Arial, sans-serif">
+  <title>مراحل التوحيد القياسي ونموذج القطار — رسم تعليمي إضافي</title>
+  <rect width="1000" height="560" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="500" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">من لجنة أمريكية إلى قطار كل ثلاث سنوات</text>
+  <text direction="rtl" x="500" y="54" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- Part 1: committees (right-to-left flow) -->
+  <text direction="rtl" x="970" y="92" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">١. نشأة اللجنة</text>
+
+  <rect x="760" y="108" width="210" height="72" rx="8" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
+  <text x="865" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79" direction="ltr">ANSI X3J16</text>
+  <text direction="rtl" x="865" y="156" text-anchor="middle" font-size="13" fill="#333">ديسمبر 1989</text>
+  <text direction="rtl" x="865" y="173" text-anchor="middle" font-size="12" fill="#666">بمبادرة من HP</text>
+
+  <line x1="755" y1="144" x2="655" y2="144" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="440" y="108" width="210" height="72" rx="8" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
+  <text x="545" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79" direction="ltr">ISO WG21</text>
+  <text direction="rtl" x="545" y="156" text-anchor="middle" font-size="13" fill="#333">يونيو 1991</text>
+  <text direction="rtl" x="545" y="173" text-anchor="middle" font-size="12" fill="#666">جهد دولي مشترك</text>
+
+  <line x1="435" y1="144" x2="335" y2="144" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="30" y="108" width="300" height="72" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="180" y="134" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32" font-family="Consolas, monospace" direction="ltr">C++98</text>
+  <text direction="rtl" x="180" y="156" text-anchor="middle" font-size="13" fill="#333">أول معيار: تصويت 22 مقابل 0</text>
+  <text direction="rtl" x="180" y="173" text-anchor="middle" font-size="12" fill="#666">مسودة عامة في أبريل 1995</text>
+
+  <!-- Part 2: the gap and the train -->
+  <text direction="rtl" x="970" y="235" text-anchor="start" font-size="16" font-weight="bold" fill="#1f4e79">٢. فجوة طويلة ثم نموذج القطار</text>
+
+  <!-- track: x from 60 (1998) to 940 (2026): 31.4 px/year -->
+  <line x1="60" y1="330" x2="940" y2="330" stroke="#444" stroke-width="3"/>
+  <line x1="60" y1="338" x2="940" y2="338" stroke="#444" stroke-width="3"/>
+
+  <!-- gap arc 1998 -> 2011 -->
+  <path d="M 60 300 Q 264 230 468 300" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="6 4"/>
+  <text direction="rtl" x="264" y="232" text-anchor="middle" font-size="14" font-weight="bold" fill="#c62828">13 سنة</text>
+  <text direction="rtl" x="264" y="252" text-anchor="middle" font-size="12" fill="#c62828">ظنّ خاطئ بفترة انتظار</text>
+
+  <!-- 3-year arcs -->
+  <path d="M 468 300 Q 515 270 562 300" fill="none" stroke="#2e7d32" stroke-width="2"/>
+  <path d="M 562 300 Q 609 270 656 300" fill="none" stroke="#2e7d32" stroke-width="2"/>
+  <path d="M 656 300 Q 703 270 750 300" fill="none" stroke="#e07b00" stroke-width="2"/>
+  <path d="M 750 300 Q 797 270 844 300" fill="none" stroke="#e07b00" stroke-width="2"/>
+  <path d="M 844 300 Q 891 270 938 300" fill="none" stroke="#e07b00" stroke-width="2"/>
+  <text direction="rtl" x="703" y="262" text-anchor="middle" font-size="13" fill="#2e7d32">كل 3 سنوات</text>
+
+  <!-- stations -->
+  <rect x="44" y="320" width="32" height="28" rx="4" fill="#1f4e79"/>
+  <text x="60" y="372" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">C++98</text>
+  <text x="60" y="390" text-anchor="middle" font-size="11" fill="#555" direction="ltr">(C++03)</text>
+
+  <rect x="452" y="318" width="32" height="32" rx="4" fill="#1f4e79"/>
+  <text x="468" y="372" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">C++11</text>
+  <text direction="rtl" x="468" y="390" text-anchor="middle" font-size="12" fill="#555">كبير</text>
+
+  <rect x="550" y="324" width="24" height="20" rx="4" fill="#6b8fb5"/>
+  <text x="562" y="372" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">C++14</text>
+  <text direction="rtl" x="562" y="390" text-anchor="middle" font-size="12" fill="#555">صغير</text>
+
+  <rect x="642" y="321" width="28" height="26" rx="4" fill="#4a7aa8"/>
+  <text x="656" y="372" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">C++17</text>
+  <text direction="rtl" x="656" y="390" text-anchor="middle" font-size="12" fill="#555">متوسط</text>
+
+  <rect x="734" y="318" width="32" height="32" rx="4" fill="#e07b00"/>
+  <text x="750" y="372" text-anchor="middle" font-size="13" font-weight="bold" fill="#b35900" font-family="Consolas, monospace" direction="ltr">C++20</text>
+  <text direction="rtl" x="750" y="390" text-anchor="middle" font-size="12" fill="#555">كبير</text>
+
+  <rect x="832" y="324" width="24" height="20" rx="4" fill="#f0a850"/>
+  <text x="844" y="372" text-anchor="middle" font-size="13" font-weight="bold" fill="#b35900" font-family="Consolas, monospace" direction="ltr">C++23</text>
+
+  <rect x="924" y="318" width="30" height="32" rx="4" fill="#e07b00"/>
+  <text x="930" y="372" text-anchor="middle" font-size="13" font-weight="bold" fill="#b35900" font-family="Consolas, monospace" direction="ltr">C++26</text>
+
+  <!-- Part 3: notes -->
+  <rect x="30" y="420" width="940" height="110" rx="8" fill="#fafafa" stroke="#ccc"/>
+  <text direction="rtl" x="955" y="448" text-anchor="start" font-size="14" fill="#333">القطار يغادر في موعده: الميزة غير الجاهزة تنتظر القطار التالي بدل أن تؤخر الجميع.</text>
+  <text direction="rtl" x="955" y="474" text-anchor="start" font-size="14" fill="#333">الخطة: تناوب بين إصدار صغير وإصدار كبير. حجم المربع يمثّل حجم الإصدار.</text>
+  <text direction="rtl" x="955" y="500" text-anchor="start" font-size="14" fill="#b35900">البرتقالي بعد زمن الكتاب: أكّد استمرار الجدول الثلاثي.</text>
+</svg>

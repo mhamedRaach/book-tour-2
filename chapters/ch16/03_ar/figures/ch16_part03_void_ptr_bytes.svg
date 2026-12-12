@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Tahoma, Arial, sans-serif">
+  <title>كتابة int عبر مؤشر void* إلى char — رسم تعليمي إضافي</title>
+  <rect width="900" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <text direction="rtl" x="450" y="32" text-anchor="middle" font-size="21" font-weight="bold" fill="#222">لماذا ترفض سي بلس بلس التحويل الضمني من مؤشر عديم النوع؟</text>
+  <text direction="rtl" x="450" y="54" text-anchor="middle" font-size="13" fill="#777">رسم تعليمي إضافي — ليس من الكتاب</text>
+
+  <!-- code lines (LTR, separate) -->
+  <rect x="270" y="72" width="360" height="104" rx="6" fill="#f5f5f5" stroke="#ccc"/>
+  <text x="290" y="96" font-size="15" fill="#222" font-family="Consolas, monospace" direction="ltr">char flag;</text>
+  <text x="290" y="118" font-size="15" fill="#222" font-family="Consolas, monospace" direction="ltr">void* raw = &amp;flag;</text>
+  <text x="290" y="140" font-size="15" fill="#c62828" font-family="Consolas, monospace" direction="ltr">int* pn = raw;   // C only</text>
+  <text x="290" y="162" font-size="15" fill="#c62828" font-family="Consolas, monospace" direction="ltr">*pn = 1000;</text>
+
+  <!-- pointers -->
+  <rect x="60" y="210" width="130" height="44" rx="6" fill="#e8f1fb" stroke="#1f4e79" stroke-width="1.5"/>
+  <text x="125" y="238" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4e79" font-family="Consolas, monospace" direction="ltr">raw</text>
+  <text direction="rtl" x="125" y="274" text-anchor="middle" font-size="12" fill="#555">عنوان بلا نوع</text>
+
+  <rect x="60" y="300" width="130" height="44" rx="6" fill="#fdecea" stroke="#c62828" stroke-width="1.5"/>
+  <text x="125" y="328" text-anchor="middle" font-size="15" font-weight="bold" fill="#c62828" font-family="Consolas, monospace" direction="ltr">pn</text>
+  <text direction="rtl" x="125" y="364" text-anchor="middle" font-size="12" fill="#555">يظن أن هنا 4 بايتات</text>
+
+  <!-- memory bytes: x from 300 step 110 -->
+  <text direction="rtl" x="840" y="222" text-anchor="start" font-size="14" font-weight="bold" fill="#333">الذاكرة: كل خانة بايت واحد</text>
+
+  <rect x="300" y="240" width="100" height="70" fill="#fff8d6" stroke="#333" stroke-width="2"/>
+  <rect x="410" y="240" width="100" height="70" fill="#eeeeee" stroke="#333"/>
+  <rect x="520" y="240" width="100" height="70" fill="#eeeeee" stroke="#333"/>
+  <rect x="630" y="240" width="100" height="70" fill="#eeeeee" stroke="#333"/>
+  <rect x="740" y="240" width="100" height="70" fill="#ffffff" stroke="#999" stroke-dasharray="4 3"/>
+
+  <!-- names under bytes -->
+  <text x="350" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#8a6d00" font-family="Consolas, monospace" direction="ltr">flag</text>
+  <text direction="rtl" x="575" y="332" text-anchor="middle" font-size="13" fill="#555">بايتات مجاورة لا تخص المتغير</text>
+  <text direction="rtl" x="790" y="332" text-anchor="middle" font-size="12" fill="#999">ما بعدها</text>
+
+  <!-- written values (little-endian) -->
+  <text x="350" y="283" text-anchor="middle" font-size="20" font-weight="bold" fill="#c62828" font-family="Consolas, monospace" direction="ltr">E8</text>
+  <text x="460" y="283" text-anchor="middle" font-size="20" font-weight="bold" fill="#c62828" font-family="Consolas, monospace" direction="ltr">03</text>
+  <text x="570" y="283" text-anchor="middle" font-size="20" font-weight="bold" fill="#c62828" font-family="Consolas, monospace" direction="ltr">00</text>
+  <text x="680" y="283" text-anchor="middle" font-size="20" font-weight="bold" fill="#c62828" font-family="Consolas, monospace" direction="ltr">00</text>
+
+  <!-- arrows from pointers to first byte -->
+  <line x1="195" y1="232" x2="296" y2="262" stroke="#1f4e79" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="195" y1="322" x2="296" y2="290" stroke="#c62828" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- brace for int write -->
+  <path d="M 300 380 L 300 392 L 730 392 L 730 380" fill="none" stroke="#c62828" stroke-width="2"/>
+  <text x="515" y="416" text-anchor="middle" font-size="14" fill="#c62828" font-family="Consolas, monospace" direction="ltr">1000 = 0x000003E8</text>
+  <text direction="rtl" x="515" y="440" text-anchor="middle" font-size="14" fill="#c62828">يكتب 4 بايتات بترتيب صغير النهاية: بايت للمتغير وثلاثة تدهس جيرانه</text>
+
+  <!-- verdict box -->
+  <rect x="40" y="460" width="820" height="44" rx="8" fill="#eef7ee" stroke="#2e7d32"/>
+  <text direction="rtl" x="845" y="488" text-anchor="start" font-size="14" fill="#2e7d32">في لغة C يُقبل السطر الثالث بصمت. أما مترجم سي بلس بلس فيرفضه، فلا تصل إلى السطر الرابع أصلًا.</text>
+</svg>
