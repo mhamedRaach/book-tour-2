@@ -62,7 +62,7 @@
   </g>
 
   <!-- notes -->
-  <text direction="rtl" x="780" y="490" text-anchor="start" font-size="14" fill="#222"><tspan>ثلاثة أصناف مستقلة، وفي كل منها حلّ نوع محدد محلّ</tspan><tspan x="780" dy="18.2" direction="ltr" unicode-bidi="isolate">T.</tspan></text>
+  <text direction="rtl" x="780" y="490" text-anchor="start" font-size="14" fill="#222"><tspan>ثلاثة أصناف مستقلة، وفي كل منها حلّ نوع محدد محلّ</tspan><tspan x="780" dy="18.2">‎T.‎</tspan></text>
   <text direction="rtl" x="780" y="537" text-anchor="start" font-size="14" fill="#222">يُفحص كل صنف مولَّد من حيث الأنواع، ولا كلفة إضافية وقت التشغيل.</text>
   <text direction="rtl" x="780" y="562" text-anchor="start" font-size="14" fill="#b85c00">تجسيد لم يُستعمل في البرنامج لا يُولَّد له كود.</text>
 </svg>

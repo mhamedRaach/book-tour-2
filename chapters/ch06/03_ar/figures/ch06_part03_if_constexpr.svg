@@ -27,9 +27,9 @@
 
   <!-- right: int -->
   <rect x="410" y="265" width="380" height="245" rx="8" fill="#eef7ee" stroke="#2e7d32" stroke-width="1.5"/>
-  <text direction="rtl" x="775" y="290" text-anchor="start" font-size="15" font-weight="bold" fill="#2e7d32"><tspan>التجسيد مع</tspan><tspan x="775" dy="19.5" direction="ltr" unicode-bidi="isolate">int</tspan></text>
+  <text direction="rtl" x="775" y="290" text-anchor="start" font-size="15" font-weight="bold" fill="#2e7d32"><tspan>التجسيد مع</tspan><tspan x="775" dy="19.5">‎int‎</tspan></text>
   <text x="425" y="290" font-size="14" font-family="Consolas, monospace" fill="#222" direction="ltr">update&lt;int&gt;</text>
-  <text direction="rtl" x="775" y="330" text-anchor="start" font-size="13" fill="#555"><tspan>الشرط ثابت قيمته</tspan><tspan x="775" dy="16.9" direction="ltr" unicode-bidi="isolate">true</tspan><tspan x="775" dy="16.9">وقت الترجمة</tspan></text>
+  <text direction="rtl" x="775" y="330" text-anchor="start" font-size="13" fill="#555"><tspan>الشرط ثابت قيمته</tspan><tspan x="775" dy="16.9">‎true‎</tspan><tspan x="775" dy="16.9">وقت الترجمة</tspan></text>
   <g font-family="Consolas, monospace" font-size="14" direction="ltr">
     <rect x="425" y="376" width="350" height="34" rx="4" fill="#d6efd6" stroke="#2e7d32"/>
     <text x="440" y="398" fill="#222">simple_and_fast(target);</text>
@@ -41,9 +41,9 @@
 
   <!-- left: string -->
   <rect x="10" y="265" width="380" height="245" rx="8" fill="#fdf6ee" stroke="#b85c00" stroke-width="1.5"/>
-  <text direction="rtl" x="375" y="290" text-anchor="start" font-size="15" font-weight="bold" fill="#b85c00"><tspan>التجسيد مع</tspan><tspan x="375" dy="19.5" direction="ltr" unicode-bidi="isolate">string</tspan></text>
+  <text direction="rtl" x="375" y="290" text-anchor="start" font-size="15" font-weight="bold" fill="#b85c00"><tspan>التجسيد مع</tspan><tspan x="375" dy="19.5">‎string‎</tspan></text>
   <text x="25" y="290" font-size="14" font-family="Consolas, monospace" fill="#222" direction="ltr">update&lt;string&gt;</text>
-  <text direction="rtl" x="375" y="330" text-anchor="start" font-size="13" fill="#555"><tspan>الشرط ثابت قيمته</tspan><tspan x="375" dy="16.9" direction="ltr" unicode-bidi="isolate">false</tspan><tspan x="375" dy="16.9">وقت الترجمة</tspan></text>
+  <text direction="rtl" x="375" y="330" text-anchor="start" font-size="13" fill="#555"><tspan>الشرط ثابت قيمته</tspan><tspan x="375" dy="16.9">‎false‎</tspan><tspan x="375" dy="16.9">وقت الترجمة</tspan></text>
   <g font-family="Consolas, monospace" font-size="14" direction="ltr">
     <rect x="25" y="376" width="350" height="34" rx="4" fill="#f2f2f2" stroke="#ccc" stroke-dasharray="4 3"/>
     <text x="40" y="398" fill="#aaa" text-decoration="line-through">simple_and_fast(target);</text>
